@@ -1,0 +1,90 @@
+{
+  "text": "Welcome to the channel, today we are making our very first video together.",
+  "segments": [
+    {
+      "start": 0.237,
+      "end": 4.392,
+      "text": "Welcome to the channel, today we are making our very first video together."
+    }
+  ],
+  "words": [
+    {
+      "word": "Welcome",
+      "start": 0.237,
+      "end": 0.618,
+      "score": 0.968
+    },
+    {
+      "word": "to",
+      "start": 0.659,
+      "end": 0.759,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 0.799,
+      "end": 0.859,
+      "score": 0.998
+    },
+    {
+      "word": "channel,",
+      "start": 0.919,
+      "end": 1.301,
+      "score": 0.811
+    },
+    {
+      "word": "today",
+      "start": 1.461,
+      "end": 1.762,
+      "score": 0.752
+    },
+    {
+      "word": "we",
+      "start": 1.803,
+      "end": 1.943,
+      "score": 0.883
+    },
+    {
+      "word": "are",
+      "start": 2.003,
+      "end": 2.104,
+      "score": 0.671
+    },
+    {
+      "word": "making",
+      "start": 2.144,
+      "end": 2.505,
+      "score": 0.916
+    },
+    {
+      "word": "our",
+      "start": 2.626,
+      "end": 2.766,
+      "score": 0.743
+    },
+    {
+      "word": "very",
+      "start": 2.826,
+      "end": 3.107,
+      "score": 0.861
+    },
+    {
+      "word": "first",
+      "start": 3.147,
+      "end": 3.489,
+      "score": 0.762
+    },
+    {
+      "word": "video",
+      "start": 3.569,
+      "end": 3.97,
+      "score": 0.93
+    },
+    {
+      "word": "together.",
+      "start": 3.99,
+      "end": 4.392,
+      "score": 0.963
+    }
+  ]
+}

@@ -1,0 +1,6786 @@
+{
+ "duration": 334.56,
+ "words": [
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 0,
+   "start": 0.08,
+   "end": 0.22
+  },
+  {
+   "word": "six",
+   "para": 0,
+   "sent": 0,
+   "start": 0.3,
+   "end": 0.54
+  },
+  {
+   "word": "fourteen",
+   "para": 0,
+   "sent": 0,
+   "start": 0.6,
+   "end": 1.061
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 0,
+   "start": 1.101,
+   "end": 1.141
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 0,
+   "start": 1.181,
+   "end": 1.261
+  },
+  {
+   "word": "morning,",
+   "para": 0,
+   "sent": 0,
+   "start": 1.301,
+   "end": 1.661
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "sent": 0,
+   "start": 2.061,
+   "end": 2.141
+  },
+  {
+   "word": "you're",
+   "para": 0,
+   "sent": 0,
+   "start": 2.161,
+   "end": 2.342
+  },
+  {
+   "word": "staring",
+   "para": 0,
+   "sent": 0,
+   "start": 2.402,
+   "end": 2.762
+  },
+  {
+   "word": "at",
+   "para": 0,
+   "sent": 0,
+   "start": 2.802,
+   "end": 2.862
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 0,
+   "start": 2.902,
+   "end": 2.942
+  },
+  {
+   "word": "whiteboard",
+   "para": 0,
+   "sent": 0,
+   "start": 3.022,
+   "end": 3.522
+  },
+  {
+   "word": "covered",
+   "para": 0,
+   "sent": 0,
+   "start": 3.662,
+   "end": 4.063
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 0,
+   "start": 4.163,
+   "end": 4.263
+  },
+  {
+   "word": "six",
+   "para": 0,
+   "sent": 0,
+   "start": 4.463,
+   "end": 4.763
+  },
+  {
+   "word": "years",
+   "para": 0,
+   "sent": 0,
+   "start": 4.863,
+   "end": 5.203
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "sent": 0,
+   "start": 5.263,
+   "end": 5.303
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 0,
+   "start": 5.343,
+   "end": 5.504
+  },
+  {
+   "word": "life.",
+   "para": 0,
+   "sent": 0,
+   "start": 5.544,
+   "end": 5.804
+  },
+  {
+   "word": "One",
+   "para": 0,
+   "sent": 1,
+   "start": 6.684,
+   "end": 6.844
+  },
+  {
+   "word": "maths",
+   "para": 0,
+   "sent": 1,
+   "start": 7.145,
+   "end": 7.465
+  },
+  {
+   "word": "problem.",
+   "para": 0,
+   "sent": 1,
+   "start": 7.525,
+   "end": 7.925
+  },
+  {
+   "word": "You're",
+   "para": 0,
+   "sent": 2,
+   "start": 8.586,
+   "end": 8.766
+  },
+  {
+   "word": "close.",
+   "para": 0,
+   "sent": 2,
+   "start": 8.786,
+   "end": 9.146
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 3,
+   "start": 9.586,
+   "end": 9.686
+  },
+  {
+   "word": "can",
+   "para": 0,
+   "sent": 3,
+   "start": 9.706,
+   "end": 9.846
+  },
+  {
+   "word": "feel",
+   "para": 0,
+   "sent": 3,
+   "start": 9.986,
+   "end": 10.247
+  },
+  {
+   "word": "it.",
+   "para": 0,
+   "sent": 3,
+   "start": 10.327,
+   "end": 10.387
+  },
+  {
+   "word": "Then",
+   "para": 1,
+   "sent": 4,
+   "start": 11.228,
+   "end": 11.448
+  },
+  {
+   "word": "your",
+   "para": 1,
+   "sent": 4,
+   "start": 11.468,
+   "end": 11.889
+  },
+  {
+   "word": "phone",
+   "para": 1,
+   "sent": 4,
+   "start": 11.909,
+   "end": 12.17
+  },
+  {
+   "word": "buzzes.",
+   "para": 1,
+   "sent": 4,
+   "start": 12.19,
+   "end": 12.571
+  },
+  {
+   "word": "And",
+   "para": 1,
+   "sent": 5,
+   "start": 13.232,
+   "end": 13.353
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 5,
+   "start": 13.373,
+   "end": 13.433
+  },
+  {
+   "word": "doesn't",
+   "para": 1,
+   "sent": 5,
+   "start": 13.513,
+   "end": 13.834
+  },
+  {
+   "word": "stop.",
+   "para": 1,
+   "sent": 5,
+   "start": 13.934,
+   "end": 14.315
+  },
+  {
+   "word": "Overnight,",
+   "para": 2,
+   "sent": 6,
+   "start": 15.116,
+   "end": 15.616
+  },
+  {
+   "word": "an",
+   "para": 2,
+   "sent": 6,
+   "start": 15.837,
+   "end": 15.917
+  },
+  {
+   "word": "AI",
+   "para": 2,
+   "sent": 6,
+   "start": 16.097,
+   "end": 16.397
+  },
+  {
+   "word": "posted",
+   "para": 2,
+   "sent": 6,
+   "start": 16.497,
+   "end": 16.857
+  },
+  {
+   "word": "proofs",
+   "para": 2,
+   "sent": 6,
+   "start": 16.937,
+   "end": 17.258
+  },
+  {
+   "word": "for",
+   "para": 2,
+   "sent": 6,
+   "start": 17.338,
+   "end": 17.478
+  },
+  {
+   "word": "thousands",
+   "para": 2,
+   "sent": 6,
+   "start": 17.638,
+   "end": 18.179
+  },
+  {
+   "word": "of",
+   "para": 2,
+   "sent": 6,
+   "start": 18.199,
+   "end": 18.259
+  },
+  {
+   "word": "unsolved",
+   "para": 2,
+   "sent": 6,
+   "start": 18.399,
+   "end": 18.839
+  },
+  {
+   "word": "maths",
+   "para": 2,
+   "sent": 6,
+   "start": 18.899,
+   "end": 19.18
+  },
+  {
+   "word": "problems.",
+   "para": 2,
+   "sent": 6,
+   "start": 19.22,
+   "end": 19.68
+  },
+  {
+   "word": "All",
+   "para": 2,
+   "sent": 7,
+   "start": 20.22,
+   "end": 20.381
+  },
+  {
+   "word": "at",
+   "para": 2,
+   "sent": 7,
+   "start": 20.501,
+   "end": 20.581
+  },
+  {
+   "word": "once.",
+   "para": 2,
+   "sent": 7,
+   "start": 20.821,
+   "end": 21.021
+  },
+  {
+   "word": "You",
+   "para": 3,
+   "sent": 8,
+   "start": 21.783,
+   "end": 21.903
+  },
+  {
+   "word": "scroll",
+   "para": 3,
+   "sent": 8,
+   "start": 21.943,
+   "end": 22.244
+  },
+  {
+   "word": "down",
+   "para": 3,
+   "sent": 8,
+   "start": 22.264,
+   "end": 22.424
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "sent": 8,
+   "start": 22.464,
+   "end": 22.545
+  },
+  {
+   "word": "list.",
+   "para": 3,
+   "sent": 8,
+   "start": 22.585,
+   "end": 22.906
+  },
+  {
+   "word": "Your",
+   "para": 3,
+   "sent": 9,
+   "start": 23.507,
+   "end": 23.688
+  },
+  {
+   "word": "problem",
+   "para": 3,
+   "sent": 9,
+   "start": 23.748,
+   "end": 24.169
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "sent": 9,
+   "start": 24.289,
+   "end": 24.369
+  },
+  {
+   "word": "number",
+   "para": 3,
+   "sent": 9,
+   "start": 24.43,
+   "end": 24.67
+  },
+  {
+   "word": "four",
+   "para": 3,
+   "sent": 9,
+   "start": 24.751,
+   "end": 24.971
+  },
+  {
+   "word": "thousand",
+   "para": 3,
+   "sent": 9,
+   "start": 25.011,
+   "end": 25.372
+  },
+  {
+   "word": "and",
+   "para": 3,
+   "sent": 9,
+   "start": 25.392,
+   "end": 25.452
+  },
+  {
+   "word": "twelve.",
+   "para": 3,
+   "sent": 9,
+   "start": 25.493,
+   "end": 25.653
+  },
+  {
+   "word": "Solved.",
+   "para": 4,
+   "sent": 10,
+   "start": 26.676,
+   "end": 27.158
+  },
+  {
+   "word": "In",
+   "para": 4,
+   "sent": 11,
+   "start": 27.579,
+   "end": 27.659
+  },
+  {
+   "word": "point",
+   "para": 4,
+   "sent": 11,
+   "start": 27.76,
+   "end": 28.02
+  },
+  {
+   "word": "three",
+   "para": 4,
+   "sent": 11,
+   "start": 28.121,
+   "end": 28.382
+  },
+  {
+   "word": "seconds.",
+   "para": 4,
+   "sent": 11,
+   "start": 28.482,
+   "end": 28.903
+  },
+  {
+   "word": "Your",
+   "para": 5,
+   "sent": 12,
+   "start": 29.626,
+   "end": 29.767
+  },
+  {
+   "word": "little",
+   "para": 5,
+   "sent": 12,
+   "start": 29.807,
+   "end": 29.988
+  },
+  {
+   "word": "sister",
+   "para": 5,
+   "sent": 12,
+   "start": 30.028,
+   "end": 30.31
+  },
+  {
+   "word": "Mia",
+   "para": 5,
+   "sent": 12,
+   "start": 30.39,
+   "end": 30.651
+  },
+  {
+   "word": "walks",
+   "para": 5,
+   "sent": 12,
+   "start": 30.671,
+   "end": 30.973
+  },
+  {
+   "word": "in,",
+   "para": 5,
+   "sent": 12,
+   "start": 31.074,
+   "end": 31.194
+  },
+  {
+   "word": "eating",
+   "para": 5,
+   "sent": 12,
+   "start": 31.455,
+   "end": 31.677
+  },
+  {
+   "word": "cereal,",
+   "para": 5,
+   "sent": 12,
+   "start": 31.737,
+   "end": 32.219
+  },
+  {
+   "word": "and",
+   "para": 5,
+   "sent": 12,
+   "start": 32.38,
+   "end": 32.481
+  },
+  {
+   "word": "looks",
+   "para": 5,
+   "sent": 12,
+   "start": 32.521,
+   "end": 32.702
+  },
+  {
+   "word": "at",
+   "para": 5,
+   "sent": 12,
+   "start": 32.742,
+   "end": 32.802
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "sent": 12,
+   "start": 32.842,
+   "end": 32.923
+  },
+  {
+   "word": "board.",
+   "para": 5,
+   "sent": 12,
+   "start": 32.943,
+   "end": 33.265
+  },
+  {
+   "word": "\"Why",
+   "para": 6,
+   "sent": 13,
+   "start": 33.809,
+   "end": 33.97
+  },
+  {
+   "word": "does",
+   "para": 6,
+   "sent": 13,
+   "start": 34.011,
+   "end": 34.152
+  },
+  {
+   "word": "that",
+   "para": 6,
+   "sent": 13,
+   "start": 34.192,
+   "end": 34.334
+  },
+  {
+   "word": "one",
+   "para": 6,
+   "sent": 13,
+   "start": 34.435,
+   "end": 34.536
+  },
+  {
+   "word": "say",
+   "para": 6,
+   "sent": 13,
+   "start": 34.596,
+   "end": 34.758
+  },
+  {
+   "word": "solved?\"",
+   "para": 6,
+   "sent": 13,
+   "start": 34.879,
+   "end": 35.424
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 14,
+   "start": 36.008,
+   "end": 36.109
+  },
+  {
+   "word": "don't",
+   "para": 7,
+   "sent": 14,
+   "start": 36.149,
+   "end": 36.33
+  },
+  {
+   "word": "have",
+   "para": 7,
+   "sent": 14,
+   "start": 36.37,
+   "end": 36.531
+  },
+  {
+   "word": "an",
+   "para": 7,
+   "sent": 14,
+   "start": 36.551,
+   "end": 36.591
+  },
+  {
+   "word": "answer.",
+   "para": 7,
+   "sent": 14,
+   "start": 36.691,
+   "end": 37.013
+  },
+  {
+   "word": "Not",
+   "para": 7,
+   "sent": 15,
+   "start": 37.635,
+   "end": 37.796
+  },
+  {
+   "word": "yet.",
+   "para": 7,
+   "sent": 15,
+   "start": 37.836,
+   "end": 38.037
+  },
+  {
+   "word": "But",
+   "para": 8,
+   "sent": 16,
+   "start": 38.699,
+   "end": 38.819
+  },
+  {
+   "word": "by",
+   "para": 8,
+   "sent": 16,
+   "start": 38.839,
+   "end": 38.959
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "sent": 16,
+   "start": 38.999,
+   "end": 39.099
+  },
+  {
+   "word": "end",
+   "para": 8,
+   "sent": 16,
+   "start": 39.139,
+   "end": 39.259
+  },
+  {
+   "word": "of",
+   "para": 8,
+   "sent": 16,
+   "start": 39.279,
+   "end": 39.339
+  },
+  {
+   "word": "this",
+   "para": 8,
+   "sent": 16,
+   "start": 39.379,
+   "end": 39.539
+  },
+  {
+   "word": "week,",
+   "para": 8,
+   "sent": 16,
+   "start": 39.619,
+   "end": 39.879
+  },
+  {
+   "word": "every",
+   "para": 8,
+   "sent": 16,
+   "start": 40.28,
+   "end": 40.58
+  },
+  {
+   "word": "bank",
+   "para": 8,
+   "sent": 16,
+   "start": 40.64,
+   "end": 40.9
+  },
+  {
+   "word": "on",
+   "para": 8,
+   "sent": 16,
+   "start": 40.98,
+   "end": 41.08
+  },
+  {
+   "word": "Earth",
+   "para": 8,
+   "sent": 16,
+   "start": 41.22,
+   "end": 41.42
+  },
+  {
+   "word": "will",
+   "para": 8,
+   "sent": 16,
+   "start": 41.5,
+   "end": 41.66
+  },
+  {
+   "word": "need",
+   "para": 8,
+   "sent": 16,
+   "start": 41.7,
+   "end": 41.861
+  },
+  {
+   "word": "one",
+   "para": 8,
+   "sent": 16,
+   "start": 42.081,
+   "end": 42.181
+  },
+  {
+   "word": "person",
+   "para": 8,
+   "sent": 16,
+   "start": 42.281,
+   "end": 42.661
+  },
+  {
+   "word": "who",
+   "para": 8,
+   "sent": 16,
+   "start": 42.701,
+   "end": 42.821
+  },
+  {
+   "word": "actually",
+   "para": 8,
+   "sent": 16,
+   "start": 43.001,
+   "end": 43.401
+  },
+  {
+   "word": "understands",
+   "para": 8,
+   "sent": 16,
+   "start": 43.481,
+   "end": 44.122
+  },
+  {
+   "word": "these",
+   "para": 8,
+   "sent": 16,
+   "start": 44.182,
+   "end": 44.362
+  },
+  {
+   "word": "proofs.",
+   "para": 8,
+   "sent": 16,
+   "start": 44.442,
+   "end": 44.802
+  },
+  {
+   "word": "And",
+   "para": 8,
+   "sent": 17,
+   "start": 45.363,
+   "end": 45.463
+  },
+  {
+   "word": "that",
+   "para": 8,
+   "sent": 17,
+   "start": 45.523,
+   "end": 45.703
+  },
+  {
+   "word": "person",
+   "para": 8,
+   "sent": 17,
+   "start": 45.763,
+   "end": 46.123
+  },
+  {
+   "word": "is",
+   "para": 8,
+   "sent": 17,
+   "start": 46.503,
+   "end": 46.583
+  },
+  {
+   "word": "going",
+   "para": 8,
+   "sent": 17,
+   "start": 46.623,
+   "end": 46.883
+  },
+  {
+   "word": "to",
+   "para": 8,
+   "sent": 17,
+   "start": 46.923,
+   "end": 47.003
+  },
+  {
+   "word": "be",
+   "para": 8,
+   "sent": 17,
+   "start": 47.043,
+   "end": 47.164
+  },
+  {
+   "word": "you.",
+   "para": 8,
+   "sent": 17,
+   "start": 47.244,
+   "end": 47.464
+  },
+  {
+   "word": "Here's",
+   "para": 9,
+   "sent": 18,
+   "start": 48.327,
+   "end": 48.549
+  },
+  {
+   "word": "why",
+   "para": 9,
+   "sent": 18,
+   "start": 48.61,
+   "end": 48.751
+  },
+  {
+   "word": "this",
+   "para": 9,
+   "sent": 18,
+   "start": 48.791,
+   "end": 48.912
+  },
+  {
+   "word": "is",
+   "para": 9,
+   "sent": 18,
+   "start": 48.993,
+   "end": 49.054
+  },
+  {
+   "word": "bigger",
+   "para": 9,
+   "sent": 18,
+   "start": 49.134,
+   "end": 49.397
+  },
+  {
+   "word": "than",
+   "para": 9,
+   "sent": 18,
+   "start": 49.417,
+   "end": 49.558
+  },
+  {
+   "word": "it",
+   "para": 9,
+   "sent": 18,
+   "start": 49.598,
+   "end": 49.659
+  },
+  {
+   "word": "sounds.",
+   "para": 9,
+   "sent": 18,
+   "start": 49.719,
+   "end": 50.123
+  },
+  {
+   "word": "In",
+   "para": 10,
+   "sent": 19,
+   "start": 50.766,
+   "end": 50.826
+  },
+  {
+   "word": "the",
+   "para": 10,
+   "sent": 19,
+   "start": 50.866,
+   "end": 50.946
+  },
+  {
+   "word": "year",
+   "para": 10,
+   "sent": 19,
+   "start": 50.986,
+   "end": 51.146
+  },
+  {
+   "word": "two",
+   "para": 10,
+   "sent": 19,
+   "start": 51.226,
+   "end": 51.386
+  },
+  {
+   "word": "thousand,",
+   "para": 10,
+   "sent": 19,
+   "start": 51.446,
+   "end": 51.926
+  },
+  {
+   "word": "a",
+   "para": 10,
+   "sent": 19,
+   "start": 52.186,
+   "end": 52.206
+  },
+  {
+   "word": "maths",
+   "para": 10,
+   "sent": 19,
+   "start": 52.286,
+   "end": 52.586
+  },
+  {
+   "word": "institute",
+   "para": 10,
+   "sent": 19,
+   "start": 52.646,
+   "end": 53.167
+  },
+  {
+   "word": "named",
+   "para": 10,
+   "sent": 19,
+   "start": 53.227,
+   "end": 53.467
+  },
+  {
+   "word": "seven",
+   "para": 10,
+   "sent": 19,
+   "start": 53.587,
+   "end": 53.887
+  },
+  {
+   "word": "problems",
+   "para": 10,
+   "sent": 19,
+   "start": 53.947,
+   "end": 54.427
+  },
+  {
+   "word": "so",
+   "para": 10,
+   "sent": 19,
+   "start": 54.547,
+   "end": 54.767
+  },
+  {
+   "word": "hard",
+   "para": 10,
+   "sent": 19,
+   "start": 54.847,
+   "end": 55.208
+  },
+  {
+   "word": "they",
+   "para": 10,
+   "sent": 19,
+   "start": 55.468,
+   "end": 55.608
+  },
+  {
+   "word": "offered",
+   "para": 10,
+   "sent": 19,
+   "start": 55.688,
+   "end": 55.968
+  },
+  {
+   "word": "one",
+   "para": 10,
+   "sent": 19,
+   "start": 56.188,
+   "end": 56.308
+  },
+  {
+   "word": "million",
+   "para": 10,
+   "sent": 19,
+   "start": 56.408,
+   "end": 56.768
+  },
+  {
+   "word": "dollars",
+   "para": 10,
+   "sent": 19,
+   "start": 56.828,
+   "end": 57.209
+  },
+  {
+   "word": "for",
+   "para": 10,
+   "sent": 19,
+   "start": 57.269,
+   "end": 57.389
+  },
+  {
+   "word": "each",
+   "para": 10,
+   "sent": 19,
+   "start": 57.489,
+   "end": 57.649
+  },
+  {
+   "word": "one.",
+   "para": 10,
+   "sent": 19,
+   "start": 57.849,
+   "end": 57.989
+  },
+  {
+   "word": "In",
+   "para": 10,
+   "sent": 20,
+   "start": 58.629,
+   "end": 58.709
+  },
+  {
+   "word": "twenty-six",
+   "para": 10,
+   "sent": 20,
+   "start": 58.769,
+   "end": 59.289
+  },
+  {
+   "word": "years,",
+   "para": 10,
+   "sent": 20,
+   "start": 59.33,
+   "end": 59.67
+  },
+  {
+   "word": "humans",
+   "para": 10,
+   "sent": 20,
+   "start": 60.07,
+   "end": 60.43
+  },
+  {
+   "word": "solved",
+   "para": 10,
+   "sent": 20,
+   "start": 60.51,
+   "end": 60.89
+  },
+  {
+   "word": "exactly",
+   "para": 10,
+   "sent": 20,
+   "start": 61.05,
+   "end": 61.611
+  },
+  {
+   "word": "one.",
+   "para": 10,
+   "sent": 20,
+   "start": 61.891,
+   "end": 62.031
+  },
+  {
+   "word": "The",
+   "para": 10,
+   "sent": 21,
+   "start": 62.631,
+   "end": 62.731
+  },
+  {
+   "word": "man",
+   "para": 10,
+   "sent": 21,
+   "start": 62.751,
+   "end": 62.891
+  },
+  {
+   "word": "who",
+   "para": 10,
+   "sent": 21,
+   "start": 62.931,
+   "end": 63.051
+  },
+  {
+   "word": "solved",
+   "para": 10,
+   "sent": 21,
+   "start": 63.131,
+   "end": 63.471
+  },
+  {
+   "word": "it,",
+   "para": 10,
+   "sent": 21,
+   "start": 63.531,
+   "end": 63.611
+  },
+  {
+   "word": "Grigori",
+   "para": 10,
+   "sent": 21,
+   "start": 63.872,
+   "end": 64.312
+  },
+  {
+   "word": "Perelman,",
+   "para": 10,
+   "sent": 21,
+   "start": 64.352,
+   "end": 64.852
+  },
+  {
+   "word": "turned",
+   "para": 10,
+   "sent": 21,
+   "start": 65.172,
+   "end": 65.472
+  },
+  {
+   "word": "down",
+   "para": 10,
+   "sent": 21,
+   "start": 65.532,
+   "end": 65.812
+  },
+  {
+   "word": "the",
+   "para": 10,
+   "sent": 21,
+   "start": 65.872,
+   "end": 65.952
+  },
+  {
+   "word": "million",
+   "para": 10,
+   "sent": 21,
+   "start": 65.993,
+   "end": 66.293
+  },
+  {
+   "word": "dollars.",
+   "para": 10,
+   "sent": 21,
+   "start": 66.333,
+   "end": 66.713
+  },
+  {
+   "word": "Tonight,",
+   "para": 11,
+   "sent": 22,
+   "start": 67.415,
+   "end": 67.797
+  },
+  {
+   "word": "the",
+   "para": 11,
+   "sent": 22,
+   "start": 68.178,
+   "end": 68.299
+  },
+  {
+   "word": "AI",
+   "para": 11,
+   "sent": 22,
+   "start": 68.42,
+   "end": 68.761
+  },
+  {
+   "word": "solved",
+   "para": 11,
+   "sent": 22,
+   "start": 68.862,
+   "end": 69.203
+  },
+  {
+   "word": "the",
+   "para": 11,
+   "sent": 22,
+   "start": 69.264,
+   "end": 69.364
+  },
+  {
+   "word": "other",
+   "para": 11,
+   "sent": 22,
+   "start": 69.465,
+   "end": 69.686
+  },
+  {
+   "word": "six",
+   "para": 11,
+   "sent": 22,
+   "start": 69.766,
+   "end": 70.108
+  },
+  {
+   "word": "before",
+   "para": 11,
+   "sent": 22,
+   "start": 70.289,
+   "end": 70.67
+  },
+  {
+   "word": "breakfast.",
+   "para": 11,
+   "sent": 22,
+   "start": 70.771,
+   "end": 71.314
+  },
+  {
+   "word": "And",
+   "para": 12,
+   "sent": 23,
+   "start": 71.955,
+   "end": 72.035
+  },
+  {
+   "word": "this",
+   "para": 12,
+   "sent": 23,
+   "start": 72.075,
+   "end": 72.235
+  },
+  {
+   "word": "didn't",
+   "para": 12,
+   "sent": 23,
+   "start": 72.275,
+   "end": 72.536
+  },
+  {
+   "word": "come",
+   "para": 12,
+   "sent": 23,
+   "start": 72.576,
+   "end": 72.716
+  },
+  {
+   "word": "out",
+   "para": 12,
+   "sent": 23,
+   "start": 72.776,
+   "end": 72.876
+  },
+  {
+   "word": "of",
+   "para": 12,
+   "sent": 23,
+   "start": 72.896,
+   "end": 72.956
+  },
+  {
+   "word": "nowhere.",
+   "para": 12,
+   "sent": 23,
+   "start": 73.036,
+   "end": 73.436
+  },
+  {
+   "word": "In",
+   "para": 12,
+   "sent": 24,
+   "start": 74.037,
+   "end": 74.097
+  },
+  {
+   "word": "July",
+   "para": 12,
+   "sent": 24,
+   "start": 74.137,
+   "end": 74.477
+  },
+  {
+   "word": "twenty",
+   "para": 12,
+   "sent": 24,
+   "start": 74.557,
+   "end": 74.797
+  },
+  {
+   "word": "twenty-five,",
+   "para": 12,
+   "sent": 24,
+   "start": 74.837,
+   "end": 75.478
+  },
+  {
+   "word": "AI",
+   "para": 12,
+   "sent": 24,
+   "start": 75.778,
+   "end": 76.038
+  },
+  {
+   "word": "models",
+   "para": 12,
+   "sent": 24,
+   "start": 76.098,
+   "end": 76.438
+  },
+  {
+   "word": "scored",
+   "para": 12,
+   "sent": 24,
+   "start": 76.498,
+   "end": 76.839
+  },
+  {
+   "word": "gold-medal",
+   "para": 12,
+   "sent": 24,
+   "start": 76.919,
+   "end": 77.519
+  },
+  {
+   "word": "level",
+   "para": 12,
+   "sent": 24,
+   "start": 77.559,
+   "end": 77.879
+  },
+  {
+   "word": "at",
+   "para": 12,
+   "sent": 24,
+   "start": 77.919,
+   "end": 77.979
+  },
+  {
+   "word": "the",
+   "para": 12,
+   "sent": 24,
+   "start": 78.019,
+   "end": 78.119
+  },
+  {
+   "word": "International",
+   "para": 12,
+   "sent": 24,
+   "start": 78.179,
+   "end": 78.82
+  },
+  {
+   "word": "Mathematical",
+   "para": 12,
+   "sent": 24,
+   "start": 78.86,
+   "end": 79.48
+  },
+  {
+   "word": "Olympiad,",
+   "para": 12,
+   "sent": 24,
+   "start": 79.54,
+   "end": 80.161
+  },
+  {
+   "word": "the",
+   "para": 12,
+   "sent": 24,
+   "start": 80.421,
+   "end": 80.521
+  },
+  {
+   "word": "hardest",
+   "para": 12,
+   "sent": 24,
+   "start": 80.601,
+   "end": 80.981
+  },
+  {
+   "word": "maths",
+   "para": 12,
+   "sent": 24,
+   "start": 81.041,
+   "end": 81.322
+  },
+  {
+   "word": "contest",
+   "para": 12,
+   "sent": 24,
+   "start": 81.362,
+   "end": 81.802
+  },
+  {
+   "word": "for",
+   "para": 12,
+   "sent": 24,
+   "start": 81.842,
+   "end": 81.942
+  },
+  {
+   "word": "teenagers",
+   "para": 12,
+   "sent": 24,
+   "start": 82.002,
+   "end": 82.542
+  },
+  {
+   "word": "on",
+   "para": 12,
+   "sent": 24,
+   "start": 82.683,
+   "end": 82.743
+  },
+  {
+   "word": "the",
+   "para": 12,
+   "sent": 24,
+   "start": 82.783,
+   "end": 82.863
+  },
+  {
+   "word": "planet.",
+   "para": 12,
+   "sent": 24,
+   "start": 82.923,
+   "end": 83.363
+  },
+  {
+   "word": "In",
+   "para": 12,
+   "sent": 25,
+   "start": 83.963,
+   "end": 84.043
+  },
+  {
+   "word": "May",
+   "para": 12,
+   "sent": 25,
+   "start": 84.084,
+   "end": 84.264
+  },
+  {
+   "word": "twenty",
+   "para": 12,
+   "sent": 25,
+   "start": 84.344,
+   "end": 84.564
+  },
+  {
+   "word": "twenty-six,",
+   "para": 12,
+   "sent": 25,
+   "start": 84.624,
+   "end": 85.304
+  },
+  {
+   "word": "an",
+   "para": 12,
+   "sent": 25,
+   "start": 85.605,
+   "end": 85.705
+  },
+  {
+   "word": "AI",
+   "para": 12,
+   "sent": 25,
+   "start": 85.825,
+   "end": 86.165
+  },
+  {
+   "word": "disproved",
+   "para": 12,
+   "sent": 25,
+   "start": 86.265,
+   "end": 86.825
+  },
+  {
+   "word": "a",
+   "para": 12,
+   "sent": 25,
+   "start": 86.885,
+   "end": 86.905
+  },
+  {
+   "word": "famous",
+   "para": 12,
+   "sent": 25,
+   "start": 87.006,
+   "end": 87.366
+  },
+  {
+   "word": "guess",
+   "para": 12,
+   "sent": 25,
+   "start": 87.426,
+   "end": 87.706
+  },
+  {
+   "word": "about",
+   "para": 12,
+   "sent": 25,
+   "start": 87.786,
+   "end": 87.986
+  },
+  {
+   "word": "distances",
+   "para": 12,
+   "sent": 25,
+   "start": 88.066,
+   "end": 88.587
+  },
+  {
+   "word": "between",
+   "para": 12,
+   "sent": 25,
+   "start": 88.647,
+   "end": 88.987
+  },
+  {
+   "word": "points,",
+   "para": 12,
+   "sent": 25,
+   "start": 89.067,
+   "end": 89.427
+  },
+  {
+   "word": "first",
+   "para": 12,
+   "sent": 25,
+   "start": 89.747,
+   "end": 89.988
+  },
+  {
+   "word": "made",
+   "para": 12,
+   "sent": 25,
+   "start": 90.048,
+   "end": 90.248
+  },
+  {
+   "word": "by",
+   "para": 12,
+   "sent": 25,
+   "start": 90.308,
+   "end": 90.428
+  },
+  {
+   "word": "Paul",
+   "para": 12,
+   "sent": 25,
+   "start": 90.508,
+   "end": 90.748
+  },
+  {
+   "word": "Erd\u0151s",
+   "para": 12,
+   "sent": 25,
+   "start": 90.848,
+   "end": 91.248
+  },
+  {
+   "word": "back",
+   "para": 12,
+   "sent": 25,
+   "start": 91.308,
+   "end": 91.489
+  },
+  {
+   "word": "in",
+   "para": 12,
+   "sent": 25,
+   "start": 91.529,
+   "end": 91.609
+  },
+  {
+   "word": "nineteen",
+   "para": 12,
+   "sent": 25,
+   "start": 91.669,
+   "end": 92.049
+  },
+  {
+   "word": "forty-six.",
+   "para": 12,
+   "sent": 25,
+   "start": 92.109,
+   "end": 92.789
+  },
+  {
+   "word": "Outside",
+   "para": 12,
+   "sent": 26,
+   "start": 93.49,
+   "end": 93.87
+  },
+  {
+   "word": "mathematicians",
+   "para": 12,
+   "sent": 26,
+   "start": 93.93,
+   "end": 94.651
+  },
+  {
+   "word": "checked",
+   "para": 12,
+   "sent": 26,
+   "start": 94.731,
+   "end": 95.031
+  },
+  {
+   "word": "it.",
+   "para": 12,
+   "sent": 26,
+   "start": 95.091,
+   "end": 95.171
+  },
+  {
+   "word": "It",
+   "para": 12,
+   "sent": 27,
+   "start": 95.711,
+   "end": 95.772
+  },
+  {
+   "word": "held.",
+   "para": 12,
+   "sent": 27,
+   "start": 95.832,
+   "end": 96.132
+  },
+  {
+   "word": "By",
+   "para": 13,
+   "sent": 28,
+   "start": 96.813,
+   "end": 96.933
+  },
+  {
+   "word": "that",
+   "para": 13,
+   "sent": 28,
+   "start": 96.973,
+   "end": 97.154
+  },
+  {
+   "word": "autumn,",
+   "para": 13,
+   "sent": 28,
+   "start": 97.254,
+   "end": 97.495
+  },
+  {
+   "word": "a",
+   "para": 13,
+   "sent": 28,
+   "start": 97.836,
+   "end": 97.876
+  },
+  {
+   "word": "website",
+   "para": 13,
+   "sent": 28,
+   "start": 97.916,
+   "end": 98.377
+  },
+  {
+   "word": "that",
+   "para": 13,
+   "sent": 28,
+   "start": 98.417,
+   "end": 98.537
+  },
+  {
+   "word": "tracks",
+   "para": 13,
+   "sent": 28,
+   "start": 98.597,
+   "end": 98.898
+  },
+  {
+   "word": "famous",
+   "para": 13,
+   "sent": 28,
+   "start": 98.978,
+   "end": 99.319
+  },
+  {
+   "word": "unsolved",
+   "para": 13,
+   "sent": 28,
+   "start": 99.44,
+   "end": 99.881
+  },
+  {
+   "word": "problems",
+   "para": 13,
+   "sent": 28,
+   "start": 99.941,
+   "end": 100.402
+  },
+  {
+   "word": "had",
+   "para": 13,
+   "sent": 28,
+   "start": 100.502,
+   "end": 100.663
+  },
+  {
+   "word": "to",
+   "para": 13,
+   "sent": 28,
+   "start": 100.703,
+   "end": 100.783
+  },
+  {
+   "word": "stop",
+   "para": 13,
+   "sent": 28,
+   "start": 100.863,
+   "end": 101.164
+  },
+  {
+   "word": "taking",
+   "para": 13,
+   "sent": 28,
+   "start": 101.224,
+   "end": 101.565
+  },
+  {
+   "word": "new",
+   "para": 13,
+   "sent": 28,
+   "start": 101.645,
+   "end": 101.786
+  },
+  {
+   "word": "claims.",
+   "para": 13,
+   "sent": 28,
+   "start": 101.846,
+   "end": 102.287
+  },
+  {
+   "word": "Too",
+   "para": 13,
+   "sent": 29,
+   "start": 102.728,
+   "end": 102.949
+  },
+  {
+   "word": "many",
+   "para": 13,
+   "sent": 29,
+   "start": 103.029,
+   "end": 103.27
+  },
+  {
+   "word": "were",
+   "para": 13,
+   "sent": 29,
+   "start": 103.35,
+   "end": 103.47
+  },
+  {
+   "word": "coming",
+   "para": 13,
+   "sent": 29,
+   "start": 103.53,
+   "end": 103.771
+  },
+  {
+   "word": "from",
+   "para": 13,
+   "sent": 29,
+   "start": 103.811,
+   "end": 103.951
+  },
+  {
+   "word": "machines.",
+   "para": 13,
+   "sent": 29,
+   "start": 104.012,
+   "end": 104.533
+  },
+  {
+   "word": "So",
+   "para": 14,
+   "sent": 30,
+   "start": 105.295,
+   "end": 105.416
+  },
+  {
+   "word": "the",
+   "para": 14,
+   "sent": 30,
+   "start": 105.456,
+   "end": 105.536
+  },
+  {
+   "word": "world",
+   "para": 14,
+   "sent": 30,
+   "start": 105.576,
+   "end": 105.857
+  },
+  {
+   "word": "learns",
+   "para": 14,
+   "sent": 30,
+   "start": 105.937,
+   "end": 106.238
+  },
+  {
+   "word": "three",
+   "para": 14,
+   "sent": 30,
+   "start": 106.399,
+   "end": 106.679
+  },
+  {
+   "word": "rules,",
+   "para": 14,
+   "sent": 30,
+   "start": 106.74,
+   "end": 107.141
+  },
+  {
+   "word": "fast.",
+   "para": 14,
+   "sent": 30,
+   "start": 107.683,
+   "end": 108.104
+  },
+  {
+   "word": "Rule",
+   "para": 15,
+   "sent": 31,
+   "start": 108.786,
+   "end": 109.027
+  },
+  {
+   "word": "one.",
+   "para": 15,
+   "sent": 31,
+   "start": 109.187,
+   "end": 109.348
+  },
+  {
+   "word": "Every",
+   "para": 15,
+   "sent": 32,
+   "start": 109.99,
+   "end": 110.21
+  },
+  {
+   "word": "proof",
+   "para": 15,
+   "sent": 32,
+   "start": 110.311,
+   "end": 110.592
+  },
+  {
+   "word": "is",
+   "para": 15,
+   "sent": 32,
+   "start": 110.672,
+   "end": 110.732
+  },
+  {
+   "word": "checked",
+   "para": 15,
+   "sent": 32,
+   "start": 110.812,
+   "end": 111.053
+  },
+  {
+   "word": "by",
+   "para": 15,
+   "sent": 32,
+   "start": 111.093,
+   "end": 111.214
+  },
+  {
+   "word": "computers,",
+   "para": 15,
+   "sent": 32,
+   "start": 111.254,
+   "end": 111.836
+  },
+  {
+   "word": "line",
+   "para": 15,
+   "sent": 32,
+   "start": 112.136,
+   "end": 112.437
+  },
+  {
+   "word": "by",
+   "para": 15,
+   "sent": 32,
+   "start": 112.477,
+   "end": 112.638
+  },
+  {
+   "word": "line.",
+   "para": 15,
+   "sent": 32,
+   "start": 112.718,
+   "end": 113.059
+  },
+  {
+   "word": "They're",
+   "para": 15,
+   "sent": 33,
+   "start": 113.461,
+   "end": 113.661
+  },
+  {
+   "word": "not",
+   "para": 15,
+   "sent": 33,
+   "start": 113.681,
+   "end": 113.802
+  },
+  {
+   "word": "guesses.",
+   "para": 15,
+   "sent": 33,
+   "start": 113.842,
+   "end": 114.283
+  },
+  {
+   "word": "They're",
+   "para": 15,
+   "sent": 34,
+   "start": 114.664,
+   "end": 114.865
+  },
+  {
+   "word": "right.",
+   "para": 15,
+   "sent": 34,
+   "start": 114.965,
+   "end": 115.186
+  },
+  {
+   "word": "Rule",
+   "para": 16,
+   "sent": 35,
+   "start": 115.867,
+   "end": 116.088
+  },
+  {
+   "word": "two.",
+   "para": 16,
+   "sent": 35,
+   "start": 116.148,
+   "end": 116.408
+  },
+  {
+   "word": "Nobody",
+   "para": 16,
+   "sent": 36,
+   "start": 117.109,
+   "end": 117.51
+  },
+  {
+   "word": "can",
+   "para": 16,
+   "sent": 36,
+   "start": 117.57,
+   "end": 117.71
+  },
+  {
+   "word": "read",
+   "para": 16,
+   "sent": 36,
+   "start": 117.77,
+   "end": 117.95
+  },
+  {
+   "word": "them.",
+   "para": 16,
+   "sent": 36,
+   "start": 118.01,
+   "end": 118.171
+  },
+  {
+   "word": "Some",
+   "para": 16,
+   "sent": 37,
+   "start": 118.631,
+   "end": 118.872
+  },
+  {
+   "word": "are",
+   "para": 16,
+   "sent": 37,
+   "start": 118.972,
+   "end": 119.072
+  },
+  {
+   "word": "forty",
+   "para": 16,
+   "sent": 37,
+   "start": 119.212,
+   "end": 119.512
+  },
+  {
+   "word": "thousand",
+   "para": 16,
+   "sent": 37,
+   "start": 119.653,
+   "end": 120.113
+  },
+  {
+   "word": "pages",
+   "para": 16,
+   "sent": 37,
+   "start": 120.173,
+   "end": 120.514
+  },
+  {
+   "word": "long.",
+   "para": 16,
+   "sent": 37,
+   "start": 120.594,
+   "end": 120.934
+  },
+  {
+   "word": "The",
+   "para": 16,
+   "sent": 38,
+   "start": 121.435,
+   "end": 121.555
+  },
+  {
+   "word": "AI",
+   "para": 16,
+   "sent": 38,
+   "start": 121.675,
+   "end": 122.016
+  },
+  {
+   "word": "gives",
+   "para": 16,
+   "sent": 38,
+   "start": 122.116,
+   "end": 122.336
+  },
+  {
+   "word": "the",
+   "para": 16,
+   "sent": 38,
+   "start": 122.376,
+   "end": 122.476
+  },
+  {
+   "word": "answer.",
+   "para": 16,
+   "sent": 38,
+   "start": 122.597,
+   "end": 122.917
+  },
+  {
+   "word": "It",
+   "para": 16,
+   "sent": 39,
+   "start": 123.378,
+   "end": 123.438
+  },
+  {
+   "word": "never",
+   "para": 16,
+   "sent": 39,
+   "start": 123.598,
+   "end": 123.838
+  },
+  {
+   "word": "explains",
+   "para": 16,
+   "sent": 39,
+   "start": 123.918,
+   "end": 124.359
+  },
+  {
+   "word": "why.",
+   "para": 16,
+   "sent": 39,
+   "start": 124.419,
+   "end": 124.7
+  },
+  {
+   "word": "Rule",
+   "para": 17,
+   "sent": 40,
+   "start": 125.34,
+   "end": 125.58
+  },
+  {
+   "word": "three.",
+   "para": 17,
+   "sent": 40,
+   "start": 125.64,
+   "end": 125.941
+  },
+  {
+   "word": "One",
+   "para": 17,
+   "sent": 41,
+   "start": 126.621,
+   "end": 126.721
+  },
+  {
+   "word": "of",
+   "para": 17,
+   "sent": 41,
+   "start": 126.741,
+   "end": 126.801
+  },
+  {
+   "word": "those",
+   "para": 17,
+   "sent": 41,
+   "start": 126.841,
+   "end": 127.021
+  },
+  {
+   "word": "seven",
+   "para": 17,
+   "sent": 41,
+   "start": 127.081,
+   "end": 127.342
+  },
+  {
+   "word": "problems,",
+   "para": 17,
+   "sent": 41,
+   "start": 127.382,
+   "end": 127.882
+  },
+  {
+   "word": "called",
+   "para": 17,
+   "sent": 41,
+   "start": 128.082,
+   "end": 128.342
+  },
+  {
+   "word": "P",
+   "para": 17,
+   "sent": 41,
+   "start": 128.422,
+   "end": 128.642
+  },
+  {
+   "word": "versus",
+   "para": 17,
+   "sent": 41,
+   "start": 128.703,
+   "end": 129.043
+  },
+  {
+   "word": "NP,",
+   "para": 17,
+   "sent": 41,
+   "start": 129.203,
+   "end": 129.583
+  },
+  {
+   "word": "is",
+   "para": 17,
+   "sent": 41,
+   "start": 129.923,
+   "end": 130.003
+  },
+  {
+   "word": "tied",
+   "para": 17,
+   "sent": 41,
+   "start": 130.063,
+   "end": 130.344
+  },
+  {
+   "word": "to",
+   "para": 17,
+   "sent": 41,
+   "start": 130.384,
+   "end": 130.484
+  },
+  {
+   "word": "the",
+   "para": 17,
+   "sent": 41,
+   "start": 130.504,
+   "end": 130.604
+  },
+  {
+   "word": "locks",
+   "para": 17,
+   "sent": 41,
+   "start": 130.664,
+   "end": 130.944
+  },
+  {
+   "word": "that",
+   "para": 17,
+   "sent": 41,
+   "start": 131.004,
+   "end": 131.124
+  },
+  {
+   "word": "protect",
+   "para": 17,
+   "sent": 41,
+   "start": 131.164,
+   "end": 131.484
+  },
+  {
+   "word": "the",
+   "para": 17,
+   "sent": 41,
+   "start": 131.524,
+   "end": 131.625
+  },
+  {
+   "word": "internet.",
+   "para": 17,
+   "sent": 41,
+   "start": 131.685,
+   "end": 132.125
+  },
+  {
+   "word": "Your",
+   "para": 17,
+   "sent": 42,
+   "start": 132.465,
+   "end": 132.625
+  },
+  {
+   "word": "passwords.",
+   "para": 17,
+   "sent": 42,
+   "start": 132.665,
+   "end": 133.266
+  },
+  {
+   "word": "Your",
+   "para": 17,
+   "sent": 43,
+   "start": 133.446,
+   "end": 133.586
+  },
+  {
+   "word": "bank.",
+   "para": 17,
+   "sent": 43,
+   "start": 133.646,
+   "end": 133.966
+  },
+  {
+   "word": "Your",
+   "para": 17,
+   "sent": 44,
+   "start": 134.186,
+   "end": 134.346
+  },
+  {
+   "word": "messages.",
+   "para": 17,
+   "sent": 44,
+   "start": 134.426,
+   "end": 134.907
+  },
+  {
+   "word": "And",
+   "para": 18,
+   "sent": 45,
+   "start": 135.469,
+   "end": 135.55
+  },
+  {
+   "word": "the",
+   "para": 18,
+   "sent": 45,
+   "start": 135.59,
+   "end": 135.691
+  },
+  {
+   "word": "AI",
+   "para": 18,
+   "sent": 45,
+   "start": 135.812,
+   "end": 136.194
+  },
+  {
+   "word": "just",
+   "para": 18,
+   "sent": 45,
+   "start": 136.356,
+   "end": 136.557
+  },
+  {
+   "word": "solved",
+   "para": 18,
+   "sent": 45,
+   "start": 136.598,
+   "end": 136.92
+  },
+  {
+   "word": "that",
+   "para": 18,
+   "sent": 45,
+   "start": 136.98,
+   "end": 137.162
+  },
+  {
+   "word": "one",
+   "para": 18,
+   "sent": 45,
+   "start": 137.283,
+   "end": 137.383
+  },
+  {
+   "word": "too.",
+   "para": 18,
+   "sent": 45,
+   "start": 137.404,
+   "end": 137.525
+  },
+  {
+   "word": "Day",
+   "para": 19,
+   "sent": 46,
+   "start": 138.431,
+   "end": 138.612
+  },
+  {
+   "word": "one",
+   "para": 19,
+   "sent": 46,
+   "start": 138.773,
+   "end": 138.953
+  },
+  {
+   "word": "feels",
+   "para": 19,
+   "sent": 46,
+   "start": 139.054,
+   "end": 139.275
+  },
+  {
+   "word": "like",
+   "para": 19,
+   "sent": 46,
+   "start": 139.315,
+   "end": 139.476
+  },
+  {
+   "word": "a",
+   "para": 19,
+   "sent": 46,
+   "start": 139.516,
+   "end": 139.557
+  },
+  {
+   "word": "holiday.",
+   "para": 19,
+   "sent": 46,
+   "start": 139.597,
+   "end": 140.059
+  },
+  {
+   "word": "One",
+   "para": 20,
+   "sent": 47,
+   "start": 140.641,
+   "end": 140.742
+  },
+  {
+   "word": "of",
+   "para": 20,
+   "sent": 47,
+   "start": 140.762,
+   "end": 140.822
+  },
+  {
+   "word": "the",
+   "para": 20,
+   "sent": 47,
+   "start": 140.862,
+   "end": 140.922
+  },
+  {
+   "word": "solved",
+   "para": 20,
+   "sent": 47,
+   "start": 140.982,
+   "end": 141.263
+  },
+  {
+   "word": "problems",
+   "para": 20,
+   "sent": 47,
+   "start": 141.323,
+   "end": 141.743
+  },
+  {
+   "word": "describes",
+   "para": 20,
+   "sent": 47,
+   "start": 141.804,
+   "end": 142.284
+  },
+  {
+   "word": "how",
+   "para": 20,
+   "sent": 47,
+   "start": 142.324,
+   "end": 142.465
+  },
+  {
+   "word": "air",
+   "para": 20,
+   "sent": 47,
+   "start": 142.685,
+   "end": 142.825
+  },
+  {
+   "word": "and",
+   "para": 20,
+   "sent": 47,
+   "start": 142.885,
+   "end": 142.986
+  },
+  {
+   "word": "water",
+   "para": 20,
+   "sent": 47,
+   "start": 143.046,
+   "end": 143.346
+  },
+  {
+   "word": "flow.",
+   "para": 20,
+   "sent": 47,
+   "start": 143.386,
+   "end": 143.707
+  },
+  {
+   "word": "Weather",
+   "para": 20,
+   "sent": 48,
+   "start": 144.148,
+   "end": 144.388
+  },
+  {
+   "word": "forecasts",
+   "para": 20,
+   "sent": 48,
+   "start": 144.448,
+   "end": 145.009
+  },
+  {
+   "word": "get",
+   "para": 20,
+   "sent": 48,
+   "start": 145.089,
+   "end": 145.27
+  },
+  {
+   "word": "sharper.",
+   "para": 20,
+   "sent": 48,
+   "start": 145.33,
+   "end": 145.73
+  },
+  {
+   "word": "People",
+   "para": 20,
+   "sent": 49,
+   "start": 146.231,
+   "end": 146.492
+  },
+  {
+   "word": "online",
+   "para": 20,
+   "sent": 49,
+   "start": 146.572,
+   "end": 146.993
+  },
+  {
+   "word": "call",
+   "para": 20,
+   "sent": 49,
+   "start": 147.053,
+   "end": 147.273
+  },
+  {
+   "word": "it",
+   "para": 20,
+   "sent": 49,
+   "start": 147.333,
+   "end": 147.373
+  },
+  {
+   "word": "the",
+   "para": 20,
+   "sent": 49,
+   "start": 147.473,
+   "end": 147.574
+  },
+  {
+   "word": "best",
+   "para": 20,
+   "sent": 49,
+   "start": 147.694,
+   "end": 147.954
+  },
+  {
+   "word": "day",
+   "para": 20,
+   "sent": 49,
+   "start": 148.014,
+   "end": 148.275
+  },
+  {
+   "word": "in",
+   "para": 20,
+   "sent": 49,
+   "start": 148.355,
+   "end": 148.435
+  },
+  {
+   "word": "the",
+   "para": 20,
+   "sent": 49,
+   "start": 148.455,
+   "end": 148.555
+  },
+  {
+   "word": "history",
+   "para": 20,
+   "sent": 49,
+   "start": 148.656,
+   "end": 149.096
+  },
+  {
+   "word": "of",
+   "para": 20,
+   "sent": 49,
+   "start": 149.116,
+   "end": 149.176
+  },
+  {
+   "word": "science.",
+   "para": 20,
+   "sent": 49,
+   "start": 149.297,
+   "end": 149.717
+  },
+  {
+   "word": "Mia",
+   "para": 21,
+   "sent": 50,
+   "start": 150.359,
+   "end": 150.64
+  },
+  {
+   "word": "asks",
+   "para": 21,
+   "sent": 50,
+   "start": 150.761,
+   "end": 150.982
+  },
+  {
+   "word": "you",
+   "para": 21,
+   "sent": 50,
+   "start": 151.022,
+   "end": 151.122
+  },
+  {
+   "word": "to",
+   "para": 21,
+   "sent": 50,
+   "start": 151.142,
+   "end": 151.203
+  },
+  {
+   "word": "help",
+   "para": 21,
+   "sent": 50,
+   "start": 151.243,
+   "end": 151.403
+  },
+  {
+   "word": "with",
+   "para": 21,
+   "sent": 50,
+   "start": 151.443,
+   "end": 151.544
+  },
+  {
+   "word": "her",
+   "para": 21,
+   "sent": 50,
+   "start": 151.584,
+   "end": 151.684
+  },
+  {
+   "word": "fractions",
+   "para": 21,
+   "sent": 50,
+   "start": 151.725,
+   "end": 152.186
+  },
+  {
+   "word": "homework.",
+   "para": 21,
+   "sent": 50,
+   "start": 152.227,
+   "end": 152.568
+  },
+  {
+   "word": "\"Why",
+   "para": 22,
+   "sent": 51,
+   "start": 153.11,
+   "end": 153.25
+  },
+  {
+   "word": "do",
+   "para": 22,
+   "sent": 51,
+   "start": 153.27,
+   "end": 153.37
+  },
+  {
+   "word": "I",
+   "para": 22,
+   "sent": 51,
+   "start": 153.431,
+   "end": 153.471
+  },
+  {
+   "word": "need",
+   "para": 22,
+   "sent": 51,
+   "start": 153.511,
+   "end": 153.671
+  },
+  {
+   "word": "to",
+   "para": 22,
+   "sent": 51,
+   "start": 153.711,
+   "end": 153.772
+  },
+  {
+   "word": "learn",
+   "para": 22,
+   "sent": 51,
+   "start": 153.852,
+   "end": 154.112
+  },
+  {
+   "word": "this,\"",
+   "para": 22,
+   "sent": 51,
+   "start": 154.153,
+   "end": 154.393
+  },
+  {
+   "word": "she",
+   "para": 22,
+   "sent": 51,
+   "start": 154.554,
+   "end": 154.654
+  },
+  {
+   "word": "says,",
+   "para": 22,
+   "sent": 51,
+   "start": 154.714,
+   "end": 154.995
+  },
+  {
+   "word": "\"if",
+   "para": 22,
+   "sent": 51,
+   "start": 155.015,
+   "end": 155.416
+  },
+  {
+   "word": "the",
+   "para": 22,
+   "sent": 51,
+   "start": 155.436,
+   "end": 155.516
+  },
+  {
+   "word": "computer",
+   "para": 22,
+   "sent": 51,
+   "start": 155.536,
+   "end": 155.998
+  },
+  {
+   "word": "already",
+   "para": 22,
+   "sent": 51,
+   "start": 156.098,
+   "end": 156.399
+  },
+  {
+   "word": "knows",
+   "para": 22,
+   "sent": 51,
+   "start": 156.459,
+   "end": 156.7
+  },
+  {
+   "word": "everything?\"",
+   "para": 22,
+   "sent": 51,
+   "start": 156.78,
+   "end": 157.241
+  },
+  {
+   "word": "You",
+   "para": 23,
+   "sent": 52,
+   "start": 157.824,
+   "end": 157.965
+  },
+  {
+   "word": "laugh.",
+   "para": 23,
+   "sent": 52,
+   "start": 158.005,
+   "end": 158.348
+  },
+  {
+   "word": "Then",
+   "para": 23,
+   "sent": 53,
+   "start": 158.992,
+   "end": 159.213
+  },
+  {
+   "word": "you",
+   "para": 23,
+   "sent": 53,
+   "start": 159.435,
+   "end": 159.596
+  },
+  {
+   "word": "stop",
+   "para": 23,
+   "sent": 53,
+   "start": 159.636,
+   "end": 159.918
+  },
+  {
+   "word": "laughing.",
+   "para": 23,
+   "sent": 53,
+   "start": 159.958,
+   "end": 160.301
+  },
+  {
+   "word": "Day",
+   "para": 24,
+   "sent": 54,
+   "start": 160.964,
+   "end": 161.165
+  },
+  {
+   "word": "two,",
+   "para": 24,
+   "sent": 54,
+   "start": 161.225,
+   "end": 161.527
+  },
+  {
+   "word": "the",
+   "para": 24,
+   "sent": 54,
+   "start": 161.928,
+   "end": 162.029
+  },
+  {
+   "word": "banks",
+   "para": 24,
+   "sent": 54,
+   "start": 162.089,
+   "end": 162.451
+  },
+  {
+   "word": "freeze.",
+   "para": 24,
+   "sent": 54,
+   "start": 162.591,
+   "end": 162.993
+  },
+  {
+   "word": "Someone",
+   "para": 25,
+   "sent": 55,
+   "start": 163.655,
+   "end": 163.975
+  },
+  {
+   "word": "ran",
+   "para": 25,
+   "sent": 55,
+   "start": 164.035,
+   "end": 164.235
+  },
+  {
+   "word": "the",
+   "para": 25,
+   "sent": 55,
+   "start": 164.275,
+   "end": 164.375
+  },
+  {
+   "word": "AI's",
+   "para": 25,
+   "sent": 55,
+   "start": 164.455,
+   "end": 164.815
+  },
+  {
+   "word": "proof",
+   "para": 25,
+   "sent": 55,
+   "start": 164.915,
+   "end": 165.235
+  },
+  {
+   "word": "and",
+   "para": 25,
+   "sent": 55,
+   "start": 165.356,
+   "end": 165.436
+  },
+  {
+   "word": "found",
+   "para": 25,
+   "sent": 55,
+   "start": 165.496,
+   "end": 165.676
+  },
+  {
+   "word": "a",
+   "para": 25,
+   "sent": 55,
+   "start": 165.716,
+   "end": 165.776
+  },
+  {
+   "word": "shortcut",
+   "para": 25,
+   "sent": 55,
+   "start": 165.856,
+   "end": 166.336
+  },
+  {
+   "word": "hidden",
+   "para": 25,
+   "sent": 55,
+   "start": 166.396,
+   "end": 166.676
+  },
+  {
+   "word": "inside",
+   "para": 25,
+   "sent": 55,
+   "start": 166.716,
+   "end": 167.156
+  },
+  {
+   "word": "it.",
+   "para": 25,
+   "sent": 55,
+   "start": 167.197,
+   "end": 167.277
+  },
+  {
+   "word": "A",
+   "para": 25,
+   "sent": 56,
+   "start": 167.677,
+   "end": 167.717
+  },
+  {
+   "word": "fast",
+   "para": 25,
+   "sent": 56,
+   "start": 167.817,
+   "end": 168.137
+  },
+  {
+   "word": "way",
+   "para": 25,
+   "sent": 56,
+   "start": 168.217,
+   "end": 168.417
+  },
+  {
+   "word": "to",
+   "para": 25,
+   "sent": 56,
+   "start": 168.437,
+   "end": 168.537
+  },
+  {
+   "word": "crack",
+   "para": 25,
+   "sent": 56,
+   "start": 168.617,
+   "end": 168.857
+  },
+  {
+   "word": "the",
+   "para": 25,
+   "sent": 56,
+   "start": 168.897,
+   "end": 168.997
+  },
+  {
+   "word": "kind",
+   "para": 25,
+   "sent": 56,
+   "start": 169.017,
+   "end": 169.238
+  },
+  {
+   "word": "of",
+   "para": 25,
+   "sent": 56,
+   "start": 169.278,
+   "end": 169.318
+  },
+  {
+   "word": "lock",
+   "para": 25,
+   "sent": 56,
+   "start": 169.418,
+   "end": 169.678
+  },
+  {
+   "word": "that",
+   "para": 25,
+   "sent": 56,
+   "start": 169.718,
+   "end": 169.838
+  },
+  {
+   "word": "protects",
+   "para": 25,
+   "sent": 56,
+   "start": 169.878,
+   "end": 170.318
+  },
+  {
+   "word": "online",
+   "para": 25,
+   "sent": 56,
+   "start": 170.478,
+   "end": 170.838
+  },
+  {
+   "word": "payments.",
+   "para": 25,
+   "sent": 56,
+   "start": 170.878,
+   "end": 171.339
+  },
+  {
+   "word": "Nobody",
+   "para": 25,
+   "sent": 57,
+   "start": 171.979,
+   "end": 172.319
+  },
+  {
+   "word": "has",
+   "para": 25,
+   "sent": 57,
+   "start": 172.359,
+   "end": 172.519
+  },
+  {
+   "word": "used",
+   "para": 25,
+   "sent": 57,
+   "start": 172.699,
+   "end": 172.879
+  },
+  {
+   "word": "it",
+   "para": 25,
+   "sent": 57,
+   "start": 172.94,
+   "end": 173.0
+  },
+  {
+   "word": "yet.",
+   "para": 25,
+   "sent": 57,
+   "start": 173.06,
+   "end": 173.3
+  },
+  {
+   "word": "But",
+   "para": 25,
+   "sent": 58,
+   "start": 173.84,
+   "end": 173.96
+  },
+  {
+   "word": "everyone",
+   "para": 25,
+   "sent": 58,
+   "start": 174.16,
+   "end": 174.54
+  },
+  {
+   "word": "knows",
+   "para": 25,
+   "sent": 58,
+   "start": 174.58,
+   "end": 174.82
+  },
+  {
+   "word": "they",
+   "para": 25,
+   "sent": 58,
+   "start": 174.881,
+   "end": 175.021
+  },
+  {
+   "word": "could.",
+   "para": 25,
+   "sent": 58,
+   "start": 175.101,
+   "end": 175.361
+  },
+  {
+   "word": "Card",
+   "para": 26,
+   "sent": 59,
+   "start": 176.182,
+   "end": 176.443
+  },
+  {
+   "word": "machines",
+   "para": 26,
+   "sent": 59,
+   "start": 176.483,
+   "end": 176.884
+  },
+  {
+   "word": "go",
+   "para": 26,
+   "sent": 59,
+   "start": 176.944,
+   "end": 177.125
+  },
+  {
+   "word": "dark.",
+   "para": 26,
+   "sent": 59,
+   "start": 177.185,
+   "end": 177.526
+  },
+  {
+   "word": "Online",
+   "para": 26,
+   "sent": 60,
+   "start": 178.108,
+   "end": 178.469
+  },
+  {
+   "word": "shopping",
+   "para": 26,
+   "sent": 60,
+   "start": 178.529,
+   "end": 178.95
+  },
+  {
+   "word": "stops.",
+   "para": 26,
+   "sent": 60,
+   "start": 179.031,
+   "end": 179.472
+  },
+  {
+   "word": "Every",
+   "para": 26,
+   "sent": 61,
+   "start": 180.214,
+   "end": 180.475
+  },
+  {
+   "word": "bank",
+   "para": 26,
+   "sent": 61,
+   "start": 180.535,
+   "end": 180.816
+  },
+  {
+   "word": "needs",
+   "para": 26,
+   "sent": 61,
+   "start": 180.896,
+   "end": 181.117
+  },
+  {
+   "word": "a",
+   "para": 26,
+   "sent": 61,
+   "start": 181.157,
+   "end": 181.197
+  },
+  {
+   "word": "new",
+   "para": 26,
+   "sent": 61,
+   "start": 181.237,
+   "end": 181.398
+  },
+  {
+   "word": "lock,",
+   "para": 26,
+   "sent": 61,
+   "start": 181.458,
+   "end": 181.779
+  },
+  {
+   "word": "one",
+   "para": 26,
+   "sent": 61,
+   "start": 182.26,
+   "end": 182.381
+  },
+  {
+   "word": "the",
+   "para": 26,
+   "sent": 61,
+   "start": 182.421,
+   "end": 182.521
+  },
+  {
+   "word": "shortcut",
+   "para": 26,
+   "sent": 61,
+   "start": 182.561,
+   "end": 183.023
+  },
+  {
+   "word": "can't",
+   "para": 26,
+   "sent": 61,
+   "start": 183.083,
+   "end": 183.324
+  },
+  {
+   "word": "open.",
+   "para": 26,
+   "sent": 61,
+   "start": 183.444,
+   "end": 183.645
+  },
+  {
+   "word": "And",
+   "para": 27,
+   "sent": 62,
+   "start": 184.266,
+   "end": 184.346
+  },
+  {
+   "word": "to",
+   "para": 27,
+   "sent": 62,
+   "start": 184.387,
+   "end": 184.467
+  },
+  {
+   "word": "build",
+   "para": 27,
+   "sent": 62,
+   "start": 184.547,
+   "end": 184.808
+  },
+  {
+   "word": "that",
+   "para": 27,
+   "sent": 62,
+   "start": 184.848,
+   "end": 185.008
+  },
+  {
+   "word": "lock,",
+   "para": 27,
+   "sent": 62,
+   "start": 185.068,
+   "end": 185.349
+  },
+  {
+   "word": "someone",
+   "para": 27,
+   "sent": 62,
+   "start": 185.79,
+   "end": 186.131
+  },
+  {
+   "word": "has",
+   "para": 27,
+   "sent": 62,
+   "start": 186.171,
+   "end": 186.331
+  },
+  {
+   "word": "to",
+   "para": 27,
+   "sent": 62,
+   "start": 186.372,
+   "end": 186.432
+  },
+  {
+   "word": "understand",
+   "para": 27,
+   "sent": 62,
+   "start": 186.512,
+   "end": 187.053
+  },
+  {
+   "word": "why",
+   "para": 27,
+   "sent": 62,
+   "start": 187.214,
+   "end": 187.494
+  },
+  {
+   "word": "the",
+   "para": 27,
+   "sent": 62,
+   "start": 187.554,
+   "end": 187.655
+  },
+  {
+   "word": "shortcut",
+   "para": 27,
+   "sent": 62,
+   "start": 187.695,
+   "end": 188.136
+  },
+  {
+   "word": "works.",
+   "para": 27,
+   "sent": 62,
+   "start": 188.196,
+   "end": 188.537
+  },
+  {
+   "word": "Day",
+   "para": 28,
+   "sent": 63,
+   "start": 189.341,
+   "end": 189.543
+  },
+  {
+   "word": "three,",
+   "para": 28,
+   "sent": 63,
+   "start": 189.623,
+   "end": 189.946
+  },
+  {
+   "word": "the",
+   "para": 28,
+   "sent": 63,
+   "start": 190.47,
+   "end": 190.571
+  },
+  {
+   "word": "calls",
+   "para": 28,
+   "sent": 63,
+   "start": 190.631,
+   "end": 190.994
+  },
+  {
+   "word": "start.",
+   "para": 28,
+   "sent": 63,
+   "start": 191.055,
+   "end": 191.417
+  },
+  {
+   "word": "It",
+   "para": 29,
+   "sent": 64,
+   "start": 192.08,
+   "end": 192.14
+  },
+  {
+   "word": "turns",
+   "para": 29,
+   "sent": 64,
+   "start": 192.181,
+   "end": 192.441
+  },
+  {
+   "word": "out",
+   "para": 29,
+   "sent": 64,
+   "start": 192.541,
+   "end": 192.661
+  },
+  {
+   "word": "your",
+   "para": 29,
+   "sent": 64,
+   "start": 192.721,
+   "end": 192.881
+  },
+  {
+   "word": "six",
+   "para": 29,
+   "sent": 64,
+   "start": 192.941,
+   "end": 193.182
+  },
+  {
+   "word": "years",
+   "para": 29,
+   "sent": 64,
+   "start": 193.222,
+   "end": 193.502
+  },
+  {
+   "word": "weren't",
+   "para": 29,
+   "sent": 64,
+   "start": 193.602,
+   "end": 193.863
+  },
+  {
+   "word": "wasted.",
+   "para": 29,
+   "sent": 64,
+   "start": 193.903,
+   "end": 194.343
+  },
+  {
+   "word": "Your",
+   "para": 29,
+   "sent": 65,
+   "start": 194.904,
+   "end": 195.084
+  },
+  {
+   "word": "problem,",
+   "para": 29,
+   "sent": 65,
+   "start": 195.144,
+   "end": 195.625
+  },
+  {
+   "word": "number",
+   "para": 29,
+   "sent": 65,
+   "start": 195.845,
+   "end": 196.085
+  },
+  {
+   "word": "four",
+   "para": 29,
+   "sent": 65,
+   "start": 196.166,
+   "end": 196.366
+  },
+  {
+   "word": "thousand",
+   "para": 29,
+   "sent": 65,
+   "start": 196.406,
+   "end": 196.766
+  },
+  {
+   "word": "and",
+   "para": 29,
+   "sent": 65,
+   "start": 196.806,
+   "end": 196.886
+  },
+  {
+   "word": "twelve,",
+   "para": 29,
+   "sent": 65,
+   "start": 196.946,
+   "end": 197.327
+  },
+  {
+   "word": "sits",
+   "para": 29,
+   "sent": 65,
+   "start": 197.687,
+   "end": 197.908
+  },
+  {
+   "word": "right",
+   "para": 29,
+   "sent": 65,
+   "start": 198.088,
+   "end": 198.288
+  },
+  {
+   "word": "underneath",
+   "para": 29,
+   "sent": 65,
+   "start": 198.368,
+   "end": 198.789
+  },
+  {
+   "word": "the",
+   "para": 29,
+   "sent": 65,
+   "start": 198.849,
+   "end": 198.929
+  },
+  {
+   "word": "shortcut.",
+   "para": 29,
+   "sent": 65,
+   "start": 198.989,
+   "end": 199.49
+  },
+  {
+   "word": "You",
+   "para": 29,
+   "sent": 66,
+   "start": 199.99,
+   "end": 200.13
+  },
+  {
+   "word": "spent",
+   "para": 29,
+   "sent": 66,
+   "start": 200.17,
+   "end": 200.411
+  },
+  {
+   "word": "so",
+   "para": 29,
+   "sent": 66,
+   "start": 200.551,
+   "end": 200.751
+  },
+  {
+   "word": "long",
+   "para": 29,
+   "sent": 66,
+   "start": 200.811,
+   "end": 201.072
+  },
+  {
+   "word": "staring",
+   "para": 29,
+   "sent": 66,
+   "start": 201.172,
+   "end": 201.572
+  },
+  {
+   "word": "at",
+   "para": 29,
+   "sent": 66,
+   "start": 201.652,
+   "end": 201.732
+  },
+  {
+   "word": "it",
+   "para": 29,
+   "sent": 66,
+   "start": 201.772,
+   "end": 201.833
+  },
+  {
+   "word": "that",
+   "para": 29,
+   "sent": 66,
+   "start": 201.873,
+   "end": 201.993
+  },
+  {
+   "word": "you",
+   "para": 29,
+   "sent": 66,
+   "start": 202.033,
+   "end": 202.133
+  },
+  {
+   "word": "can",
+   "para": 29,
+   "sent": 66,
+   "start": 202.173,
+   "end": 202.293
+  },
+  {
+   "word": "read",
+   "para": 29,
+   "sent": 66,
+   "start": 202.373,
+   "end": 202.553
+  },
+  {
+   "word": "the",
+   "para": 29,
+   "sent": 66,
+   "start": 202.614,
+   "end": 202.694
+  },
+  {
+   "word": "AI's",
+   "para": 29,
+   "sent": 66,
+   "start": 202.794,
+   "end": 203.134
+  },
+  {
+   "word": "proof",
+   "para": 29,
+   "sent": 66,
+   "start": 203.234,
+   "end": 203.535
+  },
+  {
+   "word": "like",
+   "para": 29,
+   "sent": 66,
+   "start": 203.595,
+   "end": 203.735
+  },
+  {
+   "word": "a",
+   "para": 29,
+   "sent": 66,
+   "start": 203.775,
+   "end": 203.815
+  },
+  {
+   "word": "map.",
+   "para": 29,
+   "sent": 66,
+   "start": 203.895,
+   "end": 204.175
+  },
+  {
+   "word": "You",
+   "para": 29,
+   "sent": 67,
+   "start": 204.716,
+   "end": 204.856
+  },
+  {
+   "word": "start",
+   "para": 29,
+   "sent": 67,
+   "start": 204.896,
+   "end": 205.137
+  },
+  {
+   "word": "to",
+   "para": 29,
+   "sent": 67,
+   "start": 205.177,
+   "end": 205.257
+  },
+  {
+   "word": "see",
+   "para": 29,
+   "sent": 67,
+   "start": 205.317,
+   "end": 205.497
+  },
+  {
+   "word": "why.",
+   "para": 29,
+   "sent": 67,
+   "start": 205.617,
+   "end": 205.938
+  },
+  {
+   "word": "You",
+   "para": 30,
+   "sent": 68,
+   "start": 206.479,
+   "end": 206.599
+  },
+  {
+   "word": "might",
+   "para": 30,
+   "sent": 68,
+   "start": 206.639,
+   "end": 206.82
+  },
+  {
+   "word": "be",
+   "para": 30,
+   "sent": 68,
+   "start": 206.86,
+   "end": 206.961
+  },
+  {
+   "word": "one",
+   "para": 30,
+   "sent": 68,
+   "start": 207.081,
+   "end": 207.181
+  },
+  {
+   "word": "of",
+   "para": 30,
+   "sent": 68,
+   "start": 207.221,
+   "end": 207.262
+  },
+  {
+   "word": "only",
+   "para": 30,
+   "sent": 68,
+   "start": 207.402,
+   "end": 207.623
+  },
+  {
+   "word": "a",
+   "para": 30,
+   "sent": 68,
+   "start": 207.703,
+   "end": 207.723
+  },
+  {
+   "word": "handful",
+   "para": 30,
+   "sent": 68,
+   "start": 207.824,
+   "end": 208.265
+  },
+  {
+   "word": "of",
+   "para": 30,
+   "sent": 68,
+   "start": 208.285,
+   "end": 208.345
+  },
+  {
+   "word": "people",
+   "para": 30,
+   "sent": 68,
+   "start": 208.446,
+   "end": 208.767
+  },
+  {
+   "word": "who",
+   "para": 30,
+   "sent": 68,
+   "start": 208.827,
+   "end": 208.947
+  },
+  {
+   "word": "can.",
+   "para": 30,
+   "sent": 68,
+   "start": 208.988,
+   "end": 209.248
+  },
+  {
+   "word": "Then",
+   "para": 31,
+   "sent": 69,
+   "start": 210.073,
+   "end": 210.336
+  },
+  {
+   "word": "a",
+   "para": 31,
+   "sent": 69,
+   "start": 210.356,
+   "end": 210.376
+  },
+  {
+   "word": "tech",
+   "para": 31,
+   "sent": 69,
+   "start": 210.699,
+   "end": 210.921
+  },
+  {
+   "word": "company",
+   "para": 31,
+   "sent": 69,
+   "start": 210.961,
+   "end": 211.324
+  },
+  {
+   "word": "calls.",
+   "para": 31,
+   "sent": 69,
+   "start": 211.364,
+   "end": 211.687
+  },
+  {
+   "word": "Ten",
+   "para": 32,
+   "sent": 70,
+   "start": 212.311,
+   "end": 212.511
+  },
+  {
+   "word": "million",
+   "para": 32,
+   "sent": 70,
+   "start": 212.551,
+   "end": 212.851
+  },
+  {
+   "word": "dollars.",
+   "para": 32,
+   "sent": 70,
+   "start": 212.891,
+   "end": 213.292
+  },
+  {
+   "word": "Sign",
+   "para": 32,
+   "sent": 71,
+   "start": 213.692,
+   "end": 213.952
+  },
+  {
+   "word": "tonight.",
+   "para": 32,
+   "sent": 71,
+   "start": 213.972,
+   "end": 214.332
+  },
+  {
+   "word": "Tell",
+   "para": 32,
+   "sent": 72,
+   "start": 214.733,
+   "end": 214.953
+  },
+  {
+   "word": "only",
+   "para": 32,
+   "sent": 72,
+   "start": 215.173,
+   "end": 215.413
+  },
+  {
+   "word": "them",
+   "para": 32,
+   "sent": 72,
+   "start": 215.493,
+   "end": 215.753
+  },
+  {
+   "word": "how",
+   "para": 32,
+   "sent": 72,
+   "start": 215.873,
+   "end": 215.993
+  },
+  {
+   "word": "the",
+   "para": 32,
+   "sent": 72,
+   "start": 216.013,
+   "end": 216.113
+  },
+  {
+   "word": "shortcut",
+   "para": 32,
+   "sent": 72,
+   "start": 216.153,
+   "end": 216.574
+  },
+  {
+   "word": "works.",
+   "para": 32,
+   "sent": 72,
+   "start": 216.614,
+   "end": 216.954
+  },
+  {
+   "word": "They'll",
+   "para": 32,
+   "sent": 73,
+   "start": 217.434,
+   "end": 217.674
+  },
+  {
+   "word": "build",
+   "para": 32,
+   "sent": 73,
+   "start": 217.694,
+   "end": 217.934
+  },
+  {
+   "word": "the",
+   "para": 32,
+   "sent": 73,
+   "start": 217.954,
+   "end": 218.074
+  },
+  {
+   "word": "only",
+   "para": 32,
+   "sent": 73,
+   "start": 218.255,
+   "end": 218.495
+  },
+  {
+   "word": "safe",
+   "para": 32,
+   "sent": 73,
+   "start": 218.595,
+   "end": 218.835
+  },
+  {
+   "word": "lock",
+   "para": 32,
+   "sent": 73,
+   "start": 218.895,
+   "end": 219.135
+  },
+  {
+   "word": "in",
+   "para": 32,
+   "sent": 73,
+   "start": 219.175,
+   "end": 219.235
+  },
+  {
+   "word": "the",
+   "para": 32,
+   "sent": 73,
+   "start": 219.255,
+   "end": 219.355
+  },
+  {
+   "word": "world,",
+   "para": 32,
+   "sent": 73,
+   "start": 219.415,
+   "end": 219.795
+  },
+  {
+   "word": "and",
+   "para": 32,
+   "sent": 73,
+   "start": 220.096,
+   "end": 220.196
+  },
+  {
+   "word": "sell",
+   "para": 32,
+   "sent": 73,
+   "start": 220.296,
+   "end": 220.516
+  },
+  {
+   "word": "it",
+   "para": 32,
+   "sent": 73,
+   "start": 220.576,
+   "end": 220.636
+  },
+  {
+   "word": "to",
+   "para": 32,
+   "sent": 73,
+   "start": 220.676,
+   "end": 220.756
+  },
+  {
+   "word": "every",
+   "para": 32,
+   "sent": 73,
+   "start": 220.976,
+   "end": 221.216
+  },
+  {
+   "word": "bank",
+   "para": 32,
+   "sent": 73,
+   "start": 221.296,
+   "end": 221.536
+  },
+  {
+   "word": "on",
+   "para": 32,
+   "sent": 73,
+   "start": 221.617,
+   "end": 221.717
+  },
+  {
+   "word": "Earth.",
+   "para": 32,
+   "sent": 73,
+   "start": 221.817,
+   "end": 221.997
+  },
+  {
+   "word": "Quick",
+   "para": 33,
+   "sent": 74,
+   "start": 222.783,
+   "end": 222.946
+  },
+  {
+   "word": "question.",
+   "para": 33,
+   "sent": 74,
+   "start": 222.987,
+   "end": 223.394
+  },
+  {
+   "word": "If",
+   "para": 34,
+   "sent": 75,
+   "start": 223.899,
+   "end": 223.979
+  },
+  {
+   "word": "you",
+   "para": 34,
+   "sent": 75,
+   "start": 224.039,
+   "end": 224.139
+  },
+  {
+   "word": "were",
+   "para": 34,
+   "sent": 75,
+   "start": 224.179,
+   "end": 224.299
+  },
+  {
+   "word": "the",
+   "para": 34,
+   "sent": 75,
+   "start": 224.34,
+   "end": 224.46
+  },
+  {
+   "word": "only",
+   "para": 34,
+   "sent": 75,
+   "start": 224.62,
+   "end": 224.841
+  },
+  {
+   "word": "person",
+   "para": 34,
+   "sent": 75,
+   "start": 224.941,
+   "end": 225.282
+  },
+  {
+   "word": "who",
+   "para": 34,
+   "sent": 75,
+   "start": 225.322,
+   "end": 225.442
+  },
+  {
+   "word": "understood",
+   "para": 34,
+   "sent": 75,
+   "start": 225.522,
+   "end": 225.983
+  },
+  {
+   "word": "how",
+   "para": 34,
+   "sent": 75,
+   "start": 226.023,
+   "end": 226.104
+  },
+  {
+   "word": "to",
+   "para": 34,
+   "sent": 75,
+   "start": 226.144,
+   "end": 226.204
+  },
+  {
+   "word": "fix",
+   "para": 34,
+   "sent": 75,
+   "start": 226.264,
+   "end": 226.484
+  },
+  {
+   "word": "the",
+   "para": 34,
+   "sent": 75,
+   "start": 226.525,
+   "end": 226.625
+  },
+  {
+   "word": "internet,",
+   "para": 34,
+   "sent": 75,
+   "start": 226.665,
+   "end": 227.066
+  },
+  {
+   "word": "would",
+   "para": 34,
+   "sent": 75,
+   "start": 227.427,
+   "end": 227.567
+  },
+  {
+   "word": "you",
+   "para": 34,
+   "sent": 75,
+   "start": 227.587,
+   "end": 227.687
+  },
+  {
+   "word": "sell",
+   "para": 34,
+   "sent": 75,
+   "start": 227.767,
+   "end": 227.988
+  },
+  {
+   "word": "it,",
+   "para": 34,
+   "sent": 75,
+   "start": 228.048,
+   "end": 228.128
+  },
+  {
+   "word": "or",
+   "para": 34,
+   "sent": 75,
+   "start": 228.469,
+   "end": 228.529
+  },
+  {
+   "word": "give",
+   "para": 34,
+   "sent": 75,
+   "start": 228.569,
+   "end": 228.709
+  },
+  {
+   "word": "it",
+   "para": 34,
+   "sent": 75,
+   "start": 228.75,
+   "end": 228.79
+  },
+  {
+   "word": "away?",
+   "para": 34,
+   "sent": 75,
+   "start": 228.83,
+   "end": 229.07
+  },
+  {
+   "word": "Tell",
+   "para": 35,
+   "sent": 76,
+   "start": 229.655,
+   "end": 229.817
+  },
+  {
+   "word": "me",
+   "para": 35,
+   "sent": 76,
+   "start": 229.837,
+   "end": 229.918
+  },
+  {
+   "word": "in",
+   "para": 35,
+   "sent": 76,
+   "start": 229.938,
+   "end": 229.999
+  },
+  {
+   "word": "the",
+   "para": 35,
+   "sent": 76,
+   "start": 230.04,
+   "end": 230.101
+  },
+  {
+   "word": "comments.",
+   "para": 35,
+   "sent": 76,
+   "start": 230.141,
+   "end": 230.547
+  },
+  {
+   "word": "You",
+   "para": 36,
+   "sent": 77,
+   "start": 231.338,
+   "end": 231.46
+  },
+  {
+   "word": "don't",
+   "para": 36,
+   "sent": 77,
+   "start": 231.5,
+   "end": 231.723
+  },
+  {
+   "word": "sleep.",
+   "para": 36,
+   "sent": 77,
+   "start": 231.805,
+   "end": 232.129
+  },
+  {
+   "word": "You",
+   "para": 37,
+   "sent": 78,
+   "start": 232.654,
+   "end": 232.795
+  },
+  {
+   "word": "think",
+   "para": 37,
+   "sent": 78,
+   "start": 232.836,
+   "end": 233.017
+  },
+  {
+   "word": "about",
+   "para": 37,
+   "sent": 78,
+   "start": 233.057,
+   "end": 233.258
+  },
+  {
+   "word": "Perelman,",
+   "para": 37,
+   "sent": 78,
+   "start": 233.338,
+   "end": 233.861
+  },
+  {
+   "word": "saying",
+   "para": 37,
+   "sent": 78,
+   "start": 234.143,
+   "end": 234.445
+  },
+  {
+   "word": "no",
+   "para": 37,
+   "sent": 78,
+   "start": 234.545,
+   "end": 234.787
+  },
+  {
+   "word": "to",
+   "para": 37,
+   "sent": 78,
+   "start": 234.867,
+   "end": 235.008
+  },
+  {
+   "word": "a",
+   "para": 37,
+   "sent": 78,
+   "start": 235.048,
+   "end": 235.068
+  },
+  {
+   "word": "million",
+   "para": 37,
+   "sent": 78,
+   "start": 235.169,
+   "end": 235.511
+  },
+  {
+   "word": "dollars.",
+   "para": 37,
+   "sent": 78,
+   "start": 235.551,
+   "end": 235.973
+  },
+  {
+   "word": "You",
+   "para": 38,
+   "sent": 79,
+   "start": 236.516,
+   "end": 236.637
+  },
+  {
+   "word": "think",
+   "para": 38,
+   "sent": 79,
+   "start": 236.657,
+   "end": 236.818
+  },
+  {
+   "word": "about",
+   "para": 38,
+   "sent": 79,
+   "start": 236.858,
+   "end": 237.039
+  },
+  {
+   "word": "the",
+   "para": 38,
+   "sent": 79,
+   "start": 237.079,
+   "end": 237.179
+  },
+  {
+   "word": "nurse",
+   "para": 38,
+   "sent": 79,
+   "start": 237.24,
+   "end": 237.541
+  },
+  {
+   "word": "down",
+   "para": 38,
+   "sent": 79,
+   "start": 237.581,
+   "end": 237.762
+  },
+  {
+   "word": "the",
+   "para": 38,
+   "sent": 79,
+   "start": 237.782,
+   "end": 237.883
+  },
+  {
+   "word": "street",
+   "para": 38,
+   "sent": 79,
+   "start": 237.923,
+   "end": 238.224
+  },
+  {
+   "word": "who",
+   "para": 38,
+   "sent": 79,
+   "start": 238.264,
+   "end": 238.385
+  },
+  {
+   "word": "can't",
+   "para": 38,
+   "sent": 79,
+   "start": 238.425,
+   "end": 238.666
+  },
+  {
+   "word": "buy",
+   "para": 38,
+   "sent": 79,
+   "start": 238.686,
+   "end": 238.847
+  },
+  {
+   "word": "groceries,",
+   "para": 38,
+   "sent": 79,
+   "start": 238.907,
+   "end": 239.47
+  },
+  {
+   "word": "because",
+   "para": 38,
+   "sent": 79,
+   "start": 239.51,
+   "end": 239.771
+  },
+  {
+   "word": "her",
+   "para": 38,
+   "sent": 79,
+   "start": 239.812,
+   "end": 239.912
+  },
+  {
+   "word": "card",
+   "para": 38,
+   "sent": 79,
+   "start": 239.972,
+   "end": 240.234
+  },
+  {
+   "word": "doesn't",
+   "para": 38,
+   "sent": 79,
+   "start": 240.274,
+   "end": 240.535
+  },
+  {
+   "word": "work.",
+   "para": 38,
+   "sent": 79,
+   "start": 240.575,
+   "end": 240.816
+  },
+  {
+   "word": "And",
+   "para": 39,
+   "sent": 80,
+   "start": 241.34,
+   "end": 241.421
+  },
+  {
+   "word": "you",
+   "para": 39,
+   "sent": 80,
+   "start": 241.461,
+   "end": 241.602
+  },
+  {
+   "word": "think",
+   "para": 39,
+   "sent": 80,
+   "start": 241.623,
+   "end": 241.825
+  },
+  {
+   "word": "about",
+   "para": 39,
+   "sent": 80,
+   "start": 241.865,
+   "end": 242.087
+  },
+  {
+   "word": "Mia's",
+   "para": 39,
+   "sent": 80,
+   "start": 242.148,
+   "end": 242.471
+  },
+  {
+   "word": "question.",
+   "para": 39,
+   "sent": 80,
+   "start": 242.551,
+   "end": 242.975
+  },
+  {
+   "word": "Why",
+   "para": 40,
+   "sent": 81,
+   "start": 243.6,
+   "end": 243.761
+  },
+  {
+   "word": "do",
+   "para": 40,
+   "sent": 81,
+   "start": 243.821,
+   "end": 243.942
+  },
+  {
+   "word": "I",
+   "para": 40,
+   "sent": 81,
+   "start": 243.982,
+   "end": 244.043
+  },
+  {
+   "word": "need",
+   "para": 40,
+   "sent": 81,
+   "start": 244.083,
+   "end": 244.264
+  },
+  {
+   "word": "to",
+   "para": 40,
+   "sent": 81,
+   "start": 244.304,
+   "end": 244.404
+  },
+  {
+   "word": "learn",
+   "para": 40,
+   "sent": 81,
+   "start": 244.465,
+   "end": 244.726
+  },
+  {
+   "word": "this?",
+   "para": 40,
+   "sent": 81,
+   "start": 244.766,
+   "end": 244.968
+  },
+  {
+   "word": "At",
+   "para": 41,
+   "sent": 82,
+   "start": 245.853,
+   "end": 245.934
+  },
+  {
+   "word": "four",
+   "para": 41,
+   "sent": 82,
+   "start": 246.034,
+   "end": 246.256
+  },
+  {
+   "word": "in",
+   "para": 41,
+   "sent": 82,
+   "start": 246.296,
+   "end": 246.357
+  },
+  {
+   "word": "the",
+   "para": 41,
+   "sent": 82,
+   "start": 246.397,
+   "end": 246.457
+  },
+  {
+   "word": "morning,",
+   "para": 41,
+   "sent": 82,
+   "start": 246.518,
+   "end": 246.88
+  },
+  {
+   "word": "you",
+   "para": 41,
+   "sent": 82,
+   "start": 247.122,
+   "end": 247.283
+  },
+  {
+   "word": "finally",
+   "para": 41,
+   "sent": 82,
+   "start": 247.404,
+   "end": 247.847
+  },
+  {
+   "word": "get",
+   "para": 41,
+   "sent": 82,
+   "start": 247.907,
+   "end": 248.089
+  },
+  {
+   "word": "it.",
+   "para": 41,
+   "sent": 82,
+   "start": 248.109,
+   "end": 248.169
+  },
+  {
+   "word": "You",
+   "para": 42,
+   "sent": 83,
+   "start": 248.752,
+   "end": 248.873
+  },
+  {
+   "word": "don't",
+   "para": 42,
+   "sent": 83,
+   "start": 248.893,
+   "end": 249.073
+  },
+  {
+   "word": "post",
+   "para": 42,
+   "sent": 83,
+   "start": 249.133,
+   "end": 249.374
+  },
+  {
+   "word": "the",
+   "para": 42,
+   "sent": 83,
+   "start": 249.414,
+   "end": 249.515
+  },
+  {
+   "word": "answer.",
+   "para": 42,
+   "sent": 83,
+   "start": 249.615,
+   "end": 249.956
+  },
+  {
+   "word": "You",
+   "para": 42,
+   "sent": 84,
+   "start": 250.317,
+   "end": 250.458
+  },
+  {
+   "word": "post",
+   "para": 42,
+   "sent": 84,
+   "start": 250.518,
+   "end": 250.799
+  },
+  {
+   "word": "the",
+   "para": 42,
+   "sent": 84,
+   "start": 250.839,
+   "end": 250.959
+  },
+  {
+   "word": "explanation.",
+   "para": 42,
+   "sent": 84,
+   "start": 251.059,
+   "end": 251.782
+  },
+  {
+   "word": "Forty",
+   "para": 43,
+   "sent": 85,
+   "start": 252.464,
+   "end": 252.804
+  },
+  {
+   "word": "pages.",
+   "para": 43,
+   "sent": 85,
+   "start": 252.904,
+   "end": 253.385
+  },
+  {
+   "word": "Every",
+   "para": 43,
+   "sent": 86,
+   "start": 253.966,
+   "end": 254.226
+  },
+  {
+   "word": "step,",
+   "para": 43,
+   "sent": 86,
+   "start": 254.307,
+   "end": 254.607
+  },
+  {
+   "word": "in",
+   "para": 43,
+   "sent": 86,
+   "start": 254.908,
+   "end": 255.008
+  },
+  {
+   "word": "plain",
+   "para": 43,
+   "sent": 86,
+   "start": 255.088,
+   "end": 255.428
+  },
+  {
+   "word": "words.",
+   "para": 43,
+   "sent": 86,
+   "start": 255.488,
+   "end": 255.889
+  },
+  {
+   "word": "Why",
+   "para": 43,
+   "sent": 87,
+   "start": 256.39,
+   "end": 256.61
+  },
+  {
+   "word": "the",
+   "para": 43,
+   "sent": 87,
+   "start": 256.65,
+   "end": 256.75
+  },
+  {
+   "word": "shortcut",
+   "para": 43,
+   "sent": 87,
+   "start": 256.791,
+   "end": 257.211
+  },
+  {
+   "word": "works,",
+   "para": 43,
+   "sent": 87,
+   "start": 257.251,
+   "end": 257.592
+  },
+  {
+   "word": "and",
+   "para": 43,
+   "sent": 87,
+   "start": 257.932,
+   "end": 258.032
+  },
+  {
+   "word": "how",
+   "para": 43,
+   "sent": 87,
+   "start": 258.113,
+   "end": 258.273
+  },
+  {
+   "word": "to",
+   "para": 43,
+   "sent": 87,
+   "start": 258.293,
+   "end": 258.373
+  },
+  {
+   "word": "build",
+   "para": 43,
+   "sent": 87,
+   "start": 258.413,
+   "end": 258.633
+  },
+  {
+   "word": "a",
+   "para": 43,
+   "sent": 87,
+   "start": 258.673,
+   "end": 258.694
+  },
+  {
+   "word": "lock",
+   "para": 43,
+   "sent": 87,
+   "start": 258.754,
+   "end": 259.014
+  },
+  {
+   "word": "it",
+   "para": 43,
+   "sent": 87,
+   "start": 259.154,
+   "end": 259.214
+  },
+  {
+   "word": "can't",
+   "para": 43,
+   "sent": 87,
+   "start": 259.294,
+   "end": 259.595
+  },
+  {
+   "word": "open.",
+   "para": 43,
+   "sent": 87,
+   "start": 259.715,
+   "end": 259.976
+  },
+  {
+   "word": "Free.",
+   "para": 43,
+   "sent": 88,
+   "start": 260.576,
+   "end": 260.857
+  },
+  {
+   "word": "For",
+   "para": 43,
+   "sent": 89,
+   "start": 261.218,
+   "end": 261.338
+  },
+  {
+   "word": "anyone.",
+   "para": 43,
+   "sent": 89,
+   "start": 261.478,
+   "end": 261.859
+  },
+  {
+   "word": "You",
+   "para": 44,
+   "sent": 90,
+   "start": 262.44,
+   "end": 262.581
+  },
+  {
+   "word": "hit",
+   "para": 44,
+   "sent": 90,
+   "start": 262.621,
+   "end": 262.781
+  },
+  {
+   "word": "publish.",
+   "para": 44,
+   "sent": 90,
+   "start": 262.842,
+   "end": 263.263
+  },
+  {
+   "word": "And",
+   "para": 44,
+   "sent": 91,
+   "start": 263.785,
+   "end": 263.866
+  },
+  {
+   "word": "you",
+   "para": 44,
+   "sent": 91,
+   "start": 263.906,
+   "end": 264.026
+  },
+  {
+   "word": "go",
+   "para": 44,
+   "sent": 91,
+   "start": 264.066,
+   "end": 264.187
+  },
+  {
+   "word": "to",
+   "para": 44,
+   "sent": 91,
+   "start": 264.227,
+   "end": 264.287
+  },
+  {
+   "word": "sleep.",
+   "para": 44,
+   "sent": 91,
+   "start": 264.348,
+   "end": 264.629
+  },
+  {
+   "word": "By",
+   "para": 45,
+   "sent": 92,
+   "start": 265.311,
+   "end": 265.431
+  },
+  {
+   "word": "the",
+   "para": 45,
+   "sent": 92,
+   "start": 265.471,
+   "end": 265.551
+  },
+  {
+   "word": "next",
+   "para": 45,
+   "sent": 92,
+   "start": 265.591,
+   "end": 265.791
+  },
+  {
+   "word": "afternoon,",
+   "para": 45,
+   "sent": 92,
+   "start": 265.891,
+   "end": 266.432
+  },
+  {
+   "word": "banks",
+   "para": 45,
+   "sent": 92,
+   "start": 266.713,
+   "end": 266.993
+  },
+  {
+   "word": "on",
+   "para": 45,
+   "sent": 92,
+   "start": 267.073,
+   "end": 267.174
+  },
+  {
+   "word": "three",
+   "para": 45,
+   "sent": 92,
+   "start": 267.314,
+   "end": 267.574
+  },
+  {
+   "word": "continents",
+   "para": 45,
+   "sent": 92,
+   "start": 267.654,
+   "end": 268.155
+  },
+  {
+   "word": "are",
+   "para": 45,
+   "sent": 92,
+   "start": 268.195,
+   "end": 268.295
+  },
+  {
+   "word": "building",
+   "para": 45,
+   "sent": 92,
+   "start": 268.335,
+   "end": 268.676
+  },
+  {
+   "word": "the",
+   "para": 45,
+   "sent": 92,
+   "start": 268.696,
+   "end": 268.796
+  },
+  {
+   "word": "new",
+   "para": 45,
+   "sent": 92,
+   "start": 268.836,
+   "end": 268.996
+  },
+  {
+   "word": "lock.",
+   "para": 45,
+   "sent": 92,
+   "start": 269.037,
+   "end": 269.337
+  },
+  {
+   "word": "By",
+   "para": 45,
+   "sent": 93,
+   "start": 269.778,
+   "end": 269.878
+  },
+  {
+   "word": "the",
+   "para": 45,
+   "sent": 93,
+   "start": 269.918,
+   "end": 269.998
+  },
+  {
+   "word": "weekend,",
+   "para": 45,
+   "sent": 93,
+   "start": 270.038,
+   "end": 270.499
+  },
+  {
+   "word": "card",
+   "para": 45,
+   "sent": 93,
+   "start": 270.759,
+   "end": 271.02
+  },
+  {
+   "word": "machines",
+   "para": 45,
+   "sent": 93,
+   "start": 271.04,
+   "end": 271.44
+  },
+  {
+   "word": "start",
+   "para": 45,
+   "sent": 93,
+   "start": 271.501,
+   "end": 271.741
+  },
+  {
+   "word": "beeping",
+   "para": 45,
+   "sent": 93,
+   "start": 271.781,
+   "end": 272.122
+  },
+  {
+   "word": "again.",
+   "para": 45,
+   "sent": 93,
+   "start": 272.182,
+   "end": 272.402
+  },
+  {
+   "word": "The",
+   "para": 46,
+   "sent": 94,
+   "start": 273.005,
+   "end": 273.086
+  },
+  {
+   "word": "tech",
+   "para": 46,
+   "sent": 94,
+   "start": 273.126,
+   "end": 273.328
+  },
+  {
+   "word": "company",
+   "para": 46,
+   "sent": 94,
+   "start": 273.369,
+   "end": 273.712
+  },
+  {
+   "word": "doesn't",
+   "para": 46,
+   "sent": 94,
+   "start": 273.772,
+   "end": 274.035
+  },
+  {
+   "word": "call",
+   "para": 46,
+   "sent": 94,
+   "start": 274.075,
+   "end": 274.277
+  },
+  {
+   "word": "back.",
+   "para": 46,
+   "sent": 94,
+   "start": 274.318,
+   "end": 274.621
+  },
+  {
+   "word": "Nobody",
+   "para": 47,
+   "sent": 95,
+   "start": 275.144,
+   "end": 275.444
+  },
+  {
+   "word": "gives",
+   "para": 47,
+   "sent": 95,
+   "start": 275.484,
+   "end": 275.665
+  },
+  {
+   "word": "you",
+   "para": 47,
+   "sent": 95,
+   "start": 275.685,
+   "end": 275.785
+  },
+  {
+   "word": "a",
+   "para": 47,
+   "sent": 95,
+   "start": 275.825,
+   "end": 275.845
+  },
+  {
+   "word": "million",
+   "para": 47,
+   "sent": 95,
+   "start": 275.905,
+   "end": 276.206
+  },
+  {
+   "word": "dollars.",
+   "para": 47,
+   "sent": 95,
+   "start": 276.226,
+   "end": 276.647
+  },
+  {
+   "word": "Nobody",
+   "para": 47,
+   "sent": 96,
+   "start": 277.208,
+   "end": 277.489
+  },
+  {
+   "word": "gives",
+   "para": 47,
+   "sent": 96,
+   "start": 277.509,
+   "end": 277.69
+  },
+  {
+   "word": "you",
+   "para": 47,
+   "sent": 96,
+   "start": 277.71,
+   "end": 277.83
+  },
+  {
+   "word": "ten.",
+   "para": 47,
+   "sent": 96,
+   "start": 277.87,
+   "end": 278.151
+  },
+  {
+   "word": "But",
+   "para": 47,
+   "sent": 97,
+   "start": 278.692,
+   "end": 278.812
+  },
+  {
+   "word": "your",
+   "para": 47,
+   "sent": 97,
+   "start": 278.872,
+   "end": 279.053
+  },
+  {
+   "word": "explanation",
+   "para": 47,
+   "sent": 97,
+   "start": 279.133,
+   "end": 279.794
+  },
+  {
+   "word": "gets",
+   "para": 47,
+   "sent": 97,
+   "start": 279.855,
+   "end": 280.035
+  },
+  {
+   "word": "read",
+   "para": 47,
+   "sent": 97,
+   "start": 280.135,
+   "end": 280.336
+  },
+  {
+   "word": "two",
+   "para": 47,
+   "sent": 97,
+   "start": 280.496,
+   "end": 280.737
+  },
+  {
+   "word": "hundred",
+   "para": 47,
+   "sent": 97,
+   "start": 280.877,
+   "end": 281.258
+  },
+  {
+   "word": "million",
+   "para": 47,
+   "sent": 97,
+   "start": 281.398,
+   "end": 281.819
+  },
+  {
+   "word": "times,",
+   "para": 47,
+   "sent": 97,
+   "start": 281.879,
+   "end": 282.3
+  },
+  {
+   "word": "more",
+   "para": 47,
+   "sent": 97,
+   "start": 282.681,
+   "end": 282.821
+  },
+  {
+   "word": "than",
+   "para": 47,
+   "sent": 97,
+   "start": 282.862,
+   "end": 283.002
+  },
+  {
+   "word": "anything",
+   "para": 47,
+   "sent": 97,
+   "start": 283.202,
+   "end": 283.543
+  },
+  {
+   "word": "the",
+   "para": 47,
+   "sent": 97,
+   "start": 283.583,
+   "end": 283.704
+  },
+  {
+   "word": "AI",
+   "para": 47,
+   "sent": 97,
+   "start": 283.824,
+   "end": 284.104
+  },
+  {
+   "word": "wrote",
+   "para": 47,
+   "sent": 97,
+   "start": 284.165,
+   "end": 284.385
+  },
+  {
+   "word": "all",
+   "para": 47,
+   "sent": 97,
+   "start": 284.485,
+   "end": 284.626
+  },
+  {
+   "word": "week.",
+   "para": 47,
+   "sent": 97,
+   "start": 284.686,
+   "end": 284.946
+  },
+  {
+   "word": "Because",
+   "para": 48,
+   "sent": 98,
+   "start": 285.449,
+   "end": 285.69
+  },
+  {
+   "word": "people",
+   "para": 48,
+   "sent": 98,
+   "start": 285.751,
+   "end": 286.033
+  },
+  {
+   "word": "don't",
+   "para": 48,
+   "sent": 98,
+   "start": 286.093,
+   "end": 286.274
+  },
+  {
+   "word": "just",
+   "para": 48,
+   "sent": 98,
+   "start": 286.335,
+   "end": 286.516
+  },
+  {
+   "word": "want",
+   "para": 48,
+   "sent": 98,
+   "start": 286.556,
+   "end": 286.697
+  },
+  {
+   "word": "to",
+   "para": 48,
+   "sent": 98,
+   "start": 286.737,
+   "end": 286.798
+  },
+  {
+   "word": "know",
+   "para": 48,
+   "sent": 98,
+   "start": 286.838,
+   "end": 286.979
+  },
+  {
+   "word": "that",
+   "para": 48,
+   "sent": 98,
+   "start": 287.019,
+   "end": 287.16
+  },
+  {
+   "word": "something",
+   "para": 48,
+   "sent": 98,
+   "start": 287.22,
+   "end": 287.522
+  },
+  {
+   "word": "is",
+   "para": 48,
+   "sent": 98,
+   "start": 287.583,
+   "end": 287.663
+  },
+  {
+   "word": "true.",
+   "para": 48,
+   "sent": 98,
+   "start": 287.804,
+   "end": 288.086
+  },
+  {
+   "word": "They",
+   "para": 49,
+   "sent": 99,
+   "start": 288.65,
+   "end": 288.811
+  },
+  {
+   "word": "want",
+   "para": 49,
+   "sent": 99,
+   "start": 288.851,
+   "end": 289.013
+  },
+  {
+   "word": "to",
+   "para": 49,
+   "sent": 99,
+   "start": 289.053,
+   "end": 289.113
+  },
+  {
+   "word": "know",
+   "para": 49,
+   "sent": 99,
+   "start": 289.154,
+   "end": 289.295
+  },
+  {
+   "word": "why.",
+   "para": 49,
+   "sent": 99,
+   "start": 289.315,
+   "end": 289.395
+  },
+  {
+   "word": "On",
+   "para": 50,
+   "sent": 100,
+   "start": 290.724,
+   "end": 290.824
+  },
+  {
+   "word": "Sunday,",
+   "para": 50,
+   "sent": 100,
+   "start": 290.904,
+   "end": 291.346
+  },
+  {
+   "word": "Mia",
+   "para": 50,
+   "sent": 100,
+   "start": 291.687,
+   "end": 291.928
+  },
+  {
+   "word": "sits",
+   "para": 50,
+   "sent": 100,
+   "start": 291.968,
+   "end": 292.189
+  },
+  {
+   "word": "next",
+   "para": 50,
+   "sent": 100,
+   "start": 292.27,
+   "end": 292.491
+  },
+  {
+   "word": "to",
+   "para": 50,
+   "sent": 100,
+   "start": 292.511,
+   "end": 292.551
+  },
+  {
+   "word": "you",
+   "para": 50,
+   "sent": 100,
+   "start": 292.591,
+   "end": 292.731
+  },
+  {
+   "word": "with",
+   "para": 50,
+   "sent": 100,
+   "start": 292.772,
+   "end": 292.892
+  },
+  {
+   "word": "her",
+   "para": 50,
+   "sent": 100,
+   "start": 292.932,
+   "end": 293.033
+  },
+  {
+   "word": "fractions.",
+   "para": 50,
+   "sent": 100,
+   "start": 293.073,
+   "end": 293.615
+  },
+  {
+   "word": "This",
+   "para": 51,
+   "sent": 101,
+   "start": 294.176,
+   "end": 294.337
+  },
+  {
+   "word": "time,",
+   "para": 51,
+   "sent": 101,
+   "start": 294.397,
+   "end": 294.657
+  },
+  {
+   "word": "you",
+   "para": 51,
+   "sent": 101,
+   "start": 294.898,
+   "end": 294.998
+  },
+  {
+   "word": "don't",
+   "para": 51,
+   "sent": 101,
+   "start": 295.058,
+   "end": 295.258
+  },
+  {
+   "word": "give",
+   "para": 51,
+   "sent": 101,
+   "start": 295.298,
+   "end": 295.439
+  },
+  {
+   "word": "her",
+   "para": 51,
+   "sent": 101,
+   "start": 295.479,
+   "end": 295.559
+  },
+  {
+   "word": "the",
+   "para": 51,
+   "sent": 101,
+   "start": 295.599,
+   "end": 295.699
+  },
+  {
+   "word": "answer.",
+   "para": 51,
+   "sent": 101,
+   "start": 295.799,
+   "end": 296.1
+  },
+  {
+   "word": "You",
+   "para": 51,
+   "sent": 102,
+   "start": 296.601,
+   "end": 296.721
+  },
+  {
+   "word": "draw",
+   "para": 51,
+   "sent": 102,
+   "start": 296.761,
+   "end": 296.981
+  },
+  {
+   "word": "a",
+   "para": 51,
+   "sent": 102,
+   "start": 297.021,
+   "end": 297.041
+  },
+  {
+   "word": "pizza,",
+   "para": 51,
+   "sent": 102,
+   "start": 297.101,
+   "end": 297.542
+  },
+  {
+   "word": "and",
+   "para": 51,
+   "sent": 102,
+   "start": 297.783,
+   "end": 297.883
+  },
+  {
+   "word": "cut",
+   "para": 51,
+   "sent": 102,
+   "start": 297.943,
+   "end": 298.123
+  },
+  {
+   "word": "it",
+   "para": 51,
+   "sent": 102,
+   "start": 298.163,
+   "end": 298.223
+  },
+  {
+   "word": "into",
+   "para": 51,
+   "sent": 102,
+   "start": 298.263,
+   "end": 298.444
+  },
+  {
+   "word": "slices,",
+   "para": 51,
+   "sent": 102,
+   "start": 298.504,
+   "end": 298.985
+  },
+  {
+   "word": "and",
+   "para": 51,
+   "sent": 102,
+   "start": 299.345,
+   "end": 299.445
+  },
+  {
+   "word": "let",
+   "para": 51,
+   "sent": 102,
+   "start": 299.505,
+   "end": 299.646
+  },
+  {
+   "word": "her",
+   "para": 51,
+   "sent": 102,
+   "start": 299.686,
+   "end": 299.786
+  },
+  {
+   "word": "find",
+   "para": 51,
+   "sent": 102,
+   "start": 299.866,
+   "end": 300.086
+  },
+  {
+   "word": "it",
+   "para": 51,
+   "sent": 102,
+   "start": 300.127,
+   "end": 300.207
+  },
+  {
+   "word": "herself.",
+   "para": 51,
+   "sent": 102,
+   "start": 300.247,
+   "end": 300.687
+  },
+  {
+   "word": "She",
+   "para": 52,
+   "sent": 103,
+   "start": 301.35,
+   "end": 301.471
+  },
+  {
+   "word": "actually",
+   "para": 52,
+   "sent": 103,
+   "start": 301.652,
+   "end": 302.014
+  },
+  {
+   "word": "gets",
+   "para": 52,
+   "sent": 103,
+   "start": 302.074,
+   "end": 302.355
+  },
+  {
+   "word": "it.",
+   "para": 52,
+   "sent": 103,
+   "start": 302.436,
+   "end": 302.516
+  },
+  {
+   "word": "\"Oh,\"",
+   "para": 53,
+   "sent": 104,
+   "start": 303.44,
+   "end": 303.641
+  },
+  {
+   "word": "she",
+   "para": 53,
+   "sent": 104,
+   "start": 304.083,
+   "end": 304.203
+  },
+  {
+   "word": "says.",
+   "para": 53,
+   "sent": 104,
+   "start": 304.263,
+   "end": 304.544
+  },
+  {
+   "word": "\"That's",
+   "para": 53,
+   "sent": 105,
+   "start": 304.564,
+   "end": 305.367
+  },
+  {
+   "word": "why.\"",
+   "para": 53,
+   "sent": 105,
+   "start": 305.468,
+   "end": 305.789
+  },
+  {
+   "word": "That",
+   "para": 54,
+   "sent": 106,
+   "start": 306.47,
+   "end": 306.651
+  },
+  {
+   "word": "night,",
+   "para": 54,
+   "sent": 106,
+   "start": 306.731,
+   "end": 306.971
+  },
+  {
+   "word": "you",
+   "para": 54,
+   "sent": 106,
+   "start": 307.232,
+   "end": 307.372
+  },
+  {
+   "word": "look",
+   "para": 54,
+   "sent": 106,
+   "start": 307.412,
+   "end": 307.572
+  },
+  {
+   "word": "at",
+   "para": 54,
+   "sent": 106,
+   "start": 307.612,
+   "end": 307.652
+  },
+  {
+   "word": "your",
+   "para": 54,
+   "sent": 106,
+   "start": 307.692,
+   "end": 307.812
+  },
+  {
+   "word": "whiteboard.",
+   "para": 54,
+   "sent": 106,
+   "start": 307.852,
+   "end": 308.373
+  },
+  {
+   "word": "Six",
+   "para": 54,
+   "sent": 107,
+   "start": 309.094,
+   "end": 309.394
+  },
+  {
+   "word": "years.",
+   "para": 54,
+   "sent": 107,
+   "start": 309.455,
+   "end": 309.875
+  },
+  {
+   "word": "Number",
+   "para": 54,
+   "sent": 108,
+   "start": 310.456,
+   "end": 310.716
+  },
+  {
+   "word": "four",
+   "para": 54,
+   "sent": 108,
+   "start": 310.816,
+   "end": 311.057
+  },
+  {
+   "word": "thousand",
+   "para": 54,
+   "sent": 108,
+   "start": 311.117,
+   "end": 311.517
+  },
+  {
+   "word": "and",
+   "para": 54,
+   "sent": 108,
+   "start": 311.557,
+   "end": 311.638
+  },
+  {
+   "word": "twelve.",
+   "para": 54,
+   "sent": 108,
+   "start": 311.718,
+   "end": 312.158
+  },
+  {
+   "word": "Solved",
+   "para": 54,
+   "sent": 109,
+   "start": 312.679,
+   "end": 313.019
+  },
+  {
+   "word": "by",
+   "para": 54,
+   "sent": 109,
+   "start": 313.08,
+   "end": 313.22
+  },
+  {
+   "word": "a",
+   "para": 54,
+   "sent": 109,
+   "start": 313.24,
+   "end": 313.28
+  },
+  {
+   "word": "machine",
+   "para": 54,
+   "sent": 109,
+   "start": 313.32,
+   "end": 313.761
+  },
+  {
+   "word": "in",
+   "para": 54,
+   "sent": 109,
+   "start": 313.901,
+   "end": 313.981
+  },
+  {
+   "word": "point",
+   "para": 54,
+   "sent": 109,
+   "start": 314.121,
+   "end": 314.401
+  },
+  {
+   "word": "three",
+   "para": 54,
+   "sent": 109,
+   "start": 314.461,
+   "end": 314.722
+  },
+  {
+   "word": "seconds.",
+   "para": 54,
+   "sent": 109,
+   "start": 314.822,
+   "end": 315.263
+  },
+  {
+   "word": "But",
+   "para": 55,
+   "sent": 110,
+   "start": 315.864,
+   "end": 315.985
+  },
+  {
+   "word": "the",
+   "para": 55,
+   "sent": 110,
+   "start": 316.025,
+   "end": 316.105
+  },
+  {
+   "word": "machine",
+   "para": 55,
+   "sent": 110,
+   "start": 316.145,
+   "end": 316.587
+  },
+  {
+   "word": "never",
+   "para": 55,
+   "sent": 110,
+   "start": 316.748,
+   "end": 317.009
+  },
+  {
+   "word": "understood",
+   "para": 55,
+   "sent": 110,
+   "start": 317.089,
+   "end": 317.632
+  },
+  {
+   "word": "it.",
+   "para": 55,
+   "sent": 110,
+   "start": 317.672,
+   "end": 317.732
+  },
+  {
+   "word": "You",
+   "para": 56,
+   "sent": 111,
+   "start": 318.376,
+   "end": 318.598
+  },
+  {
+   "word": "did.",
+   "para": 56,
+   "sent": 111,
+   "start": 318.639,
+   "end": 318.861
+  },
+  {
+   "word": "AI",
+   "para": 57,
+   "sent": 112,
+   "start": 319.647,
+   "end": 319.949
+  },
+  {
+   "word": "might",
+   "para": 57,
+   "sent": 112,
+   "start": 320.009,
+   "end": 320.191
+  },
+  {
+   "word": "solve",
+   "para": 57,
+   "sent": 112,
+   "start": 320.251,
+   "end": 320.553
+  },
+  {
+   "word": "every",
+   "para": 57,
+   "sent": 112,
+   "start": 320.734,
+   "end": 320.976
+  },
+  {
+   "word": "maths",
+   "para": 57,
+   "sent": 112,
+   "start": 321.037,
+   "end": 321.339
+  },
+  {
+   "word": "problem",
+   "para": 57,
+   "sent": 112,
+   "start": 321.379,
+   "end": 321.742
+  },
+  {
+   "word": "tomorrow.",
+   "para": 57,
+   "sent": 112,
+   "start": 321.802,
+   "end": 322.245
+  },
+  {
+   "word": "But",
+   "para": 58,
+   "sent": 113,
+   "start": 322.647,
+   "end": 322.768
+  },
+  {
+   "word": "it",
+   "para": 58,
+   "sent": 113,
+   "start": 322.808,
+   "end": 322.868
+  },
+  {
+   "word": "still",
+   "para": 58,
+   "sent": 113,
+   "start": 322.989,
+   "end": 323.25
+  },
+  {
+   "word": "needs",
+   "para": 58,
+   "sent": 113,
+   "start": 323.31,
+   "end": 323.531
+  },
+  {
+   "word": "someone",
+   "para": 58,
+   "sent": 113,
+   "start": 323.592,
+   "end": 323.953
+  },
+  {
+   "word": "to",
+   "para": 58,
+   "sent": 113,
+   "start": 323.993,
+   "end": 324.054
+  },
+  {
+   "word": "ask",
+   "para": 58,
+   "sent": 113,
+   "start": 324.214,
+   "end": 324.415
+  },
+  {
+   "word": "why.",
+   "para": 58,
+   "sent": 113,
+   "start": 324.556,
+   "end": 324.897
+  },
+  {
+   "word": "So,",
+   "para": 59,
+   "sent": 114,
+   "start": 325.54,
+   "end": 325.76
+  },
+  {
+   "word": "if",
+   "para": 59,
+   "sent": 114,
+   "start": 326.141,
+   "end": 326.241
+  },
+  {
+   "word": "AI",
+   "para": 59,
+   "sent": 114,
+   "start": 326.382,
+   "end": 326.662
+  },
+  {
+   "word": "could",
+   "para": 59,
+   "sent": 114,
+   "start": 326.702,
+   "end": 326.843
+  },
+  {
+   "word": "answer",
+   "para": 59,
+   "sent": 114,
+   "start": 326.923,
+   "end": 327.183
+  },
+  {
+   "word": "every",
+   "para": 59,
+   "sent": 114,
+   "start": 327.364,
+   "end": 327.584
+  },
+  {
+   "word": "question,",
+   "para": 59,
+   "sent": 114,
+   "start": 327.644,
+   "end": 328.105
+  },
+  {
+   "word": "what",
+   "para": 59,
+   "sent": 114,
+   "start": 328.486,
+   "end": 328.607
+  },
+  {
+   "word": "would",
+   "para": 59,
+   "sent": 114,
+   "start": 328.647,
+   "end": 328.807
+  },
+  {
+   "word": "you",
+   "para": 59,
+   "sent": 114,
+   "start": 328.867,
+   "end": 329.088
+  },
+  {
+   "word": "still",
+   "para": 59,
+   "sent": 114,
+   "start": 329.148,
+   "end": 329.368
+  },
+  {
+   "word": "want",
+   "para": 59,
+   "sent": 114,
+   "start": 329.388,
+   "end": 329.549
+  },
+  {
+   "word": "to",
+   "para": 59,
+   "sent": 114,
+   "start": 329.569,
+   "end": 329.609
+  },
+  {
+   "word": "learn",
+   "para": 59,
+   "sent": 114,
+   "start": 329.649,
+   "end": 329.849
+  },
+  {
+   "word": "yourself?",
+   "para": 59,
+   "sent": 114,
+   "start": 329.869,
+   "end": 330.351
+  },
+  {
+   "word": "Tell",
+   "para": 59,
+   "sent": 115,
+   "start": 330.872,
+   "end": 331.032
+  },
+  {
+   "word": "me",
+   "para": 59,
+   "sent": 115,
+   "start": 331.072,
+   "end": 331.152
+  },
+  {
+   "word": "in",
+   "para": 59,
+   "sent": 115,
+   "start": 331.192,
+   "end": 331.253
+  },
+  {
+   "word": "the",
+   "para": 59,
+   "sent": 115,
+   "start": 331.273,
+   "end": 331.353
+  },
+  {
+   "word": "comments,",
+   "para": 59,
+   "sent": 115,
+   "start": 331.393,
+   "end": 331.834
+  },
+  {
+   "word": "and",
+   "para": 59,
+   "sent": 115,
+   "start": 332.074,
+   "end": 332.175
+  },
+  {
+   "word": "subscribe",
+   "para": 59,
+   "sent": 115,
+   "start": 332.215,
+   "end": 332.796
+  },
+  {
+   "word": "for",
+   "para": 59,
+   "sent": 115,
+   "start": 332.836,
+   "end": 332.976
+  },
+  {
+   "word": "more",
+   "para": 59,
+   "sent": 115,
+   "start": 333.037,
+   "end": 333.257
+  },
+  {
+   "word": "What",
+   "para": 59,
+   "sent": 115,
+   "start": 333.337,
+   "end": 333.498
+  },
+  {
+   "word": "If",
+   "para": 59,
+   "sent": 115,
+   "start": 333.538,
+   "end": 333.698
+  },
+  {
+   "word": "stories.",
+   "para": 59,
+   "sent": 115,
+   "start": 333.718,
+   "end": 334.159
+  }
+ ],
+ "sentences": [
+  {
+   "text": "It's six fourteen in the morning, and you're staring at a whiteboard covered in six years of your life.",
+   "para": 0,
+   "start": 0.08,
+   "end": 5.804
+  },
+  {
+   "text": "One maths problem.",
+   "para": 0,
+   "start": 6.684,
+   "end": 7.925
+  },
+  {
+   "text": "You're close.",
+   "para": 0,
+   "start": 8.586,
+   "end": 9.146
+  },
+  {
+   "text": "You can feel it.",
+   "para": 0,
+   "start": 9.586,
+   "end": 10.387
+  },
+  {
+   "text": "Then your phone buzzes.",
+   "para": 1,
+   "start": 11.228,
+   "end": 12.571
+  },
+  {
+   "text": "And it doesn't stop.",
+   "para": 1,
+   "start": 13.232,
+   "end": 14.315
+  },
+  {
+   "text": "Overnight, an AI posted proofs for thousands of unsolved maths problems.",
+   "para": 2,
+   "start": 15.116,
+   "end": 19.68
+  },
+  {
+   "text": "All at once.",
+   "para": 2,
+   "start": 20.22,
+   "end": 21.021
+  },
+  {
+   "text": "You scroll down the list.",
+   "para": 3,
+   "start": 21.783,
+   "end": 22.906
+  },
+  {
+   "text": "Your problem is number four thousand and twelve.",
+   "para": 3,
+   "start": 23.507,
+   "end": 25.653
+  },
+  {
+   "text": "Solved.",
+   "para": 4,
+   "start": 26.676,
+   "end": 27.158
+  },
+  {
+   "text": "In point three seconds.",
+   "para": 4,
+   "start": 27.579,
+   "end": 28.903
+  },
+  {
+   "text": "Your little sister Mia walks in, eating cereal, and looks at the board.",
+   "para": 5,
+   "start": 29.626,
+   "end": 33.265
+  },
+  {
+   "text": "\"Why does that one say solved?\"",
+   "para": 6,
+   "start": 33.809,
+   "end": 35.424
+  },
+  {
+   "text": "You don't have an answer.",
+   "para": 7,
+   "start": 36.008,
+   "end": 37.013
+  },
+  {
+   "text": "Not yet.",
+   "para": 7,
+   "start": 37.635,
+   "end": 38.037
+  },
+  {
+   "text": "But by the end of this week, every bank on Earth will need one person who actually understands these proofs.",
+   "para": 8,
+   "start": 38.699,
+   "end": 44.802
+  },
+  {
+   "text": "And that person is going to be you.",
+   "para": 8,
+   "start": 45.363,
+   "end": 47.464
+  },
+  {
+   "text": "Here's why this is bigger than it sounds.",
+   "para": 9,
+   "start": 48.327,
+   "end": 50.123
+  },
+  {
+   "text": "In the year two thousand, a maths institute named seven problems so hard they offered one million dollars for each one.",
+   "para": 10,
+   "start": 50.766,
+   "end": 57.989
+  },
+  {
+   "text": "In twenty-six years, humans solved exactly one.",
+   "para": 10,
+   "start": 58.629,
+   "end": 62.031
+  },
+  {
+   "text": "The man who solved it, Grigori Perelman, turned down the million dollars.",
+   "para": 10,
+   "start": 62.631,
+   "end": 66.713
+  },
+  {
+   "text": "Tonight, the AI solved the other six before breakfast.",
+   "para": 11,
+   "start": 67.415,
+   "end": 71.314
+  },
+  {
+   "text": "And this didn't come out of nowhere.",
+   "para": 12,
+   "start": 71.955,
+   "end": 73.436
+  },
+  {
+   "text": "In July twenty twenty-five, AI models scored gold-medal level at the International Mathematical Olympiad, the hardest maths contest for teenagers on the planet.",
+   "para": 12,
+   "start": 74.037,
+   "end": 83.363
+  },
+  {
+   "text": "In May twenty twenty-six, an AI disproved a famous guess about distances between points, first made by Paul Erd\u0151s back in nineteen forty-six.",
+   "para": 12,
+   "start": 83.963,
+   "end": 92.789
+  },
+  {
+   "text": "Outside mathematicians checked it.",
+   "para": 12,
+   "start": 93.49,
+   "end": 95.171
+  },
+  {
+   "text": "It held.",
+   "para": 12,
+   "start": 95.711,
+   "end": 96.132
+  },
+  {
+   "text": "By that autumn, a website that tracks famous unsolved problems had to stop taking new claims.",
+   "para": 13,
+   "start": 96.813,
+   "end": 102.287
+  },
+  {
+   "text": "Too many were coming from machines.",
+   "para": 13,
+   "start": 102.728,
+   "end": 104.533
+  },
+  {
+   "text": "So the world learns three rules, fast.",
+   "para": 14,
+   "start": 105.295,
+   "end": 108.104
+  },
+  {
+   "text": "Rule one.",
+   "para": 15,
+   "start": 108.786,
+   "end": 109.348
+  },
+  {
+   "text": "Every proof is checked by computers, line by line.",
+   "para": 15,
+   "start": 109.99,
+   "end": 113.059
+  },
+  {
+   "text": "They're not guesses.",
+   "para": 15,
+   "start": 113.461,
+   "end": 114.283
+  },
+  {
+   "text": "They're right.",
+   "para": 15,
+   "start": 114.664,
+   "end": 115.186
+  },
+  {
+   "text": "Rule two.",
+   "para": 16,
+   "start": 115.867,
+   "end": 116.408
+  },
+  {
+   "text": "Nobody can read them.",
+   "para": 16,
+   "start": 117.109,
+   "end": 118.171
+  },
+  {
+   "text": "Some are forty thousand pages long.",
+   "para": 16,
+   "start": 118.631,
+   "end": 120.934
+  },
+  {
+   "text": "The AI gives the answer.",
+   "para": 16,
+   "start": 121.435,
+   "end": 122.917
+  },
+  {
+   "text": "It never explains why.",
+   "para": 16,
+   "start": 123.378,
+   "end": 124.7
+  },
+  {
+   "text": "Rule three.",
+   "para": 17,
+   "start": 125.34,
+   "end": 125.941
+  },
+  {
+   "text": "One of those seven problems, called P versus NP, is tied to the locks that protect the internet.",
+   "para": 17,
+   "start": 126.621,
+   "end": 132.125
+  },
+  {
+   "text": "Your passwords.",
+   "para": 17,
+   "start": 132.465,
+   "end": 133.266
+  },
+  {
+   "text": "Your bank.",
+   "para": 17,
+   "start": 133.446,
+   "end": 133.966
+  },
+  {
+   "text": "Your messages.",
+   "para": 17,
+   "start": 134.186,
+   "end": 134.907
+  },
+  {
+   "text": "And the AI just solved that one too.",
+   "para": 18,
+   "start": 135.469,
+   "end": 137.525
+  },
+  {
+   "text": "Day one feels like a holiday.",
+   "para": 19,
+   "start": 138.431,
+   "end": 140.059
+  },
+  {
+   "text": "One of the solved problems describes how air and water flow.",
+   "para": 20,
+   "start": 140.641,
+   "end": 143.707
+  },
+  {
+   "text": "Weather forecasts get sharper.",
+   "para": 20,
+   "start": 144.148,
+   "end": 145.73
+  },
+  {
+   "text": "People online call it the best day in the history of science.",
+   "para": 20,
+   "start": 146.231,
+   "end": 149.717
+  },
+  {
+   "text": "Mia asks you to help with her fractions homework.",
+   "para": 21,
+   "start": 150.359,
+   "end": 152.568
+  },
+  {
+   "text": "\"Why do I need to learn this,\" she says, \"if the computer already knows everything?\"",
+   "para": 22,
+   "start": 153.11,
+   "end": 157.241
+  },
+  {
+   "text": "You laugh.",
+   "para": 23,
+   "start": 157.824,
+   "end": 158.348
+  },
+  {
+   "text": "Then you stop laughing.",
+   "para": 23,
+   "start": 158.992,
+   "end": 160.301
+  },
+  {
+   "text": "Day two, the banks freeze.",
+   "para": 24,
+   "start": 160.964,
+   "end": 162.993
+  },
+  {
+   "text": "Someone ran the AI's proof and found a shortcut hidden inside it.",
+   "para": 25,
+   "start": 163.655,
+   "end": 167.277
+  },
+  {
+   "text": "A fast way to crack the kind of lock that protects online payments.",
+   "para": 25,
+   "start": 167.677,
+   "end": 171.339
+  },
+  {
+   "text": "Nobody has used it yet.",
+   "para": 25,
+   "start": 171.979,
+   "end": 173.3
+  },
+  {
+   "text": "But everyone knows they could.",
+   "para": 25,
+   "start": 173.84,
+   "end": 175.361
+  },
+  {
+   "text": "Card machines go dark.",
+   "para": 26,
+   "start": 176.182,
+   "end": 177.526
+  },
+  {
+   "text": "Online shopping stops.",
+   "para": 26,
+   "start": 178.108,
+   "end": 179.472
+  },
+  {
+   "text": "Every bank needs a new lock, one the shortcut can't open.",
+   "para": 26,
+   "start": 180.214,
+   "end": 183.645
+  },
+  {
+   "text": "And to build that lock, someone has to understand why the shortcut works.",
+   "para": 27,
+   "start": 184.266,
+   "end": 188.537
+  },
+  {
+   "text": "Day three, the calls start.",
+   "para": 28,
+   "start": 189.341,
+   "end": 191.417
+  },
+  {
+   "text": "It turns out your six years weren't wasted.",
+   "para": 29,
+   "start": 192.08,
+   "end": 194.343
+  },
+  {
+   "text": "Your problem, number four thousand and twelve, sits right underneath the shortcut.",
+   "para": 29,
+   "start": 194.904,
+   "end": 199.49
+  },
+  {
+   "text": "You spent so long staring at it that you can read the AI's proof like a map.",
+   "para": 29,
+   "start": 199.99,
+   "end": 204.175
+  },
+  {
+   "text": "You start to see why.",
+   "para": 29,
+   "start": 204.716,
+   "end": 205.938
+  },
+  {
+   "text": "You might be one of only a handful of people who can.",
+   "para": 30,
+   "start": 206.479,
+   "end": 209.248
+  },
+  {
+   "text": "Then a tech company calls.",
+   "para": 31,
+   "start": 210.073,
+   "end": 211.687
+  },
+  {
+   "text": "Ten million dollars.",
+   "para": 32,
+   "start": 212.311,
+   "end": 213.292
+  },
+  {
+   "text": "Sign tonight.",
+   "para": 32,
+   "start": 213.692,
+   "end": 214.332
+  },
+  {
+   "text": "Tell only them how the shortcut works.",
+   "para": 32,
+   "start": 214.733,
+   "end": 216.954
+  },
+  {
+   "text": "They'll build the only safe lock in the world, and sell it to every bank on Earth.",
+   "para": 32,
+   "start": 217.434,
+   "end": 221.997
+  },
+  {
+   "text": "Quick question.",
+   "para": 33,
+   "start": 222.783,
+   "end": 223.394
+  },
+  {
+   "text": "If you were the only person who understood how to fix the internet, would you sell it, or give it away?",
+   "para": 34,
+   "start": 223.899,
+   "end": 229.07
+  },
+  {
+   "text": "Tell me in the comments.",
+   "para": 35,
+   "start": 229.655,
+   "end": 230.547
+  },
+  {
+   "text": "You don't sleep.",
+   "para": 36,
+   "start": 231.338,
+   "end": 232.129
+  },
+  {
+   "text": "You think about Perelman, saying no to a million dollars.",
+   "para": 37,
+   "start": 232.654,
+   "end": 235.973
+  },
+  {
+   "text": "You think about the nurse down the street who can't buy groceries, because her card doesn't work.",
+   "para": 38,
+   "start": 236.516,
+   "end": 240.816
+  },
+  {
+   "text": "And you think about Mia's question.",
+   "para": 39,
+   "start": 241.34,
+   "end": 242.975
+  },
+  {
+   "text": "Why do I need to learn this?",
+   "para": 40,
+   "start": 243.6,
+   "end": 244.968
+  },
+  {
+   "text": "At four in the morning, you finally get it.",
+   "para": 41,
+   "start": 245.853,
+   "end": 248.169
+  },
+  {
+   "text": "You don't post the answer.",
+   "para": 42,
+   "start": 248.752,
+   "end": 249.956
+  },
+  {
+   "text": "You post the explanation.",
+   "para": 42,
+   "start": 250.317,
+   "end": 251.782
+  },
+  {
+   "text": "Forty pages.",
+   "para": 43,
+   "start": 252.464,
+   "end": 253.385
+  },
+  {
+   "text": "Every step, in plain words.",
+   "para": 43,
+   "start": 253.966,
+   "end": 255.889
+  },
+  {
+   "text": "Why the shortcut works, and how to build a lock it can't open.",
+   "para": 43,
+   "start": 256.39,
+   "end": 259.976
+  },
+  {
+   "text": "Free.",
+   "para": 43,
+   "start": 260.576,
+   "end": 260.857
+  },
+  {
+   "text": "For anyone.",
+   "para": 43,
+   "start": 261.218,
+   "end": 261.859
+  },
+  {
+   "text": "You hit publish.",
+   "para": 44,
+   "start": 262.44,
+   "end": 263.263
+  },
+  {
+   "text": "And you go to sleep.",
+   "para": 44,
+   "start": 263.785,
+   "end": 264.629
+  },
+  {
+   "text": "By the next afternoon, banks on three continents are building the new lock.",
+   "para": 45,
+   "start": 265.311,
+   "end": 269.337
+  },
+  {
+   "text": "By the weekend, card machines start beeping again.",
+   "para": 45,
+   "start": 269.778,
+   "end": 272.402
+  },
+  {
+   "text": "The tech company doesn't call back.",
+   "para": 46,
+   "start": 273.005,
+   "end": 274.621
+  },
+  {
+   "text": "Nobody gives you a million dollars.",
+   "para": 47,
+   "start": 275.144,
+   "end": 276.647
+  },
+  {
+   "text": "Nobody gives you ten.",
+   "para": 47,
+   "start": 277.208,
+   "end": 278.151
+  },
+  {
+   "text": "But your explanation gets read two hundred million times, more than anything the AI wrote all week.",
+   "para": 47,
+   "start": 278.692,
+   "end": 284.946
+  },
+  {
+   "text": "Because people don't just want to know that something is true.",
+   "para": 48,
+   "start": 285.449,
+   "end": 288.086
+  },
+  {
+   "text": "They want to know why.",
+   "para": 49,
+   "start": 288.65,
+   "end": 289.395
+  },
+  {
+   "text": "On Sunday, Mia sits next to you with her fractions.",
+   "para": 50,
+   "start": 290.724,
+   "end": 293.615
+  },
+  {
+   "text": "This time, you don't give her the answer.",
+   "para": 51,
+   "start": 294.176,
+   "end": 296.1
+  },
+  {
+   "text": "You draw a pizza, and cut it into slices, and let her find it herself.",
+   "para": 51,
+   "start": 296.601,
+   "end": 300.687
+  },
+  {
+   "text": "She actually gets it.",
+   "para": 52,
+   "start": 301.35,
+   "end": 302.516
+  },
+  {
+   "text": "\"Oh,\" she says.",
+   "para": 53,
+   "start": 303.44,
+   "end": 304.544
+  },
+  {
+   "text": "\"That's why.\"",
+   "para": 53,
+   "start": 304.564,
+   "end": 305.789
+  },
+  {
+   "text": "That night, you look at your whiteboard.",
+   "para": 54,
+   "start": 306.47,
+   "end": 308.373
+  },
+  {
+   "text": "Six years.",
+   "para": 54,
+   "start": 309.094,
+   "end": 309.875
+  },
+  {
+   "text": "Number four thousand and twelve.",
+   "para": 54,
+   "start": 310.456,
+   "end": 312.158
+  },
+  {
+   "text": "Solved by a machine in point three seconds.",
+   "para": 54,
+   "start": 312.679,
+   "end": 315.263
+  },
+  {
+   "text": "But the machine never understood it.",
+   "para": 55,
+   "start": 315.864,
+   "end": 317.732
+  },
+  {
+   "text": "You did.",
+   "para": 56,
+   "start": 318.376,
+   "end": 318.861
+  },
+  {
+   "text": "AI might solve every maths problem tomorrow.",
+   "para": 57,
+   "start": 319.647,
+   "end": 322.245
+  },
+  {
+   "text": "But it still needs someone to ask why.",
+   "para": 58,
+   "start": 322.647,
+   "end": 324.897
+  },
+  {
+   "text": "So, if AI could answer every question, what would you still want to learn yourself?",
+   "para": 59,
+   "start": 325.54,
+   "end": 330.351
+  },
+  {
+   "text": "Tell me in the comments, and subscribe for more What If stories.",
+   "para": 59,
+   "start": 330.872,
+   "end": 334.159
+  }
+ ]
+}

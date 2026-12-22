@@ -5,3 +5,11 @@ dist
 
 # Ignore the output video from Git but not videos you import into src/.
 out
+
+# Python environment, working renders and zip bundles (can all be rebuilt)
+.venv-whisperx/
+__pycache__/
+renders/
+*.zip
+# separate clone of the GitHub repository
+ganyamm12/

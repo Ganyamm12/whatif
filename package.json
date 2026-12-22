@@ -9,12 +9,18 @@
   },
   "private": true,
   "dependencies": {
+    "@remotion/captions": "4.0.546",
     "@remotion/cli": "4.0.546",
+    "@remotion/fonts": "4.0.546",
+    "@remotion/media": "4.0.546",
     "react": "19.3.1",
     "react-dom": "19.3.1",
     "remotion": "4.0.546"
   },
   "devDependencies": {
+    "@fontsource/archivo-black": "^5.3.0",
+    "@fontsource/permanent-marker": "^5.3.0",
+    "@fontsource/press-start-2p": "^5.3.0",
     "@remotion/eslint-config-flat": "4.0.546",
     "@types/react": "19.3.0",
     "@types/web": "0.0.166",

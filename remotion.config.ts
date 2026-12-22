@@ -11,3 +11,6 @@ Config.setRspack(true);
 Config.setVideoImageFormat("jpeg");
 Config.setOverwriteOutput(true);
 Config.setDefaultPremountInSeconds(2);
+
+// This cloud sandbox can't download Remotion's Chrome; use the preinstalled headless shell.
+Config.setBrowserExecutable('/opt/pw-browsers/chromium_headless_shell');
