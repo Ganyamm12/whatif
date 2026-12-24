@@ -65,7 +65,7 @@ for pi, p in enumerate(paras):
     segs.append({"start": max(0.0, start), "end": end, "text": spoken(p)})
 
 device = "cuda" if torch.cuda.is_available() else "cpu"
-model, meta = whisperx.load_align_model(language_code="en", device=device)
+model, meta = whisperx.load_align_model(language_code="en", device=device, model_name="facebook/wav2vec2-base-960h")
 res = whisperx.align(segs, model, meta, audio, device)
 
 # Map aligned spoken words (one flat list, same order as the text) back to script tokens.

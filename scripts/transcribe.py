@@ -18,7 +18,7 @@ compute = "float16" if device == "cuda" else "int8"
 audio = whisperx.load_audio(a.audio)
 model = whisperx.load_model(a.model, device, compute_type=compute, language=a.language)
 result = model.transcribe(audio, batch_size=8)
-align_model, meta = whisperx.load_align_model(language_code=a.language, device=device)
+align_model, meta = whisperx.load_align_model(language_code=a.language, device=device, model_name="facebook/wav2vec2-base-960h" if a.language == "en" else None)
 result = whisperx.align(result["segments"], align_model, meta, audio, device)
 
 words = [w for s in result["segments"] for w in s.get("words", [])]

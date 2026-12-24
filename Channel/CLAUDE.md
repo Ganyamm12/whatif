@@ -3,6 +3,8 @@
 - Remotion project lives at the repo root (`src/`, `public/`). Official Remotion skills are in `.claude/skills/` — load `remotion-best-practices` before writing compositions, `remotion-captions` for word-timed captions.
 - Voiceovers go in `voiceovers/`. Transcribe with word timestamps:
   `.venv-whisperx/bin/python scripts/transcribe.py voiceovers/<file>.wav` → writes `<file>.words.json` (`words[]` with `start`/`end` in seconds). Use `--model medium` or `large-v3` for better accuracy (slower on CPU).
+- Channel voice: ElevenLabs "Ethan – Energetic YouTube Narrator", model v4 (chosen by the channel owner for Frankenstein, 2026-12-24). v4 acts out `[tags]` and does not support `<break>`.
+- New recording: level it, `transcribe.py`, `align_script.py`, then `scripts/lift_quiet.py` (whispers) and `scripts/add_pauses.py` (room after big lines). Check that every pause falls in real silence.
 - whisperX runs in its own Python 3.12 venv: `.venv-whisperx` (never install it into the Node project).
 - Studio: `npm run dev` (port 3000). Render: `npx remotion render`.
 - Writing a script? Follow `Channel/script-rules.md` (hook, structure/timing, sentence style, twist placement, endings).
