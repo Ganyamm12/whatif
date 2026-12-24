@@ -13,3 +13,6 @@ renders/
 *.zip
 # separate clone of the GitHub repository
 ganyamm12/
+
+# Over the 100 MB GitHub file limit; rebuild with scripts/render_hd.py
+Channel/final-frankenstein.mp4
