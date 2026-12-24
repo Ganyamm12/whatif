@@ -10,6 +10,7 @@ registerRoot(() => (
     <Composition id="FrankCast" component={Cast} durationInFrames={1} {...S} />
     <Composition id="FrankSample" component={FrankSample} durationInFrames={FRANK_FRAMES} {...S} />
     <Composition id="Frank" component={FullFrank} defaultProps={{cuts: CUTS.map((c) => c.start)}} durationInFrames={FULL_FRAMES} {...S} />
+    <Composition id="Frank60" component={FullFrank} defaultProps={{cuts: CUTS.map((c) => c.start)}} durationInFrames={FULL_FRAMES * 2} {...S} fps={60} />
     <Composition id="ThumbAwake" component={ThumbAwake} durationInFrames={1} {...S} />
     <Composition id="ThumbDelete" component={ThumbDelete} durationInFrames={1} {...S} />
     <Composition id="ThumbMonster" component={ThumbMonster} durationInFrames={1} {...S} />

@@ -21,7 +21,7 @@ Approved by the channel owner on 2026-12-22 from `Channel/frankenstein/art-sampl
 - Gradients, glows, soft blur and flicker are allowed. Each place gets its own light colour (lab: purple and cyan).
 
 **Quality (from the video after Frankenstein; the channel owner asked for better quality on 2026-12-24)**
-- No pixel pass. It cut every frame to 640×360 and 72 colours, which looked rough. Render the vector art straight from Remotion in 4K: `--scale=2 --crf=16`, in resumable pieces as `render_hd.py` does.
+- No pixel pass. It cut every frame to 640×360 and 72 colours, which looked rough. Render the vector art straight from Remotion in 4K at 60 fps with `scripts/render_4k.py` (resumable pieces; composition `Frank60` shows how: same shots, `fps={60}`, time from `useVideoConfig().fps`).
 - Compare `Channel/frankenstein/quality-compare.png` (left: old, right: new). Before a full render, look at one frame at full size for soft, jagged or empty areas.
 
 **Pixel pass (Frankenstein only, no longer used)**

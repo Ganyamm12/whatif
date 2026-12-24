@@ -1,6 +1,6 @@
 import {Audio} from '@remotion/media';
 import React from 'react';
-import {AbsoluteFill, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import {PunchCtx, W} from './kit';
 import {ROWS, type Punch} from './shots';
 
@@ -26,12 +26,13 @@ const SHOTS = CUTS.map((c, i) => {
 const at = (p: string | number, start: number) => (typeof p === 'number' ? start + p : W.at(p, start));
 
 export const FullFrank: React.FC<{voice?: string; cuts?: number[]}> = ({voice}) => {
-  const t = useCurrentFrame() / 30;
+  const {fps} = useVideoConfig();
+  const t = useCurrentFrame() / fps;
   const s = SHOTS.find((x) => t < x.end - 1e-6) ?? SHOTS[SHOTS.length - 1];
   return (
     <AbsoluteFill style={{background: '#0a0620'}}>
       <PunchCtx.Provider value={s.punch}><s.C key={s.base} t={t} u={t - s.base} d={s.d} w={(p) => W.at(p, s.base)} /></PunchCtx.Provider>
-      {SHOTS.flatMap(({sfx, start}, i) => sfx.map(([p, f, v, r = 1], k) => <Audio key={`${i}-${k}`} src={staticFile(`sfx/${f.includes('.') ? f : `${f}.mp3`}`)} from={Math.round(at(p, start) * 30)} volume={v * 0.7} playbackRate={r} />))}
+      {SHOTS.flatMap(({sfx, start}, i) => sfx.map(([p, f, v, r = 1], k) => <Audio key={`${i}-${k}`} src={staticFile(`sfx/${f.includes('.') ? f : `${f}.mp3`}`)} from={Math.round(at(p, start) * fps)} volume={v * 0.7} playbackRate={r} />))}
       {voice && <Audio src={staticFile(voice)} volume={0.88} />}
     </AbsoluteFill>
   );

@@ -1,7 +1,7 @@
 // "What if AI became Frankenstein?" - art + motion sample of the opening (no voiceover yet; times in T are placeholders).
 import {Audio} from '@remotion/media';
 import React, {useContext} from 'react';
-import {AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFrame} from 'remotion';
+import {AbsoluteFill, Easing, interpolate, Sequence, staticFile, useCurrentFrame, useVideoConfig} from 'remotion';
 import '../video/engine'; // loads the PressStart font
 import {W} from './time';
 import {LightCtx, Face, Head, INK, SamStanding, YouSeated} from './people';
@@ -23,7 +23,7 @@ const power = (t: number) => {
   for (const [a, b, v] of dips) if (t >= a && t < b) return v;
   return 1;
 };
-const useTime = () => useCurrentFrame() / 30;
+const useTime = () => useCurrentFrame() / useVideoConfig().fps;
 
 export const Defs: React.FC<{key1?: string; key2?: string; sky?: string[]}> = ({key1 = '#4fe8ff', key2 = '#a5fbff', sky = ['#1b2a6b', '#6a4aa5', '#e07a9a']}) => (
   <defs>
