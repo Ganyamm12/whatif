@@ -27,10 +27,10 @@ const Cam: React.FC<{p: P; a?: number; b?: number; x?: number; y?: number; dx?: 
   const k = ease(u, 0, d, 0, 1, io); const z = a + (b - a) * k;
   return <g transform={`translate(${x + dx * k + sh} ${y + dy * k + sh * 0.6}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>;
 };
-const Glow: React.FC<{id: string; x: number; y: number; r: number; c: string; o?: number}> = ({id, x, y, r, c, o = 0.8}) => (<g><radialGradient id={id}><stop offset="0" stopColor={c} stopOpacity={o} /><stop offset="0.45" stopColor={c} stopOpacity={o * 0.35} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient><circle cx={x} cy={y} r={r} fill={`url(#${id})`} /></g>);
+export const Glow: React.FC<{id: string; x: number; y: number; r: number; c: string; o?: number}> = ({id, x, y, r, c, o = 0.8}) => (<g><radialGradient id={id}><stop offset="0" stopColor={c} stopOpacity={o} /><stop offset="0.45" stopColor={c} stopOpacity={o * 0.35} /><stop offset="1" stopColor={c} stopOpacity={0} /></radialGradient><circle cx={x} cy={y} r={r} fill={`url(#${id})`} /></g>);
 
 /** Head and shoulders, big. `grin` stretches the mouth far too wide. */
-const Big: React.FC<{who: string; t: number; x: number; y: number; s: number; f: Face; flip?: boolean; tilt?: number; grin?: number; top?: string; sh?: string; tears?: boolean; br?: number}> = ({who, t, x, y, s, f, flip, tilt = 0, grin = 0, top = OUTFITS[who].top, sh = OUTFITS[who].sh, tears, br = 1}) => (
+export const Big: React.FC<{who: string; t: number; x: number; y: number; s: number; f: Face; flip?: boolean; tilt?: number; grin?: number; top?: string; sh?: string; tears?: boolean; br?: number}> = ({who, t, x, y, s, f, flip, tilt = 0, grin = 0, top = OUTFITS[who].top, sh = OUTFITS[who].sh, tears, br = 1}) => (
   <g transform={`translate(${x} ${y + sin(t * 2.1) * 1.6 * br}) scale(${flip ? -s : s} ${s})`}>
     <path d="M-52,66 C-46,36 -30,29 -14,25 L10,25 C24,29 38,36 44,66 V150 H-52Z" fill={top} stroke={INK} strokeWidth={1.4} /><path d="M-52,66 C-46,36 -30,29 -14,25 L-6,25 L-10,66 V150 H-52Z" fill={sh} /><path d="M-52,66 C-46,36 -30,29 -14,25 L10,25 C24,29 38,36 44,66 V150 H-52Z" fill="url(#fKey)" opacity={0.55} />
     <g transform={`rotate(${tilt} -3 20)`}><Head who={who} f={f} sway={sin(t * 1.3) * 0.7} />
