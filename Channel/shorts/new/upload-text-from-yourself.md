@@ -26,7 +26,7 @@ text from your own number, scary short, scary stories, horror short, animated ho
 Mom at the door, or the text from yourself: who do you trust? 👇
 
 ## Settings
-- Cover frame: about 0:05, you in the hallway with "DON'T OPEN THE DOOR"
+- Thumbnail: `cover-text-from-yourself.jpg` (2160×3840). If YouTube only lets you pick a frame, use about 0:05, you in the hallway with "DON'T OPEN THE DOOR"
 - Audience: No, it's not made for kids
 - Altered or synthetic content: Yes (the narration is an AI voice made with ElevenLabs)
 - Category: Entertainment

@@ -206,3 +206,15 @@ export const TextShort: React.FC<{voice?: string}> = ({voice}) => {
     {CUTS.flatMap((c, n) => c.sfx.map(([a, f, v, r = 1], k) => <Audio key={`${n}-${k}`} src={staticFile(`sfx/${f.includes('.') ? f : `${f}.mp3`}`)} from={Math.round((typeof a === 'number' ? c.start + a : W.at(a, c.start)) * fps)} volume={v * 0.48} playbackRate={r} />))}
     {voice && <Audio src={staticFile(voice)} volume={0.88} />}</AbsoluteFill>);
 };
+
+/** Vertical cover. Words and faces stay in the middle, clear of cropping and buttons. */
+export const TextCover: React.FC = () => (
+  <AbsoluteFill style={{background: '#0a0620'}}><Tall>
+    <g transform="translate(-150 -60) scale(1.42)"><Hall t={1.2} /></g>
+    <Glow id="cv1" x={262} y={330} r={210} c="#ff4a5e" o={0.6} />
+    <g transform="translate(272 336) scale(-3.5 3.5)"><path d="M-53,150 V67 C-47,35 -31,28 -15,24 L-15,12 C-24,10 -25,-3 -23.5,-9 L-28,-12 L-22,-17 L-25,-25 L-15.5,-25.5 L-14.5,-33 L-6,-29.5 L0,-36 L4,-30 L12.5,-34 L13.6,-27 L22,-26.6 L19.4,-20 L24,-14 L19.8,-12 L20,2 Q14,18 9,20 L12,25 C25,28 39,35 45,67 V150Z" fill="#07041a" stroke="#ff5a6c" strokeWidth={0.9} /><circle cx={-1} cy={-1} r={2.7} fill="#fff" /><circle cx={11} cy={-1} r={2.5} fill="#fff" /><path d="M-9,8 Q4,20 14,7 Q4,13 -9,8Z" fill="#fff" /></g>
+    <Glow id="cv2" x={190} y={560} r={240} c="#4fe8ff" o={0.85} />
+    <Big who="you" t={0} x={122} y={420} s={4.5} f={{wide: 1, mouth: 'small', look: 0.9, brow: 0.1, lit: 1, reflect: true}} tilt={-4} />
+    <g transform="translate(24 88) rotate(-3)"><rect x={4} y={7} width={300} height={132} rx={20} fill="#05030f" opacity={0.7} /><rect width={300} height={132} rx={20} fill="#eafcff" stroke={INK} strokeWidth={5} /><g {...PF}><text x={20} y={32} fontSize={14} fill="#2a7f9a">FROM: YOU</text><text x={20} y={76} fontSize={36} fill={INK}>DON'T</text><text x={20} y={119} fontSize={36} fill="#d92a44">OPEN IT</text></g></g>
+  </Tall></AbsoluteFill>
+);
