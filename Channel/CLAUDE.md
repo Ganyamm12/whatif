@@ -7,6 +7,7 @@
 - New recording: level it, `transcribe.py`, `align_script.py`, then `scripts/lift_quiet.py` (whispers) and `scripts/add_pauses.py` (room after big lines). Check that every pause falls in real silence.
 - whisperX runs in its own Python 3.12 venv: `.venv-whisperx` (never install it into the Node project).
 - Studio: `npm run dev` (port 3000). Render: `npx remotion render`.
+- Finished a video or Short? Send everything in one zip without being asked (channel owner, 2026-12-26): `1-video.mp4`, `2-thumbnail.jpg`, `3-upload-details.txt` (title, description, tags, settings). Keep it under the 400 MiB send limit.
 - Writing a script? Follow `Channel/script-rules.md` (hook, structure/timing, sentence style, twist placement, endings).
 
 ## Channel look: "Pixel Quest HD" (use for new videos, starting with Frankenstein)
