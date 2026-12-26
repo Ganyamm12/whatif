@@ -24,6 +24,11 @@ Approved by the channel owner on 2026-12-22 from `Channel/frankenstein/art-sampl
 - No pixel pass. It cut every frame to 640×360 and 72 colours, which looked rough. Render the vector art straight from Remotion in 4K at 60 fps with `scripts/render_4k.py` (resumable pieces; composition `Frank60` shows how: same shots, `fps={60}`, time from `useVideoConfig().fps`).
 - Compare `Channel/frankenstein/quality-compare.png` (left: old, right: new). Before a full render, look at one frame at full size for soft, jagged or empty areas.
 
+**Shorts (channel owner, 2026-12-26)**
+- The scene fills the whole 9:16 screen. Never a small picture between empty title panels at the top and bottom, as in the old Shorts (`ShortBank.mp4` and others).
+- Draw each scene tall on a 360×640 stage (`Tall` in `src/shorts/index.tsx`). On-screen words sit on top of the art, only while they matter. Keep faces and words out of the bottom fifth and the right edge, where YouTube puts its buttons.
+- One complete story of 35–50 s that loops, 1080×1920, 60 fps, no pixel pass. See `Channel/research-shorts-2026-12.md`.
+
 **Pixel pass (Frankenstein only, no longer used)**
 - Render with Remotion, then run `.venv-whisperx/bin/python scripts/pixelate.py raw.mp4 out.mp4 <cut times in seconds>`. It puts everything on one 640×360 grid with a limited palette per shot. Always give it the cut times.
 - Text is PressStart at multiples of 8 units in a shot with no zoom.
