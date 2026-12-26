@@ -8,7 +8,7 @@ Checked through search summaries; the source pages themselves were not opened (b
 4. Highest Christian share: Nagaland, about 87.9%. Most by number: Kerala, 61.4 lakh
 5. Only Sikh-majority state: Punjab, about 58%
 6. Biggest economy: Maharashtra, about 14% of India's GDP (2024-25; the CAG says 13.7%)
-7. Highest income per person: Sikkim, about Rs 8.57 lakh a year (2025-26, Wikipedia table only: CHECK with MoSPI)
+7. Highest income per person: DISPUTED, do not use. Sikkim leads some 2024-25 tables; a Lok Sabha reply for 2023-24 put Goa first
 8. Highest literacy: Mizoram, 98.2% (PLFS 2023-24, age 7+)
 9. Longest coastline: Gujarat, 2,340.62 km (revised 2025; old lists say 1,214.7 km)
 10. Forest: Madhya Pradesh has the most area (77,073 sq km); Mizoram has the highest share of any state (85.34%) (ISFR 2023)
