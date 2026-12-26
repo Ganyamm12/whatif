@@ -26,3 +26,21 @@ Template videos with little change between them can lose monetization ("inauthen
 ## Recommendation
 Story quiz in our art: 3-5 choices, a 3 s timer, a wrong pick kills you, last line asks for a score. 60-80 s.
 First: New Year's Eve, five knocks before midnight, who do you let in?
+
+# India (26 Dec 2026)
+
+Sources: vidIQ country search and trending search. The breakout tool does not support Hindi Shorts, and trending results were nearly all from the last week. Channel country is where the channel is based, not where viewers are. Titles and numbers only.
+
+## Searches in India (vidIQ in-country volume)
+horror story 4.05M; quiz 1.68M; hindi horror story 743K; horror animation 703K; animated stories 635K; animated horror story 243K; ai horror story 235K; would you rather 145K; general knowledge 136K; gk quiz 107K.
+
+## What is working
+- "Are you holding tea or water? You're ELIMINATED! Who will survive?" (Bloxcy bhai, Hindi, 26-29K subs): 380K views and 18,082 comments within hours; the slippers one has 4.6M. 85-87 s. Similar: "Watching Under a Blanket? You're Already OUT" 1.1M, 14.2K comments, 88 s.
+- Hindi horror from tiny channels: bride's mehndi with an eye 199K (213 subs, 66 s); "Mum was inside, so who called from outside?" (Nishi Daak folklore) 120K (627 subs, 178 s); village where laughing is banned 540K (8.3K subs, 71 s).
+- GK quiz: mostly exam lists ("Top 50 IAS Level GK", 20-35 s), usually 30K-590K, many near-identical channels, 1-2% engagement.
+
+## Money
+Shorts pay per 1,000 views, by viewer country (AIR Media-Tech, search summary only): US about $0.33, India about $0.008. Other vendors say the gap is 8-15x. Rough numbers.
+
+## Recommendation
+Main version in English. Test a Hindi version of the same story, since the animation is reused. Use the "are you doing X right now? You're out" hook for comments. Skip plain GK lists.
