@@ -26,8 +26,8 @@ Approved by the channel owner on 2026-12-22 from `Channel/frankenstein/art-sampl
 
 **Shorts (channel owner, 2026-12-26)**
 - Look approved by the channel owner from `Channel/shorts/new/full-screen-sample.png`. The scene fills the whole 9:16 screen. Never a small picture between empty title panels at the top and bottom, as in the old Shorts (`ShortBank.mp4` and others).
-- Draw each scene tall on a 360×640 stage (`Tall` in `src/shorts/index.tsx`). On-screen words sit on top of the art, only while they matter. Keep faces and words out of the bottom fifth and the right edge, where YouTube puts its buttons.
-- One complete story of 35–50 s that loops, 1080×1920, 60 fps, no pixel pass. See `Channel/research-shorts-2026-12.md`.
+- Draw each scene tall on a 360×640 stage (`Tall` in `src/shorts/kit.tsx`). On-screen words sit on top of the art, only while they matter. Keep faces and words out of the bottom fifth and the right edge, where YouTube puts its buttons.
+- One complete story of 35–50 s that loops, vertical 4K (2160×3840, asked for by the channel owner), 60 fps, no pixel pass. Render with `scripts/render_4k.py`; check stills with `scripts/short_sheet.sh`. Reference: `src/shorts/text.tsx`. See `Channel/research-shorts-2026-12.md`.
 
 **Pixel pass (Frankenstein only, no longer used)**
 - Render with Remotion, then run `.venv-whisperx/bin/python scripts/pixelate.py raw.mp4 out.mp4 <cut times in seconds>`. It puts everything on one 640×360 grid with a limited palette per shot. Always give it the cut times.

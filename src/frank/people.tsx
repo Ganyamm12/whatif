@@ -109,6 +109,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
       <path d={back} fill={hair} stroke={INK} strokeWidth={1.5} strokeLinejoin="round" />
       {bald && <path d="M-15,8 C-21,-4 -19,-24 -6,-28 C8,-32 18,-24 17.6,-12 L4,6Z" fill={skin} stroke={INK} strokeWidth={1.5} />}
       <path d={FACE} fill={skin} stroke={INK} strokeWidth={1.5} />
+      {who === 'mom' && <ellipse cx={7} cy={-16} rx={11} ry={6} fill={skinSh} />}
       {bald && <path d="M-14.4,-10 L-12,-18 L14,-20 L16.2,-13 Z" fill={skin} />}
       <clipPath id={`face-${who}`}><path d={FACE} /></clipPath>
       <g clipPath={`url(#face-${who})`}>
@@ -227,8 +228,8 @@ export const OUTFITS: Record<string, Outfit> = {
   board1: {top: '#5c3a66', sh: '#36213f', hi: '#744c80', pants: '#36213f', pantsSh: '#22152a', kind: 'suit', accent: '#f0c04a', shoe: '#171422'},
   board2: {top: '#3d5560', sh: '#22333c', hi: '#4f6c78', pants: '#2c3e48', pantsSh: '#1a262e', kind: 'suit', accent: '#5b8ade', shoe: '#171422'},
 };
-export type Arm = 'down' | 'hold' | 'point' | 'up' | 'write' | 'box' | 'run' | 'reach' | 'desk' | 'shrug';
-const ARMS: Record<Exclude<Arm, 'run'>, [Pt, Pt]> = {
+export type Arm = 'down' | 'hold' | 'point' | 'up' | 'write' | 'box' | 'run' | 'reach' | 'desk' | 'shrug' | [Pt, Pt];
+const ARMS: Record<Exclude<Extract<Arm, string>, 'run'>, [Pt, Pt]> = {
   down: [[-11, 66], [-5, 91]], hold: [[2, 66], [24, 55]], point: [[14, 48], [40, 38]], up: [[12, 30], [22, 6]], write: [[4, 66], [30, 64]], box: [[0, 66], [28, 66]], reach: [[16, 54], [42, 54]], desk: [[4, 62], [30, 72]], shrug: [[8, 60], [24, 42]],
 };
 
@@ -245,7 +246,7 @@ export const Person: React.FC<{who: string; f?: Face; near?: Arm; far?: Arm; wal
     const sh: Pt = side ? [9, 39] : [-7, 41];
     const sw = stride ? Math.sin(walk + (side ? 0 : Math.PI)) * stride : 0;
     if (a === 'run') return [sh, [sh[0] - 6 + sw * 16, 62], [sh[0] + 14 + sw * 20, 58 - sw * 10]];
-    const [e, h] = ARMS[a];
+    const [e, h] = typeof a === 'string' ? ARMS[a] : a;
     const dx = side ? 11 : 0;
     const w = a === 'down' ? sw * 12 : 0;
     return [sh, [e[0] + dx + w * 0.4, e[1]], [h[0] + dx + w, h[1] - Math.abs(w) * 0.2]];

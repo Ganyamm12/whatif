@@ -18,3 +18,6 @@ ganyamm12/
 Channel/final-frankenstein.mp4
 Channel/final-frankenstein-4k60.mp4
 Channel/final-frankenstein-4k60-send.mp4
+
+# 4K Shorts (rebuild with scripts/render_4k.py)
+Channel/shorts/new/*-4k60.mp4

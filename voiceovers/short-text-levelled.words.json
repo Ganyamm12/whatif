@@ -1,0 +1,896 @@
+{
+  "text": "If you get a text from your own number, do exactly what it says. Don't open the door. Knock. Knock. It's mom. I forgot my keys. Buzz. That's not your mom. Your hand freezes on the lock. The knocking gets faster. Buzz! Hide under the bed. Now! You run. You slide into the dark. Outside, she's screaming your name. She's hitting the door with both hands. Get out of there! It's in the house! Buzz. Good. Now stay quiet. You stare at the screen. And slowly, you notice the light. There's a second phone glowing right beside you. Somebody's holding it. They have your face. They smile, and they start typing to the next person. If you get a text from your own number,",
+  "segments": [
+    {
+      "start": 0.191,
+      "end": 4.315,
+      "text": "If you get a text from your own number, do exactly what it says."
+    },
+    {
+      "start": 4.936,
+      "end": 5.836,
+      "text": "Don't open the door."
+    },
+    {
+      "start": 6.337,
+      "end": 6.617,
+      "text": "Knock."
+    },
+    {
+      "start": 6.978,
+      "end": 7.278,
+      "text": "Knock."
+    },
+    {
+      "start": 7.798,
+      "end": 8.319,
+      "text": "It's mom."
+    },
+    {
+      "start": 8.559,
+      "end": 9.42,
+      "text": "I forgot my keys."
+    },
+    {
+      "start": 9.88,
+      "end": 10.241,
+      "text": "Buzz."
+    },
+    {
+      "start": 10.761,
+      "end": 11.762,
+      "text": "That's not your mom."
+    },
+    {
+      "start": 12.242,
+      "end": 13.784,
+      "text": "Your hand freezes on the lock."
+    },
+    {
+      "start": 14.224,
+      "end": 15.405,
+      "text": "The knocking gets faster."
+    },
+    {
+      "start": 15.726,
+      "end": 16.026,
+      "text": "Buzz!"
+    },
+    {
+      "start": 16.346,
+      "end": 17.087,
+      "text": "Hide under the bed."
+    },
+    {
+      "start": 17.387,
+      "end": 17.628,
+      "text": "Now!"
+    },
+    {
+      "start": 18.048,
+      "end": 18.468,
+      "text": "You run."
+    },
+    {
+      "start": 18.829,
+      "end": 19.99,
+      "text": "You slide into the dark."
+    },
+    {
+      "start": 21.778,
+      "end": 23.702,
+      "text": "Outside, she's screaming your name."
+    },
+    {
+      "start": 24.062,
+      "end": 25.705,
+      "text": "She's hitting the door with both hands."
+    },
+    {
+      "start": 26.046,
+      "end": 26.767,
+      "text": "Get out of there!"
+    },
+    {
+      "start": 26.968,
+      "end": 27.729,
+      "text": "It's in the house!"
+    },
+    {
+      "start": 28.11,
+      "end": 28.43,
+      "text": "Buzz."
+    },
+    {
+      "start": 28.911,
+      "end": 29.151,
+      "text": "Good."
+    },
+    {
+      "start": 29.592,
+      "end": 30.474,
+      "text": "Now stay quiet."
+    },
+    {
+      "start": 30.875,
+      "end": 32.017,
+      "text": "You stare at the screen."
+    },
+    {
+      "start": 32.497,
+      "end": 34.481,
+      "text": "And slowly, you notice the light."
+    },
+    {
+      "start": 34.902,
+      "end": 37.507,
+      "text": "There's a second phone glowing right beside you."
+    },
+    {
+      "start": 37.947,
+      "end": 38.929,
+      "text": "Somebody's holding it."
+    },
+    {
+      "start": 39.31,
+      "end": 40.332,
+      "text": "They have your face."
+    },
+    {
+      "start": 40.792,
+      "end": 43.738,
+      "text": "They smile, and they start typing to the next person."
+    },
+    {
+      "start": 44.239,
+      "end": 46.202,
+      "text": "If you get a text from your own number,"
+    }
+  ],
+  "words": [
+    {
+      "word": "If",
+      "start": 0.191,
+      "end": 0.271,
+      "score": 0.834
+    },
+    {
+      "word": "you",
+      "start": 0.311,
+      "end": 0.471,
+      "score": 0.971
+    },
+    {
+      "word": "get",
+      "start": 0.491,
+      "end": 0.632,
+      "score": 0.796
+    },
+    {
+      "word": "a",
+      "start": 0.692,
+      "end": 0.712,
+      "score": 0.984
+    },
+    {
+      "word": "text",
+      "start": 0.792,
+      "end": 1.132,
+      "score": 0.913
+    },
+    {
+      "word": "from",
+      "start": 1.192,
+      "end": 1.332,
+      "score": 0.843
+    },
+    {
+      "word": "your",
+      "start": 1.372,
+      "end": 1.532,
+      "score": 0.899
+    },
+    {
+      "word": "own",
+      "start": 1.612,
+      "end": 1.773,
+      "score": 0.947
+    },
+    {
+      "word": "number,",
+      "start": 1.873,
+      "end": 2.233,
+      "score": 0.977
+    },
+    {
+      "word": "do",
+      "start": 2.814,
+      "end": 2.954,
+      "score": 0.991
+    },
+    {
+      "word": "exactly",
+      "start": 3.034,
+      "end": 3.634,
+      "score": 0.825
+    },
+    {
+      "word": "what",
+      "start": 3.694,
+      "end": 3.835,
+      "score": 0.817
+    },
+    {
+      "word": "it",
+      "start": 3.875,
+      "end": 3.935,
+      "score": 0.857
+    },
+    {
+      "word": "says.",
+      "start": 4.015,
+      "end": 4.315,
+      "score": 0.872
+    },
+    {
+      "word": "Don't",
+      "start": 4.936,
+      "end": 5.176,
+      "score": 0.736
+    },
+    {
+      "word": "open",
+      "start": 5.276,
+      "end": 5.456,
+      "score": 0.874
+    },
+    {
+      "word": "the",
+      "start": 5.476,
+      "end": 5.556,
+      "score": 0.852
+    },
+    {
+      "word": "door.",
+      "start": 5.596,
+      "end": 5.836,
+      "score": 0.9
+    },
+    {
+      "word": "Knock.",
+      "start": 6.337,
+      "end": 6.617,
+      "score": 0.862
+    },
+    {
+      "word": "Knock.",
+      "start": 6.978,
+      "end": 7.278,
+      "score": 0.882
+    },
+    {
+      "word": "It's",
+      "start": 7.798,
+      "end": 7.918,
+      "score": 0.887
+    },
+    {
+      "word": "mom.",
+      "start": 7.958,
+      "end": 8.319,
+      "score": 0.96
+    },
+    {
+      "word": "I",
+      "start": 8.559,
+      "end": 8.659,
+      "score": 0.846
+    },
+    {
+      "word": "forgot",
+      "start": 8.679,
+      "end": 8.919,
+      "score": 0.83
+    },
+    {
+      "word": "my",
+      "start": 8.959,
+      "end": 9.039,
+      "score": 0.997
+    },
+    {
+      "word": "keys.",
+      "start": 9.08,
+      "end": 9.42,
+      "score": 0.897
+    },
+    {
+      "word": "Buzz.",
+      "start": 9.88,
+      "end": 10.241,
+      "score": 0.835
+    },
+    {
+      "word": "That's",
+      "start": 10.761,
+      "end": 10.981,
+      "score": 0.886
+    },
+    {
+      "word": "not",
+      "start": 11.061,
+      "end": 11.222,
+      "score": 0.72
+    },
+    {
+      "word": "your",
+      "start": 11.262,
+      "end": 11.402,
+      "score": 0.973
+    },
+    {
+      "word": "mom.",
+      "start": 11.442,
+      "end": 11.762,
+      "score": 0.772
+    },
+    {
+      "word": "Your",
+      "start": 12.242,
+      "end": 12.403,
+      "score": 0.716
+    },
+    {
+      "word": "hand",
+      "start": 12.443,
+      "end": 12.703,
+      "score": 0.826
+    },
+    {
+      "word": "freezes",
+      "start": 12.843,
+      "end": 13.203,
+      "score": 0.902
+    },
+    {
+      "word": "on",
+      "start": 13.283,
+      "end": 13.344,
+      "score": 0.996
+    },
+    {
+      "word": "the",
+      "start": 13.384,
+      "end": 13.464,
+      "score": 0.834
+    },
+    {
+      "word": "lock.",
+      "start": 13.504,
+      "end": 13.784,
+      "score": 0.952
+    },
+    {
+      "word": "The",
+      "start": 14.224,
+      "end": 14.324,
+      "score": 0.883
+    },
+    {
+      "word": "knocking",
+      "start": 14.344,
+      "end": 14.685,
+      "score": 0.927
+    },
+    {
+      "word": "gets",
+      "start": 14.725,
+      "end": 14.885,
+      "score": 0.896
+    },
+    {
+      "word": "faster.",
+      "start": 14.945,
+      "end": 15.405,
+      "score": 0.919
+    },
+    {
+      "word": "Buzz!",
+      "start": 15.726,
+      "end": 16.026,
+      "score": 0.897
+    },
+    {
+      "word": "Hide",
+      "start": 16.346,
+      "end": 16.547,
+      "score": 0.952
+    },
+    {
+      "word": "under",
+      "start": 16.587,
+      "end": 16.747,
+      "score": 0.911
+    },
+    {
+      "word": "the",
+      "start": 16.767,
+      "end": 16.847,
+      "score": 0.831
+    },
+    {
+      "word": "bed.",
+      "start": 16.887,
+      "end": 17.087,
+      "score": 0.905
+    },
+    {
+      "word": "Now!",
+      "start": 17.387,
+      "end": 17.628,
+      "score": 0.919
+    },
+    {
+      "word": "You",
+      "start": 18.048,
+      "end": 18.208,
+      "score": 0.996
+    },
+    {
+      "word": "run.",
+      "start": 18.268,
+      "end": 18.468,
+      "score": 0.912
+    },
+    {
+      "word": "You",
+      "start": 18.829,
+      "end": 18.969,
+      "score": 0.978
+    },
+    {
+      "word": "slide",
+      "start": 19.049,
+      "end": 19.389,
+      "score": 0.857
+    },
+    {
+      "word": "into",
+      "start": 19.429,
+      "end": 19.629,
+      "score": 0.916
+    },
+    {
+      "word": "the",
+      "start": 19.649,
+      "end": 19.73,
+      "score": 0.833
+    },
+    {
+      "word": "dark.",
+      "start": 19.77,
+      "end": 19.99,
+      "score": 0.926
+    },
+    {
+      "word": "Outside,",
+      "start": 21.778,
+      "end": 22.279,
+      "score": 0.912
+    },
+    {
+      "word": "she's",
+      "start": 22.519,
+      "end": 22.74,
+      "score": 0.685
+    },
+    {
+      "word": "screaming",
+      "start": 22.82,
+      "end": 23.281,
+      "score": 0.813
+    },
+    {
+      "word": "your",
+      "start": 23.301,
+      "end": 23.441,
+      "score": 0.875
+    },
+    {
+      "word": "name.",
+      "start": 23.461,
+      "end": 23.702,
+      "score": 0.893
+    },
+    {
+      "word": "She's",
+      "start": 24.062,
+      "end": 24.243,
+      "score": 0.676
+    },
+    {
+      "word": "hitting",
+      "start": 24.283,
+      "end": 24.543,
+      "score": 0.816
+    },
+    {
+      "word": "the",
+      "start": 24.563,
+      "end": 24.643,
+      "score": 0.831
+    },
+    {
+      "word": "door",
+      "start": 24.663,
+      "end": 24.864,
+      "score": 0.633
+    },
+    {
+      "word": "with",
+      "start": 24.904,
+      "end": 25.024,
+      "score": 0.796
+    },
+    {
+      "word": "both",
+      "start": 25.084,
+      "end": 25.325,
+      "score": 0.798
+    },
+    {
+      "word": "hands.",
+      "start": 25.365,
+      "end": 25.705,
+      "score": 0.836
+    },
+    {
+      "word": "Get",
+      "start": 26.046,
+      "end": 26.226,
+      "score": 0.744
+    },
+    {
+      "word": "out",
+      "start": 26.306,
+      "end": 26.407,
+      "score": 0.848
+    },
+    {
+      "word": "of",
+      "start": 26.427,
+      "end": 26.487,
+      "score": 0.812
+    },
+    {
+      "word": "there!",
+      "start": 26.527,
+      "end": 26.767,
+      "score": 0.682
+    },
+    {
+      "word": "It's",
+      "start": 26.968,
+      "end": 27.108,
+      "score": 0.804
+    },
+    {
+      "word": "in",
+      "start": 27.148,
+      "end": 27.208,
+      "score": 0.758
+    },
+    {
+      "word": "the",
+      "start": 27.248,
+      "end": 27.348,
+      "score": 0.866
+    },
+    {
+      "word": "house!",
+      "start": 27.388,
+      "end": 27.729,
+      "score": 0.914
+    },
+    {
+      "word": "Buzz.",
+      "start": 28.11,
+      "end": 28.43,
+      "score": 0.686
+    },
+    {
+      "word": "Good.",
+      "start": 28.911,
+      "end": 29.151,
+      "score": 0.858
+    },
+    {
+      "word": "Now",
+      "start": 29.592,
+      "end": 29.733,
+      "score": 0.877
+    },
+    {
+      "word": "stay",
+      "start": 29.813,
+      "end": 30.033,
+      "score": 0.955
+    },
+    {
+      "word": "quiet.",
+      "start": 30.113,
+      "end": 30.474,
+      "score": 0.945
+    },
+    {
+      "word": "You",
+      "start": 30.875,
+      "end": 31.035,
+      "score": 0.74
+    },
+    {
+      "word": "stare",
+      "start": 31.095,
+      "end": 31.355,
+      "score": 0.87
+    },
+    {
+      "word": "at",
+      "start": 31.396,
+      "end": 31.456,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 31.496,
+      "end": 31.596,
+      "score": 0.945
+    },
+    {
+      "word": "screen.",
+      "start": 31.636,
+      "end": 32.017,
+      "score": 0.859
+    },
+    {
+      "word": "And",
+      "start": 32.497,
+      "end": 32.618,
+      "score": 0.709
+    },
+    {
+      "word": "slowly,",
+      "start": 32.698,
+      "end": 33.159,
+      "score": 0.822
+    },
+    {
+      "word": "you",
+      "start": 33.579,
+      "end": 33.72,
+      "score": 0.995
+    },
+    {
+      "word": "notice",
+      "start": 33.78,
+      "end": 34.06,
+      "score": 0.844
+    },
+    {
+      "word": "the",
+      "start": 34.1,
+      "end": 34.181,
+      "score": 0.906
+    },
+    {
+      "word": "light.",
+      "start": 34.221,
+      "end": 34.481,
+      "score": 0.86
+    },
+    {
+      "word": "There's",
+      "start": 34.902,
+      "end": 35.122,
+      "score": 0.743
+    },
+    {
+      "word": "a",
+      "start": 35.162,
+      "end": 35.202,
+      "score": 0.499
+    },
+    {
+      "word": "second",
+      "start": 35.283,
+      "end": 35.623,
+      "score": 0.896
+    },
+    {
+      "word": "phone",
+      "start": 35.703,
+      "end": 36.044,
+      "score": 0.839
+    },
+    {
+      "word": "glowing",
+      "start": 36.304,
+      "end": 36.685,
+      "score": 0.853
+    },
+    {
+      "word": "right",
+      "start": 36.765,
+      "end": 36.925,
+      "score": 0.802
+    },
+    {
+      "word": "beside",
+      "start": 36.986,
+      "end": 37.346,
+      "score": 0.892
+    },
+    {
+      "word": "you.",
+      "start": 37.386,
+      "end": 37.507,
+      "score": 0.873
+    },
+    {
+      "word": "Somebody's",
+      "start": 37.947,
+      "end": 38.388,
+      "score": 0.872
+    },
+    {
+      "word": "holding",
+      "start": 38.448,
+      "end": 38.769,
+      "score": 0.775
+    },
+    {
+      "word": "it.",
+      "start": 38.829,
+      "end": 38.929,
+      "score": 0.979
+    },
+    {
+      "word": "They",
+      "start": 39.31,
+      "end": 39.49,
+      "score": 0.702
+    },
+    {
+      "word": "have",
+      "start": 39.53,
+      "end": 39.711,
+      "score": 0.803
+    },
+    {
+      "word": "your",
+      "start": 39.731,
+      "end": 39.891,
+      "score": 0.745
+    },
+    {
+      "word": "face.",
+      "start": 39.971,
+      "end": 40.332,
+      "score": 0.926
+    },
+    {
+      "word": "They",
+      "start": 40.792,
+      "end": 40.973,
+      "score": 0.813
+    },
+    {
+      "word": "smile,",
+      "start": 41.033,
+      "end": 41.474,
+      "score": 0.874
+    },
+    {
+      "word": "and",
+      "start": 41.854,
+      "end": 41.935,
+      "score": 0.85
+    },
+    {
+      "word": "they",
+      "start": 41.955,
+      "end": 42.075,
+      "score": 0.919
+    },
+    {
+      "word": "start",
+      "start": 42.115,
+      "end": 42.355,
+      "score": 0.843
+    },
+    {
+      "word": "typing",
+      "start": 42.395,
+      "end": 42.776,
+      "score": 0.88
+    },
+    {
+      "word": "to",
+      "start": 42.816,
+      "end": 42.916,
+      "score": 0.758
+    },
+    {
+      "word": "the",
+      "start": 42.956,
+      "end": 43.037,
+      "score": 0.834
+    },
+    {
+      "word": "next",
+      "start": 43.077,
+      "end": 43.277,
+      "score": 0.751
+    },
+    {
+      "word": "person.",
+      "start": 43.337,
+      "end": 43.738,
+      "score": 0.914
+    },
+    {
+      "word": "If",
+      "start": 44.239,
+      "end": 44.319,
+      "score": 0.958
+    },
+    {
+      "word": "you",
+      "start": 44.359,
+      "end": 44.519,
+      "score": 0.714
+    },
+    {
+      "word": "get",
+      "start": 44.539,
+      "end": 44.679,
+      "score": 0.671
+    },
+    {
+      "word": "a",
+      "start": 44.74,
+      "end": 44.76,
+      "score": 0.996
+    },
+    {
+      "word": "text",
+      "start": 44.84,
+      "end": 45.16,
+      "score": 0.948
+    },
+    {
+      "word": "from",
+      "start": 45.2,
+      "end": 45.341,
+      "score": 0.932
+    },
+    {
+      "word": "your",
+      "start": 45.381,
+      "end": 45.541,
+      "score": 0.836
+    },
+    {
+      "word": "own",
+      "start": 45.641,
+      "end": 45.781,
+      "score": 0.881
+    },
+    {
+      "word": "number,",
+      "start": 45.882,
+      "end": 46.202,
+      "score": 0.999
+    }
+  ]
+}

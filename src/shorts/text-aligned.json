@@ -1,0 +1,1083 @@
+{
+ "duration": 46.6024375,
+ "words": [
+  {
+   "word": "If",
+   "para": 0,
+   "sent": 0,
+   "start": 0.18,
+   "end": 0.26
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 0,
+   "start": 0.3,
+   "end": 0.461
+  },
+  {
+   "word": "get",
+   "para": 0,
+   "sent": 0,
+   "start": 0.481,
+   "end": 0.641
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 0,
+   "start": 0.681,
+   "end": 0.701
+  },
+  {
+   "word": "text",
+   "para": 0,
+   "sent": 0,
+   "start": 0.781,
+   "end": 1.141
+  },
+  {
+   "word": "from",
+   "para": 0,
+   "sent": 0,
+   "start": 1.181,
+   "end": 1.342
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 0,
+   "start": 1.362,
+   "end": 1.522
+  },
+  {
+   "word": "own",
+   "para": 0,
+   "sent": 0,
+   "start": 1.622,
+   "end": 1.782
+  },
+  {
+   "word": "number,",
+   "para": 0,
+   "sent": 0,
+   "start": 1.862,
+   "end": 2.223
+  },
+  {
+   "word": "do",
+   "para": 0,
+   "sent": 0,
+   "start": 2.803,
+   "end": 2.964
+  },
+  {
+   "word": "exactly",
+   "para": 0,
+   "sent": 0,
+   "start": 3.044,
+   "end": 3.644
+  },
+  {
+   "word": "what",
+   "para": 0,
+   "sent": 0,
+   "start": 3.704,
+   "end": 3.825
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 0,
+   "start": 3.865,
+   "end": 3.925
+  },
+  {
+   "word": "says.",
+   "para": 0,
+   "sent": 0,
+   "start": 4.005,
+   "end": 4.265
+  },
+  {
+   "word": "Don't",
+   "para": 1,
+   "sent": 1,
+   "start": 4.93,
+   "end": 5.153
+  },
+  {
+   "word": "open",
+   "para": 1,
+   "sent": 1,
+   "start": 5.275,
+   "end": 5.457
+  },
+  {
+   "word": "the",
+   "para": 1,
+   "sent": 1,
+   "start": 5.478,
+   "end": 5.559
+  },
+  {
+   "word": "door.",
+   "para": 1,
+   "sent": 1,
+   "start": 5.599,
+   "end": 5.782
+  },
+  {
+   "word": "Knock.",
+   "para": 2,
+   "sent": 2,
+   "start": 6.328,
+   "end": 6.631
+  },
+  {
+   "word": "Knock.",
+   "para": 2,
+   "sent": 3,
+   "start": 6.953,
+   "end": 7.296
+  },
+  {
+   "word": "\"It's",
+   "para": 3,
+   "sent": 4,
+   "start": 7.759,
+   "end": 7.9
+  },
+  {
+   "word": "Mom.",
+   "para": 3,
+   "sent": 4,
+   "start": 7.96,
+   "end": 8.302
+  },
+  {
+   "word": "I",
+   "para": 3,
+   "sent": 5,
+   "start": 8.564,
+   "end": 8.664
+  },
+  {
+   "word": "forgot",
+   "para": 3,
+   "sent": 5,
+   "start": 8.685,
+   "end": 8.926
+  },
+  {
+   "word": "my",
+   "para": 3,
+   "sent": 5,
+   "start": 8.946,
+   "end": 9.047
+  },
+  {
+   "word": "keys.\"",
+   "para": 3,
+   "sent": 5,
+   "start": 9.087,
+   "end": 9.409
+  },
+  {
+   "word": "Buzz.",
+   "para": 4,
+   "sent": 6,
+   "start": 9.871,
+   "end": 10.293
+  },
+  {
+   "word": "That's",
+   "para": 4,
+   "sent": 7,
+   "start": 10.756,
+   "end": 10.977
+  },
+  {
+   "word": "not",
+   "para": 4,
+   "sent": 7,
+   "start": 11.037,
+   "end": 11.218
+  },
+  {
+   "word": "your",
+   "para": 4,
+   "sent": 7,
+   "start": 11.258,
+   "end": 11.419
+  },
+  {
+   "word": "mom.",
+   "para": 4,
+   "sent": 7,
+   "start": 11.459,
+   "end": 11.821
+  },
+  {
+   "word": "Your",
+   "para": 5,
+   "sent": 8,
+   "start": 12.244,
+   "end": 12.385
+  },
+  {
+   "word": "hand",
+   "para": 5,
+   "sent": 8,
+   "start": 12.445,
+   "end": 12.687
+  },
+  {
+   "word": "freezes",
+   "para": 5,
+   "sent": 8,
+   "start": 12.827,
+   "end": 13.21
+  },
+  {
+   "word": "on",
+   "para": 5,
+   "sent": 8,
+   "start": 13.27,
+   "end": 13.351
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "sent": 8,
+   "start": 13.371,
+   "end": 13.452
+  },
+  {
+   "word": "lock.",
+   "para": 5,
+   "sent": 8,
+   "start": 13.492,
+   "end": 13.774
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "sent": 9,
+   "start": 14.217,
+   "end": 14.317
+  },
+  {
+   "word": "knocking",
+   "para": 5,
+   "sent": 9,
+   "start": 14.358,
+   "end": 14.7
+  },
+  {
+   "word": "gets",
+   "para": 5,
+   "sent": 9,
+   "start": 14.72,
+   "end": 14.901
+  },
+  {
+   "word": "faster.",
+   "para": 5,
+   "sent": 9,
+   "start": 14.962,
+   "end": 15.364
+  },
+  {
+   "word": "Buzz.",
+   "para": 6,
+   "sent": 10,
+   "start": 15.706,
+   "end": 16.028
+  },
+  {
+   "word": "Hide",
+   "para": 6,
+   "sent": 11,
+   "start": 16.35,
+   "end": 16.551
+  },
+  {
+   "word": "under",
+   "para": 6,
+   "sent": 11,
+   "start": 16.571,
+   "end": 16.752
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "sent": 11,
+   "start": 16.772,
+   "end": 16.832
+  },
+  {
+   "word": "bed.",
+   "para": 6,
+   "sent": 11,
+   "start": 16.873,
+   "end": 17.074
+  },
+  {
+   "word": "Now.",
+   "para": 6,
+   "sent": 12,
+   "start": 17.355,
+   "end": 17.577
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 13,
+   "start": 18.038,
+   "end": 18.179
+  },
+  {
+   "word": "run.",
+   "para": 7,
+   "sent": 13,
+   "start": 18.259,
+   "end": 18.459
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 14,
+   "start": 18.82,
+   "end": 18.94
+  },
+  {
+   "word": "slide",
+   "para": 7,
+   "sent": 14,
+   "start": 19.02,
+   "end": 19.381
+  },
+  {
+   "word": "into",
+   "para": 7,
+   "sent": 14,
+   "start": 19.421,
+   "end": 19.622
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "sent": 14,
+   "start": 19.642,
+   "end": 19.722
+  },
+  {
+   "word": "dark.",
+   "para": 7,
+   "sent": 14,
+   "start": 19.742,
+   "end": 20.042
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 15,
+   "start": 20.363,
+   "end": 20.443
+  },
+  {
+   "word": "hold",
+   "para": 7,
+   "sent": 15,
+   "start": 20.463,
+   "end": 20.563
+  },
+  {
+   "word": "your",
+   "para": 7,
+   "sent": 15,
+   "start": 20.583,
+   "end": 20.704
+  },
+  {
+   "word": "breath.",
+   "para": 7,
+   "sent": 15,
+   "start": 20.724,
+   "end": 20.884
+  },
+  {
+   "word": "Outside,",
+   "para": 8,
+   "sent": 16,
+   "start": 21.786,
+   "end": 22.287
+  },
+  {
+   "word": "she's",
+   "para": 8,
+   "sent": 16,
+   "start": 22.528,
+   "end": 22.728
+  },
+  {
+   "word": "screaming",
+   "para": 8,
+   "sent": 16,
+   "start": 22.808,
+   "end": 23.269
+  },
+  {
+   "word": "your",
+   "para": 8,
+   "sent": 16,
+   "start": 23.31,
+   "end": 23.45
+  },
+  {
+   "word": "name.",
+   "para": 8,
+   "sent": 16,
+   "start": 23.47,
+   "end": 23.711
+  },
+  {
+   "word": "She's",
+   "para": 8,
+   "sent": 17,
+   "start": 24.071,
+   "end": 24.232
+  },
+  {
+   "word": "hitting",
+   "para": 8,
+   "sent": 17,
+   "start": 24.272,
+   "end": 24.532
+  },
+  {
+   "word": "the",
+   "para": 8,
+   "sent": 17,
+   "start": 24.572,
+   "end": 24.653
+  },
+  {
+   "word": "door",
+   "para": 8,
+   "sent": 17,
+   "start": 24.673,
+   "end": 24.853
+  },
+  {
+   "word": "with",
+   "para": 8,
+   "sent": 17,
+   "start": 24.893,
+   "end": 25.014
+  },
+  {
+   "word": "both",
+   "para": 8,
+   "sent": 17,
+   "start": 25.094,
+   "end": 25.314
+  },
+  {
+   "word": "hands.",
+   "para": 8,
+   "sent": 17,
+   "start": 25.374,
+   "end": 25.695
+  },
+  {
+   "word": "\"Get",
+   "para": 9,
+   "sent": 18,
+   "start": 26.037,
+   "end": 26.22
+  },
+  {
+   "word": "out",
+   "para": 9,
+   "sent": 18,
+   "start": 26.3,
+   "end": 26.402
+  },
+  {
+   "word": "of",
+   "para": 9,
+   "sent": 18,
+   "start": 26.422,
+   "end": 26.483
+  },
+  {
+   "word": "there!",
+   "para": 9,
+   "sent": 18,
+   "start": 26.523,
+   "end": 26.766
+  },
+  {
+   "word": "It's",
+   "para": 9,
+   "sent": 19,
+   "start": 26.989,
+   "end": 27.13
+  },
+  {
+   "word": "in",
+   "para": 9,
+   "sent": 19,
+   "start": 27.15,
+   "end": 27.211
+  },
+  {
+   "word": "the",
+   "para": 9,
+   "sent": 19,
+   "start": 27.272,
+   "end": 27.353
+  },
+  {
+   "word": "house!\"",
+   "para": 9,
+   "sent": 19,
+   "start": 27.393,
+   "end": 27.758
+  },
+  {
+   "word": "Buzz.",
+   "para": 10,
+   "sent": 20,
+   "start": 28.102,
+   "end": 28.528
+  },
+  {
+   "word": "Good.",
+   "para": 11,
+   "sent": 21,
+   "start": 28.893,
+   "end": 29.156
+  },
+  {
+   "word": "Now",
+   "para": 11,
+   "sent": 22,
+   "start": 29.581,
+   "end": 29.723
+  },
+  {
+   "word": "stay",
+   "para": 11,
+   "sent": 22,
+   "start": 29.824,
+   "end": 30.047
+  },
+  {
+   "word": "quiet.",
+   "para": 11,
+   "sent": 22,
+   "start": 30.128,
+   "end": 30.513
+  },
+  {
+   "word": "You",
+   "para": 12,
+   "sent": 23,
+   "start": 30.855,
+   "end": 31.016
+  },
+  {
+   "word": "stare",
+   "para": 12,
+   "sent": 23,
+   "start": 31.076,
+   "end": 31.337
+  },
+  {
+   "word": "at",
+   "para": 12,
+   "sent": 23,
+   "start": 31.377,
+   "end": 31.438
+  },
+  {
+   "word": "the",
+   "para": 12,
+   "sent": 23,
+   "start": 31.478,
+   "end": 31.578
+  },
+  {
+   "word": "screen.",
+   "para": 12,
+   "sent": 23,
+   "start": 31.618,
+   "end": 32.02
+  },
+  {
+   "word": "And",
+   "para": 12,
+   "sent": 24,
+   "start": 32.482,
+   "end": 32.583
+  },
+  {
+   "word": "slowly,",
+   "para": 12,
+   "sent": 24,
+   "start": 32.683,
+   "end": 33.165
+  },
+  {
+   "word": "you",
+   "para": 12,
+   "sent": 24,
+   "start": 33.567,
+   "end": 33.707
+  },
+  {
+   "word": "notice",
+   "para": 12,
+   "sent": 24,
+   "start": 33.768,
+   "end": 34.069
+  },
+  {
+   "word": "the",
+   "para": 12,
+   "sent": 24,
+   "start": 34.089,
+   "end": 34.169
+  },
+  {
+   "word": "light.",
+   "para": 12,
+   "sent": 24,
+   "start": 34.209,
+   "end": 34.45
+  },
+  {
+   "word": "There's",
+   "para": 13,
+   "sent": 25,
+   "start": 34.893,
+   "end": 35.094
+  },
+  {
+   "word": "a",
+   "para": 13,
+   "sent": 25,
+   "start": 35.134,
+   "end": 35.174
+  },
+  {
+   "word": "second",
+   "para": 13,
+   "sent": 25,
+   "start": 35.274,
+   "end": 35.596
+  },
+  {
+   "word": "phone,",
+   "para": 13,
+   "sent": 25,
+   "start": 35.677,
+   "end": 36.018
+  },
+  {
+   "word": "glowing",
+   "para": 13,
+   "sent": 25,
+   "start": 36.28,
+   "end": 36.662
+  },
+  {
+   "word": "right",
+   "para": 13,
+   "sent": 25,
+   "start": 36.742,
+   "end": 36.923
+  },
+  {
+   "word": "beside",
+   "para": 13,
+   "sent": 25,
+   "start": 36.963,
+   "end": 37.325
+  },
+  {
+   "word": "you.",
+   "para": 13,
+   "sent": 25,
+   "start": 37.365,
+   "end": 37.486
+  },
+  {
+   "word": "Somebody's",
+   "para": 14,
+   "sent": 26,
+   "start": 37.928,
+   "end": 38.37
+  },
+  {
+   "word": "holding",
+   "para": 14,
+   "sent": 26,
+   "start": 38.411,
+   "end": 38.752
+  },
+  {
+   "word": "it.",
+   "para": 14,
+   "sent": 26,
+   "start": 38.813,
+   "end": 38.913
+  },
+  {
+   "word": "They",
+   "para": 14,
+   "sent": 27,
+   "start": 39.315,
+   "end": 39.456
+  },
+  {
+   "word": "have",
+   "para": 14,
+   "sent": 27,
+   "start": 39.476,
+   "end": 39.677
+  },
+  {
+   "word": "your",
+   "para": 14,
+   "sent": 27,
+   "start": 39.718,
+   "end": 39.858
+  },
+  {
+   "word": "face.",
+   "para": 14,
+   "sent": 27,
+   "start": 39.959,
+   "end": 40.281
+  },
+  {
+   "word": "They",
+   "para": 15,
+   "sent": 28,
+   "start": 40.762,
+   "end": 40.923
+  },
+  {
+   "word": "smile,",
+   "para": 15,
+   "sent": 28,
+   "start": 41.003,
+   "end": 41.444
+  },
+  {
+   "word": "and",
+   "para": 15,
+   "sent": 28,
+   "start": 41.824,
+   "end": 41.905
+  },
+  {
+   "word": "they",
+   "para": 15,
+   "sent": 28,
+   "start": 41.925,
+   "end": 42.025
+  },
+  {
+   "word": "start",
+   "para": 15,
+   "sent": 28,
+   "start": 42.085,
+   "end": 42.325
+  },
+  {
+   "word": "typing",
+   "para": 15,
+   "sent": 28,
+   "start": 42.365,
+   "end": 42.746
+  },
+  {
+   "word": "to",
+   "para": 15,
+   "sent": 28,
+   "start": 42.786,
+   "end": 42.886
+  },
+  {
+   "word": "the",
+   "para": 15,
+   "sent": 28,
+   "start": 42.926,
+   "end": 42.987
+  },
+  {
+   "word": "next",
+   "para": 15,
+   "sent": 28,
+   "start": 43.047,
+   "end": 43.247
+  },
+  {
+   "word": "person.",
+   "para": 15,
+   "sent": 28,
+   "start": 43.307,
+   "end": 43.648
+  },
+  {
+   "word": "If",
+   "para": 16,
+   "sent": 29,
+   "start": 44.19,
+   "end": 44.27
+  },
+  {
+   "word": "you",
+   "para": 16,
+   "sent": 29,
+   "start": 44.33,
+   "end": 44.491
+  },
+  {
+   "word": "get",
+   "para": 16,
+   "sent": 29,
+   "start": 44.511,
+   "end": 44.652
+  },
+  {
+   "word": "a",
+   "para": 16,
+   "sent": 29,
+   "start": 44.692,
+   "end": 44.712
+  },
+  {
+   "word": "text",
+   "para": 16,
+   "sent": 29,
+   "start": 44.793,
+   "end": 45.135
+  },
+  {
+   "word": "from",
+   "para": 16,
+   "sent": 29,
+   "start": 45.175,
+   "end": 45.316
+  },
+  {
+   "word": "your",
+   "para": 16,
+   "sent": 29,
+   "start": 45.356,
+   "end": 45.517
+  },
+  {
+   "word": "own",
+   "para": 16,
+   "sent": 29,
+   "start": 45.617,
+   "end": 45.758
+  },
+  {
+   "word": "number...",
+   "para": 16,
+   "sent": 29,
+   "start": 45.838,
+   "end": 46.22
+  }
+ ],
+ "sentences": [
+  {
+   "text": "If you get a text from your own number, do exactly what it says.",
+   "para": 0,
+   "start": 0.18,
+   "end": 4.265
+  },
+  {
+   "text": "Don't open the door.",
+   "para": 1,
+   "start": 4.93,
+   "end": 5.782
+  },
+  {
+   "text": "Knock.",
+   "para": 2,
+   "start": 6.328,
+   "end": 6.631
+  },
+  {
+   "text": "Knock.",
+   "para": 2,
+   "start": 6.953,
+   "end": 7.296
+  },
+  {
+   "text": "\"It's Mom.",
+   "para": 3,
+   "start": 7.759,
+   "end": 8.302
+  },
+  {
+   "text": "I forgot my keys.\"",
+   "para": 3,
+   "start": 8.564,
+   "end": 9.409
+  },
+  {
+   "text": "Buzz.",
+   "para": 4,
+   "start": 9.871,
+   "end": 10.293
+  },
+  {
+   "text": "That's not your mom.",
+   "para": 4,
+   "start": 10.756,
+   "end": 11.821
+  },
+  {
+   "text": "Your hand freezes on the lock.",
+   "para": 5,
+   "start": 12.244,
+   "end": 13.774
+  },
+  {
+   "text": "The knocking gets faster.",
+   "para": 5,
+   "start": 14.217,
+   "end": 15.364
+  },
+  {
+   "text": "Buzz.",
+   "para": 6,
+   "start": 15.706,
+   "end": 16.028
+  },
+  {
+   "text": "Hide under the bed.",
+   "para": 6,
+   "start": 16.35,
+   "end": 17.074
+  },
+  {
+   "text": "Now.",
+   "para": 6,
+   "start": 17.355,
+   "end": 17.577
+  },
+  {
+   "text": "You run.",
+   "para": 7,
+   "start": 18.038,
+   "end": 18.459
+  },
+  {
+   "text": "You slide into the dark.",
+   "para": 7,
+   "start": 18.82,
+   "end": 20.042
+  },
+  {
+   "text": "You hold your breath.",
+   "para": 7,
+   "start": 20.363,
+   "end": 20.884
+  },
+  {
+   "text": "Outside, she's screaming your name.",
+   "para": 8,
+   "start": 21.786,
+   "end": 23.711
+  },
+  {
+   "text": "She's hitting the door with both hands.",
+   "para": 8,
+   "start": 24.071,
+   "end": 25.695
+  },
+  {
+   "text": "\"Get out of there!",
+   "para": 9,
+   "start": 26.037,
+   "end": 26.766
+  },
+  {
+   "text": "It's in the house!\"",
+   "para": 9,
+   "start": 26.989,
+   "end": 27.758
+  },
+  {
+   "text": "Buzz.",
+   "para": 10,
+   "start": 28.102,
+   "end": 28.528
+  },
+  {
+   "text": "Good.",
+   "para": 11,
+   "start": 28.893,
+   "end": 29.156
+  },
+  {
+   "text": "Now stay quiet.",
+   "para": 11,
+   "start": 29.581,
+   "end": 30.513
+  },
+  {
+   "text": "You stare at the screen.",
+   "para": 12,
+   "start": 30.855,
+   "end": 32.02
+  },
+  {
+   "text": "And slowly, you notice the light.",
+   "para": 12,
+   "start": 32.482,
+   "end": 34.45
+  },
+  {
+   "text": "There's a second phone, glowing right beside you.",
+   "para": 13,
+   "start": 34.893,
+   "end": 37.486
+  },
+  {
+   "text": "Somebody's holding it.",
+   "para": 14,
+   "start": 37.928,
+   "end": 38.913
+  },
+  {
+   "text": "They have your face.",
+   "para": 14,
+   "start": 39.315,
+   "end": 40.281
+  },
+  {
+   "text": "They smile, and they start typing to the next person.",
+   "para": 15,
+   "start": 40.762,
+   "end": 43.648
+  },
+  {
+   "text": "If you get a text from your own number...",
+   "para": 16,
+   "start": 44.19,
+   "end": 46.22
+  }
+ ]
+}
