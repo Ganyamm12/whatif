@@ -1,0 +1,946 @@
+{
+  "text": "Fine, Dad. A thousand dollars disappears from your bank account. Because today, every lie costs you a thousand dollars. Your roommate walks in wearing a bright yellow suit. How do I look? Great. Your boss calls. Are you on your way? You're still in bed. Almost there. So you stop talking. But by Friday, you have $1,000 left. Then your dad calls. They're taking my shop tonight, kid. I'm $1,000 short. Your heart drops. But it's strange, he says. Every time you tell me you're fine, $1,000 shows up in my account. The money never disappeared. It went to the person you lied to. You look at your last thousand dollars. You're broke. You're scared. You haven't eaten all day. You okay kid? He asks. You smile and you tell him one last lie.",
+  "segments": [
+    {
+      "start": 0.557,
+      "end": 1.338,
+      "text": "Fine, Dad."
+    },
+    {
+      "start": 2.88,
+      "end": 5.402,
+      "text": "A thousand dollars disappears from your bank account."
+    },
+    {
+      "start": 5.883,
+      "end": 9.166,
+      "text": "Because today, every lie costs you a thousand dollars."
+    },
+    {
+      "start": 9.687,
+      "end": 12.31,
+      "text": "Your roommate walks in wearing a bright yellow suit."
+    },
+    {
+      "start": 12.79,
+      "end": 13.331,
+      "text": "How do I look?"
+    },
+    {
+      "start": 13.811,
+      "end": 14.132,
+      "text": "Great."
+    },
+    {
+      "start": 15.373,
+      "end": 16.154,
+      "text": "Your boss calls."
+    },
+    {
+      "start": 16.594,
+      "end": 17.255,
+      "text": "Are you on your way?"
+    },
+    {
+      "start": 17.756,
+      "end": 18.536,
+      "text": "You're still in bed."
+    },
+    {
+      "start": 19.097,
+      "end": 19.678,
+      "text": "Almost there."
+    },
+    {
+      "start": 21.165,
+      "end": 22.205,
+      "text": "So you stop talking."
+    },
+    {
+      "start": 22.746,
+      "end": 25.506,
+      "text": "But by Friday, you have $1,000 left."
+    },
+    {
+      "start": 26.167,
+      "end": 27.447,
+      "text": "Then your dad calls."
+    },
+    {
+      "start": 27.947,
+      "end": 29.508,
+      "text": "They're taking my shop tonight, kid."
+    },
+    {
+      "start": 30.048,
+      "end": 31.428,
+      "text": "I'm $1,000 short."
+    },
+    {
+      "start": 31.928,
+      "end": 32.829,
+      "text": "Your heart drops."
+    },
+    {
+      "start": 33.389,
+      "end": 35.189,
+      "text": "But it's strange, he says."
+    },
+    {
+      "start": 35.79,
+      "end": 39.431,
+      "text": "Every time you tell me you're fine, $1,000 shows up in my account."
+    },
+    {
+      "start": 39.871,
+      "end": 41.291,
+      "text": "The money never disappeared."
+    },
+    {
+      "start": 41.751,
+      "end": 43.372,
+      "text": "It went to the person you lied to."
+    },
+    {
+      "start": 43.791,
+      "end": 45.419,
+      "text": "You look at your last thousand dollars."
+    },
+    {
+      "start": 45.881,
+      "end": 46.464,
+      "text": "You're broke."
+    },
+    {
+      "start": 46.845,
+      "end": 47.549,
+      "text": "You're scared."
+    },
+    {
+      "start": 47.85,
+      "end": 49.136,
+      "text": "You haven't eaten all day."
+    },
+    {
+      "start": 49.156,
+      "end": 50.523,
+      "text": "You okay kid?"
+    },
+    {
+      "start": 50.844,
+      "end": 51.306,
+      "text": "He asks."
+    },
+    {
+      "start": 51.829,
+      "end": 54.381,
+      "text": "You smile and you tell him one last lie."
+    }
+  ],
+  "words": [
+    {
+      "word": "Fine,",
+      "start": 0.557,
+      "end": 0.957,
+      "score": 0.927
+    },
+    {
+      "word": "Dad.",
+      "start": 0.997,
+      "end": 1.338,
+      "score": 0.834
+    },
+    {
+      "word": "A",
+      "start": 2.88,
+      "end": 2.94,
+      "score": 0.705
+    },
+    {
+      "word": "thousand",
+      "start": 3.02,
+      "end": 3.42,
+      "score": 0.712
+    },
+    {
+      "word": "dollars",
+      "start": 3.46,
+      "end": 3.841,
+      "score": 0.748
+    },
+    {
+      "word": "disappears",
+      "start": 3.881,
+      "end": 4.461,
+      "score": 0.772
+    },
+    {
+      "word": "from",
+      "start": 4.501,
+      "end": 4.641,
+      "score": 0.872
+    },
+    {
+      "word": "your",
+      "start": 4.661,
+      "end": 4.782,
+      "score": 0.876
+    },
+    {
+      "word": "bank",
+      "start": 4.822,
+      "end": 5.022,
+      "score": 0.889
+    },
+    {
+      "word": "account.",
+      "start": 5.082,
+      "end": 5.402,
+      "score": 0.864
+    },
+    {
+      "word": "Because",
+      "start": 5.883,
+      "end": 6.123,
+      "score": 0.845
+    },
+    {
+      "word": "today,",
+      "start": 6.163,
+      "end": 6.503,
+      "score": 0.715
+    },
+    {
+      "word": "every",
+      "start": 7.044,
+      "end": 7.284,
+      "score": 0.706
+    },
+    {
+      "word": "lie",
+      "start": 7.364,
+      "end": 7.665,
+      "score": 0.781
+    },
+    {
+      "word": "costs",
+      "start": 7.745,
+      "end": 8.025,
+      "score": 0.708
+    },
+    {
+      "word": "you",
+      "start": 8.045,
+      "end": 8.165,
+      "score": 0.883
+    },
+    {
+      "word": "a",
+      "start": 8.205,
+      "end": 8.245,
+      "score": 0.499
+    },
+    {
+      "word": "thousand",
+      "start": 8.325,
+      "end": 8.706,
+      "score": 0.812
+    },
+    {
+      "word": "dollars.",
+      "start": 8.766,
+      "end": 9.166,
+      "score": 0.748
+    },
+    {
+      "word": "Your",
+      "start": 9.687,
+      "end": 9.847,
+      "score": 0.822
+    },
+    {
+      "word": "roommate",
+      "start": 9.887,
+      "end": 10.207,
+      "score": 0.7
+    },
+    {
+      "word": "walks",
+      "start": 10.227,
+      "end": 10.708,
+      "score": 0.887
+    },
+    {
+      "word": "in",
+      "start": 10.728,
+      "end": 10.768,
+      "score": 0.0
+    },
+    {
+      "word": "wearing",
+      "start": 10.888,
+      "end": 11.168,
+      "score": 0.797
+    },
+    {
+      "word": "a",
+      "start": 11.208,
+      "end": 11.249,
+      "score": 0.499
+    },
+    {
+      "word": "bright",
+      "start": 11.369,
+      "end": 11.649,
+      "score": 0.751
+    },
+    {
+      "word": "yellow",
+      "start": 11.689,
+      "end": 11.969,
+      "score": 0.833
+    },
+    {
+      "word": "suit.",
+      "start": 12.049,
+      "end": 12.31,
+      "score": 0.78
+    },
+    {
+      "word": "How",
+      "start": 12.79,
+      "end": 12.87,
+      "score": 0.987
+    },
+    {
+      "word": "do",
+      "start": 12.89,
+      "end": 12.99,
+      "score": 0.602
+    },
+    {
+      "word": "I",
+      "start": 13.03,
+      "end": 13.07,
+      "score": 0.501
+    },
+    {
+      "word": "look?",
+      "start": 13.09,
+      "end": 13.331,
+      "score": 0.837
+    },
+    {
+      "word": "Great.",
+      "start": 13.811,
+      "end": 14.132,
+      "score": 0.787
+    },
+    {
+      "word": "Your",
+      "start": 15.373,
+      "end": 15.513,
+      "score": 0.798
+    },
+    {
+      "word": "boss",
+      "start": 15.553,
+      "end": 15.813,
+      "score": 0.958
+    },
+    {
+      "word": "calls.",
+      "start": 15.853,
+      "end": 16.154,
+      "score": 0.914
+    },
+    {
+      "word": "Are",
+      "start": 16.594,
+      "end": 16.674,
+      "score": 0.849
+    },
+    {
+      "word": "you",
+      "start": 16.694,
+      "end": 16.794,
+      "score": 0.787
+    },
+    {
+      "word": "on",
+      "start": 16.835,
+      "end": 16.895,
+      "score": 0.94
+    },
+    {
+      "word": "your",
+      "start": 16.915,
+      "end": 17.035,
+      "score": 0.798
+    },
+    {
+      "word": "way?",
+      "start": 17.095,
+      "end": 17.255,
+      "score": 0.789
+    },
+    {
+      "word": "You're",
+      "start": 17.756,
+      "end": 17.936,
+      "score": 0.753
+    },
+    {
+      "word": "still",
+      "start": 17.956,
+      "end": 18.136,
+      "score": 0.703
+    },
+    {
+      "word": "in",
+      "start": 18.196,
+      "end": 18.256,
+      "score": 0.86
+    },
+    {
+      "word": "bed.",
+      "start": 18.296,
+      "end": 18.536,
+      "score": 0.838
+    },
+    {
+      "word": "Almost",
+      "start": 19.097,
+      "end": 19.397,
+      "score": 0.755
+    },
+    {
+      "word": "there.",
+      "start": 19.437,
+      "end": 19.678,
+      "score": 0.917
+    },
+    {
+      "word": "So",
+      "start": 21.165,
+      "end": 21.265,
+      "score": 0.944
+    },
+    {
+      "word": "you",
+      "start": 21.305,
+      "end": 21.445,
+      "score": 0.979
+    },
+    {
+      "word": "stop",
+      "start": 21.465,
+      "end": 21.765,
+      "score": 0.844
+    },
+    {
+      "word": "talking.",
+      "start": 21.805,
+      "end": 22.205,
+      "score": 0.925
+    },
+    {
+      "word": "But",
+      "start": 22.746,
+      "end": 22.846,
+      "score": 0.837
+    },
+    {
+      "word": "by",
+      "start": 22.886,
+      "end": 23.006,
+      "score": 0.691
+    },
+    {
+      "word": "Friday,",
+      "start": 23.086,
+      "end": 23.466,
+      "score": 0.762
+    },
+    {
+      "word": "you",
+      "start": 23.726,
+      "end": 23.866,
+      "score": 0.77
+    },
+    {
+      "word": "have",
+      "start": 23.886,
+      "end": 24.006,
+      "score": 0.899
+    },
+    {
+      "word": "$1,000",
+      "start": 24.026,
+      "end": 24.786,
+      "score": 0.528
+    },
+    {
+      "word": "left.",
+      "start": 24.986,
+      "end": 25.506,
+      "score": 0.829
+    },
+    {
+      "word": "Then",
+      "start": 26.167,
+      "end": 26.367,
+      "score": 0.832
+    },
+    {
+      "word": "your",
+      "start": 26.647,
+      "end": 26.807,
+      "score": 0.764
+    },
+    {
+      "word": "dad",
+      "start": 26.847,
+      "end": 27.087,
+      "score": 0.896
+    },
+    {
+      "word": "calls.",
+      "start": 27.127,
+      "end": 27.447,
+      "score": 0.914
+    },
+    {
+      "word": "They're",
+      "start": 27.947,
+      "end": 28.147,
+      "score": 0.776
+    },
+    {
+      "word": "taking",
+      "start": 28.167,
+      "end": 28.427,
+      "score": 0.865
+    },
+    {
+      "word": "my",
+      "start": 28.467,
+      "end": 28.587,
+      "score": 0.753
+    },
+    {
+      "word": "shop",
+      "start": 28.647,
+      "end": 28.887,
+      "score": 0.997
+    },
+    {
+      "word": "tonight,",
+      "start": 28.927,
+      "end": 29.228,
+      "score": 0.758
+    },
+    {
+      "word": "kid.",
+      "start": 29.268,
+      "end": 29.508,
+      "score": 0.91
+    },
+    {
+      "word": "I'm",
+      "start": 30.048,
+      "end": 30.348,
+      "score": 0.691
+    },
+    {
+      "word": "$1,000",
+      "start": 30.508,
+      "end": 31.048,
+      "score": 0.751
+    },
+    {
+      "word": "short.",
+      "start": 31.128,
+      "end": 31.428,
+      "score": 0.93
+    },
+    {
+      "word": "Your",
+      "start": 31.928,
+      "end": 32.068,
+      "score": 0.928
+    },
+    {
+      "word": "heart",
+      "start": 32.128,
+      "end": 32.369,
+      "score": 0.751
+    },
+    {
+      "word": "drops.",
+      "start": 32.429,
+      "end": 32.829,
+      "score": 0.86
+    },
+    {
+      "word": "But",
+      "start": 33.389,
+      "end": 33.549,
+      "score": 0.848
+    },
+    {
+      "word": "it's",
+      "start": 33.789,
+      "end": 33.949,
+      "score": 0.637
+    },
+    {
+      "word": "strange,",
+      "start": 34.029,
+      "end": 34.529,
+      "score": 0.817
+    },
+    {
+      "word": "he",
+      "start": 34.809,
+      "end": 34.889,
+      "score": 0.774
+    },
+    {
+      "word": "says.",
+      "start": 34.949,
+      "end": 35.189,
+      "score": 0.881
+    },
+    {
+      "word": "Every",
+      "start": 35.79,
+      "end": 35.97,
+      "score": 0.856
+    },
+    {
+      "word": "time",
+      "start": 36.01,
+      "end": 36.17,
+      "score": 0.838
+    },
+    {
+      "word": "you",
+      "start": 36.19,
+      "end": 36.33,
+      "score": 0.767
+    },
+    {
+      "word": "tell",
+      "start": 36.35,
+      "end": 36.51,
+      "score": 0.761
+    },
+    {
+      "word": "me",
+      "start": 36.53,
+      "end": 36.61,
+      "score": 0.522
+    },
+    {
+      "word": "you're",
+      "start": 36.63,
+      "end": 36.81,
+      "score": 0.804
+    },
+    {
+      "word": "fine,",
+      "start": 36.85,
+      "end": 37.21,
+      "score": 0.725
+    },
+    {
+      "word": "$1,000",
+      "start": 37.77,
+      "end": 38.37,
+      "score": 0.554
+    },
+    {
+      "word": "shows",
+      "start": 38.41,
+      "end": 38.63,
+      "score": 0.818
+    },
+    {
+      "word": "up",
+      "start": 38.69,
+      "end": 38.771,
+      "score": 0.537
+    },
+    {
+      "word": "in",
+      "start": 38.811,
+      "end": 38.851,
+      "score": 0.951
+    },
+    {
+      "word": "my",
+      "start": 38.891,
+      "end": 39.011,
+      "score": 0.968
+    },
+    {
+      "word": "account.",
+      "start": 39.051,
+      "end": 39.431,
+      "score": 0.795
+    },
+    {
+      "word": "The",
+      "start": 39.871,
+      "end": 39.991,
+      "score": 0.767
+    },
+    {
+      "word": "money",
+      "start": 40.031,
+      "end": 40.271,
+      "score": 0.792
+    },
+    {
+      "word": "never",
+      "start": 40.351,
+      "end": 40.591,
+      "score": 0.878
+    },
+    {
+      "word": "disappeared.",
+      "start": 40.651,
+      "end": 41.291,
+      "score": 0.815
+    },
+    {
+      "word": "It",
+      "start": 41.751,
+      "end": 41.831,
+      "score": 0.908
+    },
+    {
+      "word": "went",
+      "start": 41.891,
+      "end": 42.052,
+      "score": 0.756
+    },
+    {
+      "word": "to",
+      "start": 42.092,
+      "end": 42.172,
+      "score": 0.57
+    },
+    {
+      "word": "the",
+      "start": 42.212,
+      "end": 42.272,
+      "score": 0.996
+    },
+    {
+      "word": "person",
+      "start": 42.332,
+      "end": 42.612,
+      "score": 0.819
+    },
+    {
+      "word": "you",
+      "start": 42.652,
+      "end": 42.772,
+      "score": 0.94
+    },
+    {
+      "word": "lied",
+      "start": 42.832,
+      "end": 43.112,
+      "score": 0.701
+    },
+    {
+      "word": "to.",
+      "start": 43.172,
+      "end": 43.372,
+      "score": 0.967
+    },
+    {
+      "word": "You",
+      "start": 43.791,
+      "end": 43.912,
+      "score": 0.961
+    },
+    {
+      "word": "look",
+      "start": 43.932,
+      "end": 44.093,
+      "score": 0.826
+    },
+    {
+      "word": "at",
+      "start": 44.113,
+      "end": 44.173,
+      "score": 0.752
+    },
+    {
+      "word": "your",
+      "start": 44.193,
+      "end": 44.334,
+      "score": 0.787
+    },
+    {
+      "word": "last",
+      "start": 44.354,
+      "end": 44.615,
+      "score": 0.818
+    },
+    {
+      "word": "thousand",
+      "start": 44.655,
+      "end": 44.997,
+      "score": 0.872
+    },
+    {
+      "word": "dollars.",
+      "start": 45.037,
+      "end": 45.419,
+      "score": 0.804
+    },
+    {
+      "word": "You're",
+      "start": 45.881,
+      "end": 46.062,
+      "score": 0.844
+    },
+    {
+      "word": "broke.",
+      "start": 46.122,
+      "end": 46.464,
+      "score": 0.879
+    },
+    {
+      "word": "You're",
+      "start": 46.845,
+      "end": 47.026,
+      "score": 0.754
+    },
+    {
+      "word": "scared.",
+      "start": 47.107,
+      "end": 47.549,
+      "score": 0.807
+    },
+    {
+      "word": "You",
+      "start": 47.85,
+      "end": 47.971,
+      "score": 0.838
+    },
+    {
+      "word": "haven't",
+      "start": 48.011,
+      "end": 48.212,
+      "score": 0.814
+    },
+    {
+      "word": "eaten",
+      "start": 48.312,
+      "end": 48.553,
+      "score": 0.543
+    },
+    {
+      "word": "all",
+      "start": 48.714,
+      "end": 48.875,
+      "score": 0.817
+    },
+    {
+      "word": "day.",
+      "start": 48.915,
+      "end": 49.136,
+      "score": 0.968
+    },
+    {
+      "word": "You",
+      "start": 49.156,
+      "end": 49.217,
+      "score": 0.0
+    },
+    {
+      "word": "okay",
+      "start": 49.9,
+      "end": 50.241,
+      "score": 0.716
+    },
+    {
+      "word": "kid?",
+      "start": 50.262,
+      "end": 50.523,
+      "score": 0.936
+    },
+    {
+      "word": "He",
+      "start": 50.844,
+      "end": 50.925,
+      "score": 0.943
+    },
+    {
+      "word": "asks.",
+      "start": 51.065,
+      "end": 51.306,
+      "score": 0.72
+    },
+    {
+      "word": "You",
+      "start": 51.829,
+      "end": 51.99,
+      "score": 0.889
+    },
+    {
+      "word": "smile",
+      "start": 52.01,
+      "end": 52.371,
+      "score": 0.652
+    },
+    {
+      "word": "and",
+      "start": 52.813,
+      "end": 52.894,
+      "score": 0.843
+    },
+    {
+      "word": "you",
+      "start": 52.914,
+      "end": 53.035,
+      "score": 0.998
+    },
+    {
+      "word": "tell",
+      "start": 53.055,
+      "end": 53.215,
+      "score": 0.866
+    },
+    {
+      "word": "him",
+      "start": 53.256,
+      "end": 53.356,
+      "score": 0.663
+    },
+    {
+      "word": "one",
+      "start": 53.537,
+      "end": 53.678,
+      "score": 0.638
+    },
+    {
+      "word": "last",
+      "start": 53.738,
+      "end": 54.039,
+      "score": 0.776
+    },
+    {
+      "word": "lie.",
+      "start": 54.1,
+      "end": 54.381,
+      "score": 0.971
+    }
+  ]
+}

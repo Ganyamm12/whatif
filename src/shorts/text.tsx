@@ -19,11 +19,11 @@ const WARM: [string, string] = ['#ffb347', '#ffe2a0'];
 type P = {t: number; u: number; d: number};
 type Shot = React.FC<P>;
 const io = Easing.inOut(Easing.sin);
-const blinkAt = (u: number, ...at: number[]) => Math.max(0, ...at.map((a) => 1 - Math.abs(u - a) / 0.09));
+export const blinkAt = (u: number, ...at: number[]) => Math.max(0, ...at.map((a) => 1 - Math.abs(u - a) / 0.09));
 /** Decaying shake after each time in `at`. */
 const hit = (u: number, at: number[], f = 62, k = 9) => at.reduce((s, a) => (u < a ? s : s + sin((u - a) * f) * Math.exp(-(u - a) * k)), 0);
-const buzz = (u: number, a: number) => (u > a && u < a + 0.44 && !(u > a + 0.16 && u < a + 0.23) ? sin(u * 190) : 0);
-const Cam: React.FC<{p: P; a?: number; b?: number; x?: number; y?: number; dx?: number; dy?: number; sh?: number; children: React.ReactNode}> = ({p: {u, d}, a = 1.02, b = 1.12, x = 180, y = 320, dx = 0, dy = 0, sh = 0, children}) => {
+export const buzz = (u: number, a: number) => (u > a && u < a + 0.44 && !(u > a + 0.16 && u < a + 0.23) ? sin(u * 190) : 0);
+export const Cam: React.FC<{p: P; a?: number; b?: number; x?: number; y?: number; dx?: number; dy?: number; sh?: number; children: React.ReactNode}> = ({p: {u, d}, a = 1.02, b = 1.12, x = 180, y = 320, dx = 0, dy = 0, sh = 0, children}) => {
   const k = ease(u, 0, d, 0, 1, io); const z = a + (b - a) * k;
   return <g transform={`translate(${x + dx * k + sh} ${y + dy * k + sh * 0.6}) scale(${z}) translate(${-x} ${-y})`}>{children}</g>;
 };
@@ -51,7 +51,7 @@ const Msg: React.FC<{u: number; at?: number; y?: number; lines: string[]; red?: 
   return (<g transform={`translate(${168 + buzz(u, at) * 1.6} ${y + h / 2}) scale(${k}) translate(${-w / 2} ${-h / 2})`}><rect x={3} y={5} width={w} height={h} rx={16} fill="#05030f" opacity={0.6} /><rect width={w} height={h} rx={16} fill="#eafcff" stroke={INK} strokeWidth={3} /><g {...PF}><text x={18} y={26} fontSize={10} fill="#2a7f9a">FROM: YOU</text>{lines.map((l, i) => <text key={l} x={18} y={57 + i * 31} fontSize={22} fill={i >= red ? '#d92a44' : INK}>{l}</text>)}</g></g>);
 };
 
-const Finger: React.FC<{x: number; y: number; w?: number; l?: number; r?: number; nail?: boolean}> = ({x, y, w = 30, l = 78, r = 0, nail}) => (<g transform={`translate(${x} ${y}) rotate(${r})`}><rect width={l} height={w} y={-w / 2} rx={w / 2} fill="#f0ae86" stroke={INK} strokeWidth={3} /><path d={`M12,${w / 2 - 5} H${l - 14}`} stroke="#c0705f" strokeWidth={5} strokeLinecap="round" opacity={0.7} />{nail && <rect x={l - 21} y={-w / 2 + 6} width={14} height={w - 13} rx={5} fill="#ffd9c2" stroke="#c0705f" strokeWidth={1.4} />}</g>);
+export const Finger: React.FC<{x: number; y: number; w?: number; l?: number; r?: number; nail?: boolean}> = ({x, y, w = 30, l = 78, r = 0, nail}) => (<g transform={`translate(${x} ${y}) rotate(${r})`}><rect width={l} height={w} y={-w / 2} rx={w / 2} fill="#f0ae86" stroke={INK} strokeWidth={3} /><path d={`M12,${w / 2 - 5} H${l - 14}`} stroke="#c0705f" strokeWidth={5} strokeLinecap="round" opacity={0.7} />{nail && <rect x={l - 21} y={-w / 2 + 6} width={14} height={w - 13} rx={5} fill="#ffd9c2" stroke="#c0705f" strokeWidth={1.4} />}</g>);
 type Txt = {at: number; lines: string[]; red?: number};
 /** Big phone in your hand. The background is the hallway or the dark under the bed. */
 const PhoneShot: React.FC<{p: P; texts: Txt[]; bg?: 'hall' | 'bed' | 'dawn'; typing?: {at: number; s: string}; vib?: number[]}> = ({p, texts, bg = 'hall', typing, vib = []}) => {
