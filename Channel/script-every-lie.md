@@ -26,6 +26,8 @@ It's Monday. Your savings can save him.
 
 If you can stop lying for five days.
 
+And on Friday, someone will offer you everything you need. For one lie.
+
 You need to be sure, so you turn to Theo.
 
 "I'm allergic to cheese."
