@@ -3,31 +3,25 @@
 Voice: Ethan, ElevenLabs v4. Paste only the text in the box.
 
 ```
-[casual] "Sorry."
+[shocked] You said sorry, and a whole day disappeared.
 
-You blink. It's tomorrow.
-
-Because now, every time you say sorry, you lose a day.
-
-You bump into a stranger. "Sorry." Thursday, gone.
+Now it happens every time. You bump into a stranger. "Sorry." Thursday, gone.
 
 You're late for work. [nervous] "Sorry, sorry, sorry." There goes your weekend.
 
-[serious] So you stop saying it.
+[serious] So you stop saying it to anyone.
 
-Then your best friend calls, crying. [sad] "You missed my wedding."
+But then your best friend calls, crying. [sad] "You missed my wedding."
 
-The word is right there. But you stay silent.
+The word is right there. But you stay silent, and they hang up.
 
-[hurt] "You're not even sorry?" Click.
+So you run to their door, and you say it ten thousand times.
 
-So you run to their door. And you say it. Ten thousand times.
+[quiet] But when the door opens, your best friend has grey hair.
 
-[quiet] The door opens. Your best friend has grey hair.
-
-They look at you. [warm] "You're late."
+They look at you and say, [warm] "You're late."
 ```
 
-Loop: the last line "You're late." leads straight back into the first word, "Sorry."
+Loop: the last line "You're late." leads straight back into "You said sorry, and a whole day disappeared."
 Days: the video starts on Wednesday. Sorry 1 = Thursday. Sorry 2 = Friday. Three more = Monday, so the weekend is gone. 10,000 sorries = about 27 years.
 On screen: a "DAYS LOST" counter: 1, 2, 5, then racing to 10,005.
