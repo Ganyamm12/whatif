@@ -21,7 +21,7 @@ type Shot = React.FC<P>;
 const io = Easing.inOut(Easing.sin);
 export const blinkAt = (u: number, ...at: number[]) => Math.max(0, ...at.map((a) => 1 - Math.abs(u - a) / 0.09));
 /** Decaying shake after each time in `at`. */
-const hit = (u: number, at: number[], f = 62, k = 9) => at.reduce((s, a) => (u < a ? s : s + sin((u - a) * f) * Math.exp(-(u - a) * k)), 0);
+export const hit = (u: number, at: number[], f = 62, k = 9) => at.reduce((s, a) => (u < a ? s : s + sin((u - a) * f) * Math.exp(-(u - a) * k)), 0);
 export const buzz = (u: number, a: number) => (u > a && u < a + 0.44 && !(u > a + 0.16 && u < a + 0.23) ? sin(u * 190) : 0);
 export const Cam: React.FC<{p: P; a?: number; b?: number; x?: number; y?: number; dx?: number; dy?: number; sh?: number; children: React.ReactNode}> = ({p: {u, d}, a = 1.02, b = 1.12, x = 180, y = 320, dx = 0, dy = 0, sh = 0, children}) => {
   const k = ease(u, 0, d, 0, 1, io); const z = a + (b - a) * k;

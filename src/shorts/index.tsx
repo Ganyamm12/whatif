@@ -1,6 +1,6 @@
 // Entry point for the vertical Shorts (made at 1080×1920, rendered at 2× for 4K, 60 fps).
 import {Composition, registerRoot, Still} from 'remotion';
-import {LieSample} from './lie';
+import {LIE_SECONDS, LieCover, LieShort} from './lie';
 import {ARMY_SECONDS, ArmyCover, ArmyShort} from './army';
 import {TEXT_SECONDS, TextCover, TextShort} from './text';
 registerRoot(() => (
@@ -9,6 +9,7 @@ registerRoot(() => (
     <Still id="ShortTextCover" component={TextCover} width={1080} height={1920} />
     <Composition id="ShortArmy" component={ArmyShort} defaultProps={{voice: 'voiceover-army-hindi.mp3'}} durationInFrames={Math.round(ARMY_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortArmyCover" component={ArmyCover} width={1080} height={1920} />
-    <Composition id="LieSample" component={LieSample} width={1080} height={1920} fps={60} durationInFrames={300} />
+    <Composition id="ShortLie" component={LieShort} defaultProps={{voice: 'voiceover-lie-short.mp3'}} durationInFrames={Math.round(LIE_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortLieCover" component={LieCover} width={1080} height={1920} />
   </>
 ));

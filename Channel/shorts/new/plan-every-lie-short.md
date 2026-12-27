@@ -1,7 +1,7 @@
 # Scene plan: Every Lie Costs You $1,000 (Short, 54.6 s)
 
 Voice: `public/voiceover-lie-short.mp3` (Ethan, v4). Word times: `src/shorts/lie-aligned.json`. Code: `src/shorts/lie.tsx`. Sample: `sample-every-lie-short.jpg`.
-Balance on screen: $9,000 at the start, then 8, 7, 6; counts down to $1,000 by Friday; $0 as the video loops.
+Balance on screen: $9,000 at the start, then 8, 7, 6; counts down to $1,000 by Friday; the last $1,000 shakes as the video loops.
 
 | Time | Words | Picture | Sound |
 |---|---|---|---|
@@ -9,7 +9,7 @@ Balance on screen: $9,000 at the start, then 8, 7, 6; counts down to $1,000 by F
 | 0:02 | Buzz. A thousand dollars disappears | Bank app: LIE DETECTED, -$1,000, balance falls to $8,000 | buzz, coins |
 | 0:04 | from your bank account | Your shocked face, money flies off the phone | whoosh |
 | 0:06 | every lie costs you a thousand dollars | "1 LIE = -$1,000" stamped on screen | thud |
-| 0:10 | Your roommate walks in, yellow suit | Theo walks in and spins, price tag swinging | steps |
+| 0:10 | Your roommate walks in, yellow suit | Theo walks in and hops, price tag swinging | steps |
 | 0:12 | "How do I look?" "Great." | Theo beams; you, sweating, thumb up | |
 | 0:15 | Buzz | $7,000; a bill flies to Theo's pocket (only just visible) | buzz |
 | 0:15 | Your boss calls. "Are you on your way?" | Boss at a desk, angry, phone in hand | ring |
