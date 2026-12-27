@@ -25,6 +25,7 @@ Thumbnail: 2-thumbnail.jpg (add it in the YouTube phone app if it lets you choos
 Audience: No, it's not made for kids
 Category: Entertainment
 Language: English
-Altered content: No (it is a cartoon)
+Altered or synthetic content: Yes (the voice is an AI voice made with ElevenLabs)
+Related video: your newest long video
 Remix: Allow video and audio remixing
 Type and Problems boxes: leave empty
