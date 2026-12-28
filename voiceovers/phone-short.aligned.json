@@ -1,0 +1,869 @@
+{
+ "duration": 36.989375,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.463,
+   "end": 0.624
+  },
+  {
+   "word": "checked",
+   "para": 0,
+   "sent": 0,
+   "start": 0.684,
+   "end": 0.966
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 0,
+   "start": 0.986,
+   "end": 1.126
+  },
+  {
+   "word": "phone,",
+   "para": 0,
+   "sent": 0,
+   "start": 1.227,
+   "end": 1.609
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "sent": 0,
+   "start": 1.971,
+   "end": 2.052
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 0,
+   "start": 2.092,
+   "end": 2.233
+  },
+  {
+   "word": "neighbor",
+   "para": 0,
+   "sent": 0,
+   "start": 2.313,
+   "end": 2.615
+  },
+  {
+   "word": "became",
+   "para": 0,
+   "sent": 0,
+   "start": 2.655,
+   "end": 2.917
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 0,
+   "start": 2.957,
+   "end": 2.997
+  },
+  {
+   "word": "stranger.",
+   "para": 0,
+   "sent": 0,
+   "start": 3.098,
+   "end": 3.601
+  },
+  {
+   "word": "Now",
+   "para": 1,
+   "sent": 1,
+   "start": 4.203,
+   "end": 4.363
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 1,
+   "start": 4.403,
+   "end": 4.463
+  },
+  {
+   "word": "happens",
+   "para": 1,
+   "sent": 1,
+   "start": 4.503,
+   "end": 4.824
+  },
+  {
+   "word": "every",
+   "para": 1,
+   "sent": 1,
+   "start": 5.064,
+   "end": 5.325
+  },
+  {
+   "word": "time.",
+   "para": 1,
+   "sent": 1,
+   "start": 5.365,
+   "end": 5.685
+  },
+  {
+   "word": "One",
+   "para": 1,
+   "sent": 2,
+   "start": 6.246,
+   "end": 6.387
+  },
+  {
+   "word": "text.",
+   "para": 1,
+   "sent": 2,
+   "start": 6.447,
+   "end": 6.807
+  },
+  {
+   "word": "Your",
+   "para": 1,
+   "sent": 3,
+   "start": 7.048,
+   "end": 7.208
+  },
+  {
+   "word": "boss,",
+   "para": 1,
+   "sent": 3,
+   "start": 7.248,
+   "end": 7.629
+  },
+  {
+   "word": "gone.",
+   "para": 1,
+   "sent": 3,
+   "start": 7.949,
+   "end": 8.31
+  },
+  {
+   "word": "One",
+   "para": 1,
+   "sent": 4,
+   "start": 8.851,
+   "end": 8.971
+  },
+  {
+   "word": "video.",
+   "para": 1,
+   "sent": 4,
+   "start": 9.011,
+   "end": 9.432
+  },
+  {
+   "word": "Your",
+   "para": 1,
+   "sent": 5,
+   "start": 9.712,
+   "end": 9.873
+  },
+  {
+   "word": "best",
+   "para": 1,
+   "sent": 5,
+   "start": 9.953,
+   "end": 10.193
+  },
+  {
+   "word": "friend,",
+   "para": 1,
+   "sent": 5,
+   "start": 10.273,
+   "end": 10.594
+  },
+  {
+   "word": "gone.",
+   "para": 1,
+   "sent": 5,
+   "start": 10.934,
+   "end": 11.295
+  },
+  {
+   "word": "So",
+   "para": 2,
+   "sent": 6,
+   "start": 11.917,
+   "end": 12.018
+  },
+  {
+   "word": "you",
+   "para": 2,
+   "sent": 6,
+   "start": 12.058,
+   "end": 12.178
+  },
+  {
+   "word": "lock",
+   "para": 2,
+   "sent": 6,
+   "start": 12.219,
+   "end": 12.42
+  },
+  {
+   "word": "your",
+   "para": 2,
+   "sent": 6,
+   "start": 12.44,
+   "end": 12.56
+  },
+  {
+   "word": "phone",
+   "para": 2,
+   "sent": 6,
+   "start": 12.601,
+   "end": 12.822
+  },
+  {
+   "word": "in",
+   "para": 2,
+   "sent": 6,
+   "start": 12.842,
+   "end": 12.942
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "sent": 6,
+   "start": 12.983,
+   "end": 13.003
+  },
+  {
+   "word": "drawer.",
+   "para": 2,
+   "sent": 6,
+   "start": 13.063,
+   "end": 13.385
+  },
+  {
+   "word": "But",
+   "para": 3,
+   "sent": 7,
+   "start": 13.867,
+   "end": 13.967
+  },
+  {
+   "word": "at",
+   "para": 3,
+   "sent": 7,
+   "start": 14.008,
+   "end": 14.068
+  },
+  {
+   "word": "midnight,",
+   "para": 3,
+   "sent": 7,
+   "start": 14.128,
+   "end": 14.55
+  },
+  {
+   "word": "it",
+   "para": 3,
+   "sent": 7,
+   "start": 14.911,
+   "end": 14.971
+  },
+  {
+   "word": "rings.",
+   "para": 3,
+   "sent": 7,
+   "start": 15.072,
+   "end": 15.413
+  },
+  {
+   "word": "And",
+   "para": 3,
+   "sent": 8,
+   "start": 15.855,
+   "end": 15.955
+  },
+  {
+   "word": "you",
+   "para": 3,
+   "sent": 8,
+   "start": 15.975,
+   "end": 16.096
+  },
+  {
+   "word": "look.",
+   "para": 3,
+   "sent": 8,
+   "start": 16.136,
+   "end": 16.397
+  },
+  {
+   "word": "Just",
+   "para": 3,
+   "sent": 9,
+   "start": 16.859,
+   "end": 17.06
+  },
+  {
+   "word": "once.",
+   "para": 3,
+   "sent": 9,
+   "start": 17.241,
+   "end": 17.421
+  },
+  {
+   "word": "In",
+   "para": 4,
+   "sent": 10,
+   "start": 18.264,
+   "end": 18.324
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "sent": 10,
+   "start": 18.344,
+   "end": 18.424
+  },
+  {
+   "word": "morning,",
+   "para": 4,
+   "sent": 10,
+   "start": 18.464,
+   "end": 18.825
+  },
+  {
+   "word": "a",
+   "para": 4,
+   "sent": 10,
+   "start": 19.065,
+   "end": 19.105
+  },
+  {
+   "word": "woman",
+   "para": 4,
+   "sent": 10,
+   "start": 19.166,
+   "end": 19.426
+  },
+  {
+   "word": "is",
+   "para": 4,
+   "sent": 10,
+   "start": 19.466,
+   "end": 19.546
+  },
+  {
+   "word": "making",
+   "para": 4,
+   "sent": 10,
+   "start": 19.586,
+   "end": 19.807
+  },
+  {
+   "word": "you",
+   "para": 4,
+   "sent": 10,
+   "start": 19.847,
+   "end": 19.947
+  },
+  {
+   "word": "breakfast.",
+   "para": 4,
+   "sent": 10,
+   "start": 19.987,
+   "end": 20.448
+  },
+  {
+   "word": "She",
+   "para": 4,
+   "sent": 11,
+   "start": 20.929,
+   "end": 21.029
+  },
+  {
+   "word": "knows",
+   "para": 4,
+   "sent": 11,
+   "start": 21.069,
+   "end": 21.25
+  },
+  {
+   "word": "how",
+   "para": 4,
+   "sent": 11,
+   "start": 21.29,
+   "end": 21.37
+  },
+  {
+   "word": "you",
+   "para": 4,
+   "sent": 11,
+   "start": 21.39,
+   "end": 21.51
+  },
+  {
+   "word": "like",
+   "para": 4,
+   "sent": 11,
+   "start": 21.53,
+   "end": 21.65
+  },
+  {
+   "word": "your",
+   "para": 4,
+   "sent": 11,
+   "start": 21.69,
+   "end": 21.791
+  },
+  {
+   "word": "coffee.",
+   "para": 4,
+   "sent": 11,
+   "start": 21.831,
+   "end": 22.231
+  },
+  {
+   "word": "You",
+   "para": 4,
+   "sent": 12,
+   "start": 22.672,
+   "end": 22.752
+  },
+  {
+   "word": "don't",
+   "para": 4,
+   "sent": 12,
+   "start": 22.773,
+   "end": 22.913
+  },
+  {
+   "word": "know",
+   "para": 4,
+   "sent": 12,
+   "start": 22.953,
+   "end": 23.053
+  },
+  {
+   "word": "her",
+   "para": 4,
+   "sent": 12,
+   "start": 23.093,
+   "end": 23.193
+  },
+  {
+   "word": "name.",
+   "para": 4,
+   "sent": 12,
+   "start": 23.233,
+   "end": 23.434
+  },
+  {
+   "word": "She",
+   "para": 5,
+   "sent": 13,
+   "start": 24.117,
+   "end": 24.238
+  },
+  {
+   "word": "hands",
+   "para": 5,
+   "sent": 13,
+   "start": 24.278,
+   "end": 24.48
+  },
+  {
+   "word": "you",
+   "para": 5,
+   "sent": 13,
+   "start": 24.5,
+   "end": 24.601
+  },
+  {
+   "word": "your",
+   "para": 5,
+   "sent": 13,
+   "start": 24.641,
+   "end": 24.762
+  },
+  {
+   "word": "phone.",
+   "para": 5,
+   "sent": 13,
+   "start": 24.823,
+   "end": 25.145
+  },
+  {
+   "word": "\"Look",
+   "para": 5,
+   "sent": 14,
+   "start": 25.649,
+   "end": 25.81
+  },
+  {
+   "word": "at",
+   "para": 5,
+   "sent": 14,
+   "start": 25.831,
+   "end": 25.871
+  },
+  {
+   "word": "our",
+   "para": 5,
+   "sent": 14,
+   "start": 25.911,
+   "end": 26.012
+  },
+  {
+   "word": "photos.\"",
+   "para": 5,
+   "sent": 14,
+   "start": 26.072,
+   "end": 26.536
+  },
+  {
+   "word": "So",
+   "para": 6,
+   "sent": 15,
+   "start": 27.14,
+   "end": 27.24
+  },
+  {
+   "word": "you",
+   "para": 6,
+   "sent": 15,
+   "start": 27.28,
+   "end": 27.401
+  },
+  {
+   "word": "look.",
+   "para": 6,
+   "sent": 15,
+   "start": 27.441,
+   "end": 27.682
+  },
+  {
+   "word": "And",
+   "para": 6,
+   "sent": 16,
+   "start": 28.204,
+   "end": 28.284
+  },
+  {
+   "word": "there",
+   "para": 6,
+   "sent": 16,
+   "start": 28.365,
+   "end": 28.586
+  },
+  {
+   "word": "she",
+   "para": 6,
+   "sent": 16,
+   "start": 28.646,
+   "end": 28.787
+  },
+  {
+   "word": "is,",
+   "para": 6,
+   "sent": 16,
+   "start": 28.927,
+   "end": 29.068
+  },
+  {
+   "word": "in",
+   "para": 6,
+   "sent": 16,
+   "start": 29.289,
+   "end": 29.389
+  },
+  {
+   "word": "every",
+   "para": 6,
+   "sent": 16,
+   "start": 29.67,
+   "end": 29.911
+  },
+  {
+   "word": "one.",
+   "para": 6,
+   "sent": 16,
+   "start": 29.931,
+   "end": 30.112
+  },
+  {
+   "word": "But",
+   "para": 7,
+   "sent": 17,
+   "start": 30.837,
+   "end": 30.938
+  },
+  {
+   "word": "when",
+   "para": 7,
+   "sent": 17,
+   "start": 30.958,
+   "end": 31.059
+  },
+  {
+   "word": "you",
+   "para": 7,
+   "sent": 17,
+   "start": 31.079,
+   "end": 31.18
+  },
+  {
+   "word": "look",
+   "para": 7,
+   "sent": 17,
+   "start": 31.2,
+   "end": 31.381
+  },
+  {
+   "word": "up,",
+   "para": 7,
+   "sent": 17,
+   "start": 31.502,
+   "end": 31.583
+  },
+  {
+   "word": "there's",
+   "para": 7,
+   "sent": 17,
+   "start": 31.925,
+   "end": 32.126
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "sent": 17,
+   "start": 32.147,
+   "end": 32.187
+  },
+  {
+   "word": "little",
+   "para": 7,
+   "sent": 17,
+   "start": 32.207,
+   "end": 32.408
+  },
+  {
+   "word": "boy",
+   "para": 7,
+   "sent": 17,
+   "start": 32.449,
+   "end": 32.691
+  },
+  {
+   "word": "at",
+   "para": 7,
+   "sent": 17,
+   "start": 32.731,
+   "end": 32.791
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "sent": 17,
+   "start": 32.811,
+   "end": 32.892
+  },
+  {
+   "word": "table.",
+   "para": 7,
+   "sent": 17,
+   "start": 32.932,
+   "end": 33.214
+  },
+  {
+   "word": "And",
+   "para": 8,
+   "sent": 18,
+   "start": 33.659,
+   "end": 33.74
+  },
+  {
+   "word": "you",
+   "para": 8,
+   "sent": 18,
+   "start": 33.76,
+   "end": 33.841
+  },
+  {
+   "word": "don't",
+   "para": 8,
+   "sent": 18,
+   "start": 33.861,
+   "end": 34.003
+  },
+  {
+   "word": "know",
+   "para": 8,
+   "sent": 18,
+   "start": 34.024,
+   "end": 34.166
+  },
+  {
+   "word": "him",
+   "para": 8,
+   "sent": 18,
+   "start": 34.226,
+   "end": 34.409
+  },
+  {
+   "word": "either.",
+   "para": 8,
+   "sent": 18,
+   "start": 34.47,
+   "end": 34.693
+  },
+  {
+   "word": "Then",
+   "para": 9,
+   "sent": 19,
+   "start": 35.4,
+   "end": 35.601
+  },
+  {
+   "word": "your",
+   "para": 9,
+   "sent": 19,
+   "start": 35.621,
+   "end": 36.003
+  },
+  {
+   "word": "phone",
+   "para": 9,
+   "sent": 19,
+   "start": 36.044,
+   "end": 36.285
+  },
+  {
+   "word": "buzzes.",
+   "para": 9,
+   "sent": 19,
+   "start": 36.325,
+   "end": 36.688
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You checked your phone, and your neighbor became a stranger.",
+   "para": 0,
+   "start": 0.463,
+   "end": 3.601
+  },
+  {
+   "text": "Now it happens every time.",
+   "para": 1,
+   "start": 4.203,
+   "end": 5.685
+  },
+  {
+   "text": "One text.",
+   "para": 1,
+   "start": 6.246,
+   "end": 6.807
+  },
+  {
+   "text": "Your boss, gone.",
+   "para": 1,
+   "start": 7.048,
+   "end": 8.31
+  },
+  {
+   "text": "One video.",
+   "para": 1,
+   "start": 8.851,
+   "end": 9.432
+  },
+  {
+   "text": "Your best friend, gone.",
+   "para": 1,
+   "start": 9.712,
+   "end": 11.295
+  },
+  {
+   "text": "So you lock your phone in a drawer.",
+   "para": 2,
+   "start": 11.917,
+   "end": 13.385
+  },
+  {
+   "text": "But at midnight, it rings.",
+   "para": 3,
+   "start": 13.867,
+   "end": 15.413
+  },
+  {
+   "text": "And you look.",
+   "para": 3,
+   "start": 15.855,
+   "end": 16.397
+  },
+  {
+   "text": "Just once.",
+   "para": 3,
+   "start": 16.859,
+   "end": 17.421
+  },
+  {
+   "text": "In the morning, a woman is making you breakfast.",
+   "para": 4,
+   "start": 18.264,
+   "end": 20.448
+  },
+  {
+   "text": "She knows how you like your coffee.",
+   "para": 4,
+   "start": 20.929,
+   "end": 22.231
+  },
+  {
+   "text": "You don't know her name.",
+   "para": 4,
+   "start": 22.672,
+   "end": 23.434
+  },
+  {
+   "text": "She hands you your phone.",
+   "para": 5,
+   "start": 24.117,
+   "end": 25.145
+  },
+  {
+   "text": "\"Look at our photos.\"",
+   "para": 5,
+   "start": 25.649,
+   "end": 26.536
+  },
+  {
+   "text": "So you look.",
+   "para": 6,
+   "start": 27.14,
+   "end": 27.682
+  },
+  {
+   "text": "And there she is, in every one.",
+   "para": 6,
+   "start": 28.204,
+   "end": 30.112
+  },
+  {
+   "text": "But when you look up, there's a little boy at the table.",
+   "para": 7,
+   "start": 30.837,
+   "end": 33.214
+  },
+  {
+   "text": "And you don't know him either.",
+   "para": 8,
+   "start": 33.659,
+   "end": 34.693
+  },
+  {
+   "text": "Then your phone buzzes.",
+   "para": 9,
+   "start": 35.4,
+   "end": 36.688
+  }
+ ]
+}

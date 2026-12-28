@@ -21,7 +21,7 @@ export const Limb: React.FC<{pts: Pt[]; w: number; c: string; sh: string; rim?: 
   );
 };
 
-export type Face = {blink?: number; wide?: number; mouth?: 'flat' | 'smile' | 'open' | 'small' | 'sad' | 'laugh'; look?: number; lit?: number; brow?: number; reflect?: boolean};
+export type Face = {blink?: number; wide?: number; mouth?: 'flat' | 'smile' | 'open' | 'small' | 'sad' | 'laugh'; look?: number; lit?: number; brow?: number; reflect?: boolean; blank?: boolean};
 
 const FACE = 'M-15,-14 C-17,2 -14,13 -6,18.5 C0,22.5 8,22 13,17 C17,13 18.4,6 18.2,0 C18,-6 18,-10 17,-16 Z';
 
@@ -109,7 +109,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
       <path d={back} fill={hair} stroke={INK} strokeWidth={1.5} strokeLinejoin="round" />
       {bald && <path d="M-15,8 C-21,-4 -19,-24 -6,-28 C8,-32 18,-24 17.6,-12 L4,6Z" fill={skin} stroke={INK} strokeWidth={1.5} />}
       <path d={FACE} fill={skin} stroke={INK} strokeWidth={1.5} />
-      {who === 'mom' && <ellipse cx={7} cy={-16} rx={11} ry={6} fill={skinSh} />}
+      {['mom', 'mia', 'chief'].includes(who) && <ellipse cx={7} cy={-16} rx={11} ry={6} fill={skinSh} />}
       {bald && <path d="M-14.4,-10 L-12,-18 L14,-20 L16.2,-13 Z" fill={skin} />}
       <clipPath id={`face-${who}`}><path d={FACE} /></clipPath>
       <g clipPath={`url(#face-${who})`}>
@@ -121,6 +121,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
       </g>
       <path d="M-13,-1 C-18.5,-2.5 -19,7.5 -13.5,8.6 C-11,8.8 -10,3 -13,-1Z" fill={skin} stroke={INK} strokeWidth={1.2} />
       <path d="M-14.2,1.4 C-16.4,2 -16,5.6 -13.8,6" fill="none" stroke={skinSh} strokeWidth={1.1} />
+      {!f.blank && <>
       <Eye x={3.2} rx={4} f={f} iris={iris} n={n} lid={skinSh} />
       <Eye x={13.4} rx={2.9} f={f} iris={iris} n={n + 1} lid={skinSh} far />
       <path d="M10.2,5.4 C12.2,7.4 12.2,9.4 9.3,9.8" fill="none" stroke={skinSh} strokeWidth={1.2} strokeLinecap="round" />
@@ -128,6 +129,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
       <Mouth m={f.mouth} />
       <path d={`M-1.5,${by + 0.8} Q2.5,${by - 1.8} 7,${by - 0.3 - brow * 1.6}`} fill="none" stroke={browC} strokeWidth={1.9} strokeLinecap="round" />
       <path d={`M11,${by - 0.3 - brow * 1.6} Q14,${by - 1.8} 16.6,${by + 0.8}`} fill="none" stroke={browC} strokeWidth={1.8} strokeLinecap="round" />
+      </>}
       <g transform={`translate(${sway * 0.5} 0) skewX(${sway})`}>
         <path d={front} fill={hair} stroke={INK} strokeWidth={1.6} strokeLinejoin="round" />
         {strands && <path d={strands} fill={hairHi} />}
@@ -138,7 +140,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
           <path d="M-4,8 L1,16 M-4.6,11.4 L-1,9.6 M-2.4,14.6 L1.4,12.8" /><path d="M-9,20 H5 M-6,18 V22.4 M-1,18 V22.4 M3,18 V22.4" />
         </g>
       )}
-      {glasses && (
+      {glasses && !f.blank && (
         <g fill="none" stroke={INK} strokeWidth={1.5}>
           <rect x={-2.2} y={-3.4} width={10.6} height={10.4} rx={3} fill="#7ff5ff" fillOpacity={0.1 + 0.2 * lit} />
           <rect x={10} y={-3.4} width={7.8} height={10.4} rx={2.6} fill="#7ff5ff" fillOpacity={0.1 + 0.2 * lit} />
