@@ -1,0 +1,768 @@
+{
+ "duration": 34.690625,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.12,
+   "end": 0.301
+  },
+  {
+   "word": "said",
+   "para": 0,
+   "sent": 0,
+   "start": 0.321,
+   "end": 0.522
+  },
+  {
+   "word": "sorry,",
+   "para": 0,
+   "sent": 0,
+   "start": 0.703,
+   "end": 1.185
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "sent": 0,
+   "start": 1.486,
+   "end": 1.566
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 0,
+   "start": 1.606,
+   "end": 1.666
+  },
+  {
+   "word": "whole",
+   "para": 0,
+   "sent": 0,
+   "start": 1.767,
+   "end": 1.988
+  },
+  {
+   "word": "day",
+   "para": 0,
+   "sent": 0,
+   "start": 2.128,
+   "end": 2.369
+  },
+  {
+   "word": "disappeared.",
+   "para": 0,
+   "sent": 0,
+   "start": 2.409,
+   "end": 2.971
+  },
+  {
+   "word": "Now",
+   "para": 1,
+   "sent": 1,
+   "start": 3.493,
+   "end": 3.634
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 1,
+   "start": 3.674,
+   "end": 3.734
+  },
+  {
+   "word": "happens",
+   "para": 1,
+   "sent": 1,
+   "start": 3.775,
+   "end": 4.076
+  },
+  {
+   "word": "every",
+   "para": 1,
+   "sent": 1,
+   "start": 4.276,
+   "end": 4.517
+  },
+  {
+   "word": "time.",
+   "para": 1,
+   "sent": 1,
+   "start": 4.558,
+   "end": 4.899
+  },
+  {
+   "word": "You",
+   "para": 1,
+   "sent": 2,
+   "start": 5.341,
+   "end": 5.481
+  },
+  {
+   "word": "bump",
+   "para": 1,
+   "sent": 2,
+   "start": 5.501,
+   "end": 5.662
+  },
+  {
+   "word": "into",
+   "para": 1,
+   "sent": 2,
+   "start": 5.702,
+   "end": 5.883
+  },
+  {
+   "word": "a",
+   "para": 1,
+   "sent": 2,
+   "start": 5.923,
+   "end": 5.963
+  },
+  {
+   "word": "stranger.",
+   "para": 1,
+   "sent": 2,
+   "start": 6.003,
+   "end": 6.384
+  },
+  {
+   "word": "\"Sorry.\"",
+   "para": 1,
+   "sent": 3,
+   "start": 6.405,
+   "end": 7.208
+  },
+  {
+   "word": "Thursday,",
+   "para": 1,
+   "sent": 4,
+   "start": 7.75,
+   "end": 8.211
+  },
+  {
+   "word": "gone.",
+   "para": 1,
+   "sent": 4,
+   "start": 8.613,
+   "end": 8.914
+  },
+  {
+   "word": "You're",
+   "para": 2,
+   "sent": 5,
+   "start": 9.416,
+   "end": 9.576
+  },
+  {
+   "word": "late",
+   "para": 2,
+   "sent": 5,
+   "start": 9.596,
+   "end": 9.737
+  },
+  {
+   "word": "for",
+   "para": 2,
+   "sent": 5,
+   "start": 9.777,
+   "end": 9.897
+  },
+  {
+   "word": "work.",
+   "para": 2,
+   "sent": 5,
+   "start": 9.937,
+   "end": 10.158
+  },
+  {
+   "word": "\"Sorry,",
+   "para": 2,
+   "sent": 6,
+   "start": 10.679,
+   "end": 11.0
+  },
+  {
+   "word": "sorry,",
+   "para": 2,
+   "sent": 6,
+   "start": 11.06,
+   "end": 11.341
+  },
+  {
+   "word": "sorry.\"",
+   "para": 2,
+   "sent": 6,
+   "start": 11.361,
+   "end": 11.742
+  },
+  {
+   "word": "There",
+   "para": 2,
+   "sent": 7,
+   "start": 12.244,
+   "end": 12.424
+  },
+  {
+   "word": "goes",
+   "para": 2,
+   "sent": 7,
+   "start": 12.464,
+   "end": 12.605
+  },
+  {
+   "word": "your",
+   "para": 2,
+   "sent": 7,
+   "start": 12.625,
+   "end": 12.765
+  },
+  {
+   "word": "weekend.",
+   "para": 2,
+   "sent": 7,
+   "start": 12.785,
+   "end": 13.146
+  },
+  {
+   "word": "So",
+   "para": 3,
+   "sent": 8,
+   "start": 13.748,
+   "end": 13.869
+  },
+  {
+   "word": "you",
+   "para": 3,
+   "sent": 8,
+   "start": 13.889,
+   "end": 14.05
+  },
+  {
+   "word": "stop",
+   "para": 3,
+   "sent": 8,
+   "start": 14.09,
+   "end": 14.411
+  },
+  {
+   "word": "saying",
+   "para": 3,
+   "sent": 8,
+   "start": 14.451,
+   "end": 14.793
+  },
+  {
+   "word": "it",
+   "para": 3,
+   "sent": 8,
+   "start": 14.833,
+   "end": 14.893
+  },
+  {
+   "word": "to",
+   "para": 3,
+   "sent": 8,
+   "start": 14.974,
+   "end": 15.074
+  },
+  {
+   "word": "anyone.",
+   "para": 3,
+   "sent": 8,
+   "start": 15.275,
+   "end": 15.637
+  },
+  {
+   "word": "But",
+   "para": 4,
+   "sent": 9,
+   "start": 16.139,
+   "end": 16.501
+  },
+  {
+   "word": "then",
+   "para": 4,
+   "sent": 9,
+   "start": 16.521,
+   "end": 16.601
+  },
+  {
+   "word": "your",
+   "para": 4,
+   "sent": 9,
+   "start": 16.702,
+   "end": 16.863
+  },
+  {
+   "word": "best",
+   "para": 4,
+   "sent": 9,
+   "start": 16.903,
+   "end": 17.144
+  },
+  {
+   "word": "friend",
+   "para": 4,
+   "sent": 9,
+   "start": 17.224,
+   "end": 17.445
+  },
+  {
+   "word": "calls,",
+   "para": 4,
+   "sent": 9,
+   "start": 17.506,
+   "end": 17.827
+  },
+  {
+   "word": "crying.",
+   "para": 4,
+   "sent": 9,
+   "start": 18.189,
+   "end": 18.631
+  },
+  {
+   "word": "\"You",
+   "para": 4,
+   "sent": 10,
+   "start": 18.651,
+   "end": 19.294
+  },
+  {
+   "word": "missed",
+   "para": 4,
+   "sent": 10,
+   "start": 19.335,
+   "end": 19.576
+  },
+  {
+   "word": "my",
+   "para": 4,
+   "sent": 10,
+   "start": 19.636,
+   "end": 19.777
+  },
+  {
+   "word": "wedding.\"",
+   "para": 4,
+   "sent": 10,
+   "start": 19.837,
+   "end": 20.219
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "sent": 11,
+   "start": 20.681,
+   "end": 20.801
+  },
+  {
+   "word": "word",
+   "para": 5,
+   "sent": 11,
+   "start": 20.861,
+   "end": 21.162
+  },
+  {
+   "word": "is",
+   "para": 5,
+   "sent": 11,
+   "start": 21.303,
+   "end": 21.383
+  },
+  {
+   "word": "right",
+   "para": 5,
+   "sent": 11,
+   "start": 21.524,
+   "end": 21.784
+  },
+  {
+   "word": "there.",
+   "para": 5,
+   "sent": 11,
+   "start": 21.845,
+   "end": 22.146
+  },
+  {
+   "word": "But",
+   "para": 5,
+   "sent": 12,
+   "start": 22.587,
+   "end": 22.687
+  },
+  {
+   "word": "you",
+   "para": 5,
+   "sent": 12,
+   "start": 22.728,
+   "end": 22.868
+  },
+  {
+   "word": "stay",
+   "para": 5,
+   "sent": 12,
+   "start": 22.908,
+   "end": 23.149
+  },
+  {
+   "word": "silent,",
+   "para": 5,
+   "sent": 12,
+   "start": 23.209,
+   "end": 23.651
+  },
+  {
+   "word": "and",
+   "para": 5,
+   "sent": 12,
+   "start": 23.932,
+   "end": 24.012
+  },
+  {
+   "word": "they",
+   "para": 5,
+   "sent": 12,
+   "start": 24.032,
+   "end": 24.152
+  },
+  {
+   "word": "hang",
+   "para": 5,
+   "sent": 12,
+   "start": 24.172,
+   "end": 24.393
+  },
+  {
+   "word": "up.",
+   "para": 5,
+   "sent": 12,
+   "start": 24.493,
+   "end": 24.574
+  },
+  {
+   "word": "So",
+   "para": 6,
+   "sent": 13,
+   "start": 25.135,
+   "end": 25.235
+  },
+  {
+   "word": "you",
+   "para": 6,
+   "sent": 13,
+   "start": 25.276,
+   "end": 25.436
+  },
+  {
+   "word": "run",
+   "para": 6,
+   "sent": 13,
+   "start": 25.496,
+   "end": 25.657
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "sent": 13,
+   "start": 25.717,
+   "end": 25.817
+  },
+  {
+   "word": "their",
+   "para": 6,
+   "sent": 13,
+   "start": 25.837,
+   "end": 25.997
+  },
+  {
+   "word": "door,",
+   "para": 6,
+   "sent": 13,
+   "start": 26.017,
+   "end": 26.278
+  },
+  {
+   "word": "and",
+   "para": 6,
+   "sent": 13,
+   "start": 26.358,
+   "end": 26.438
+  },
+  {
+   "word": "you",
+   "para": 6,
+   "sent": 13,
+   "start": 26.458,
+   "end": 26.579
+  },
+  {
+   "word": "say",
+   "para": 6,
+   "sent": 13,
+   "start": 26.619,
+   "end": 26.779
+  },
+  {
+   "word": "it",
+   "para": 6,
+   "sent": 13,
+   "start": 26.839,
+   "end": 26.9
+  },
+  {
+   "word": "ten",
+   "para": 6,
+   "sent": 13,
+   "start": 27.0,
+   "end": 27.28
+  },
+  {
+   "word": "thousand",
+   "para": 6,
+   "sent": 13,
+   "start": 27.441,
+   "end": 27.882
+  },
+  {
+   "word": "times.",
+   "para": 6,
+   "sent": 13,
+   "start": 27.942,
+   "end": 28.343
+  },
+  {
+   "word": "But",
+   "para": 7,
+   "sent": 14,
+   "start": 28.684,
+   "end": 28.784
+  },
+  {
+   "word": "when",
+   "para": 7,
+   "sent": 14,
+   "start": 28.804,
+   "end": 28.945
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "sent": 14,
+   "start": 28.965,
+   "end": 29.045
+  },
+  {
+   "word": "door",
+   "para": 7,
+   "sent": 14,
+   "start": 29.065,
+   "end": 29.305
+  },
+  {
+   "word": "opens,",
+   "para": 7,
+   "sent": 14,
+   "start": 29.426,
+   "end": 29.767
+  },
+  {
+   "word": "your",
+   "para": 7,
+   "sent": 14,
+   "start": 30.248,
+   "end": 30.368
+  },
+  {
+   "word": "best",
+   "para": 7,
+   "sent": 14,
+   "start": 30.408,
+   "end": 30.609
+  },
+  {
+   "word": "friend",
+   "para": 7,
+   "sent": 14,
+   "start": 30.689,
+   "end": 30.91
+  },
+  {
+   "word": "has",
+   "para": 7,
+   "sent": 14,
+   "start": 30.95,
+   "end": 31.09
+  },
+  {
+   "word": "grey",
+   "para": 7,
+   "sent": 14,
+   "start": 31.17,
+   "end": 31.431
+  },
+  {
+   "word": "hair.",
+   "para": 7,
+   "sent": 14,
+   "start": 31.491,
+   "end": 31.692
+  },
+  {
+   "word": "They",
+   "para": 8,
+   "sent": 15,
+   "start": 32.314,
+   "end": 32.455
+  },
+  {
+   "word": "look",
+   "para": 8,
+   "sent": 15,
+   "start": 32.475,
+   "end": 32.657
+  },
+  {
+   "word": "at",
+   "para": 8,
+   "sent": 15,
+   "start": 32.677,
+   "end": 32.737
+  },
+  {
+   "word": "you",
+   "para": 8,
+   "sent": 15,
+   "start": 32.777,
+   "end": 32.898
+  },
+  {
+   "word": "and",
+   "para": 8,
+   "sent": 15,
+   "start": 32.939,
+   "end": 33.039
+  },
+  {
+   "word": "say,",
+   "para": 8,
+   "sent": 15,
+   "start": 33.1,
+   "end": 33.341
+  },
+  {
+   "word": "\"You're",
+   "para": 8,
+   "sent": 15,
+   "start": 33.361,
+   "end": 34.046
+  },
+  {
+   "word": "late.\"",
+   "para": 8,
+   "sent": 15,
+   "start": 34.086,
+   "end": 34.348
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You said sorry, and a whole day disappeared.",
+   "para": 0,
+   "start": 0.12,
+   "end": 2.971
+  },
+  {
+   "text": "Now it happens every time.",
+   "para": 1,
+   "start": 3.493,
+   "end": 4.899
+  },
+  {
+   "text": "You bump into a stranger.",
+   "para": 1,
+   "start": 5.341,
+   "end": 6.384
+  },
+  {
+   "text": "\"Sorry.\"",
+   "para": 1,
+   "start": 6.405,
+   "end": 7.208
+  },
+  {
+   "text": "Thursday, gone.",
+   "para": 1,
+   "start": 7.75,
+   "end": 8.914
+  },
+  {
+   "text": "You're late for work.",
+   "para": 2,
+   "start": 9.416,
+   "end": 10.158
+  },
+  {
+   "text": "\"Sorry, sorry, sorry.\"",
+   "para": 2,
+   "start": 10.679,
+   "end": 11.742
+  },
+  {
+   "text": "There goes your weekend.",
+   "para": 2,
+   "start": 12.244,
+   "end": 13.146
+  },
+  {
+   "text": "So you stop saying it to anyone.",
+   "para": 3,
+   "start": 13.748,
+   "end": 15.637
+  },
+  {
+   "text": "But then your best friend calls, crying.",
+   "para": 4,
+   "start": 16.139,
+   "end": 18.631
+  },
+  {
+   "text": "\"You missed my wedding.\"",
+   "para": 4,
+   "start": 18.651,
+   "end": 20.219
+  },
+  {
+   "text": "The word is right there.",
+   "para": 5,
+   "start": 20.681,
+   "end": 22.146
+  },
+  {
+   "text": "But you stay silent, and they hang up.",
+   "para": 5,
+   "start": 22.587,
+   "end": 24.574
+  },
+  {
+   "text": "So you run to their door, and you say it ten thousand times.",
+   "para": 6,
+   "start": 25.135,
+   "end": 28.343
+  },
+  {
+   "text": "But when the door opens, your best friend has grey hair.",
+   "para": 7,
+   "start": 28.684,
+   "end": 31.692
+  },
+  {
+   "text": "They look at you and say, \"You're late.\"",
+   "para": 8,
+   "start": 32.314,
+   "end": 34.348
+  }
+ ]
+}

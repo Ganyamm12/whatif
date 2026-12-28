@@ -1,0 +1,656 @@
+{
+  "text": "You said sorry and a whole day disappeared. Now it happens every time. You bump into a stranger. Sorry. Thursday. Gone. You're late for work. Sorry, sorry, sorry. There goes your weekend. So you stop saying it to anyone. But then your best friend calls, crying. You missed my wedding. The word is right there. but you stay silent and they hang up. So you run to their door and you say it 10,000 times. But when the door opens, your best friend has gray hair. They look at you and say, you're late.",
+  "segments": [
+    {
+      "start": 0.111,
+      "end": 2.972,
+      "text": "You said sorry and a whole day disappeared."
+    },
+    {
+      "start": 3.493,
+      "end": 4.893,
+      "text": "Now it happens every time."
+    },
+    {
+      "start": 5.333,
+      "end": 6.394,
+      "text": "You bump into a stranger."
+    },
+    {
+      "start": 6.834,
+      "end": 7.194,
+      "text": "Sorry."
+    },
+    {
+      "start": 7.734,
+      "end": 8.215,
+      "text": "Thursday."
+    },
+    {
+      "start": 8.595,
+      "end": 8.895,
+      "text": "Gone."
+    },
+    {
+      "start": 9.415,
+      "end": 10.196,
+      "text": "You're late for work."
+    },
+    {
+      "start": 10.676,
+      "end": 11.716,
+      "text": "Sorry, sorry, sorry."
+    },
+    {
+      "start": 12.236,
+      "end": 13.177,
+      "text": "There goes your weekend."
+    },
+    {
+      "start": 13.757,
+      "end": 15.638,
+      "text": "So you stop saying it to anyone."
+    },
+    {
+      "start": 16.158,
+      "end": 18.619,
+      "text": "But then your best friend calls, crying."
+    },
+    {
+      "start": 19.12,
+      "end": 20.22,
+      "text": "You missed my wedding."
+    },
+    {
+      "start": 20.7,
+      "end": 22.121,
+      "text": "The word is right there."
+    },
+    {
+      "start": 22.599,
+      "end": 24.544,
+      "text": "but you stay silent and they hang up."
+    },
+    {
+      "start": 25.125,
+      "end": 28.353,
+      "text": "So you run to their door and you say it 10,000 times."
+    },
+    {
+      "start": 28.694,
+      "end": 31.762,
+      "text": "But when the door opens, your best friend has gray hair."
+    },
+    {
+      "start": 32.343,
+      "end": 34.328,
+      "text": "They look at you and say, you're late."
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.111,
+      "end": 0.291,
+      "score": 0.827
+    },
+    {
+      "word": "said",
+      "start": 0.311,
+      "end": 0.531,
+      "score": 0.879
+    },
+    {
+      "word": "sorry",
+      "start": 0.711,
+      "end": 1.172,
+      "score": 0.882
+    },
+    {
+      "word": "and",
+      "start": 1.472,
+      "end": 1.572,
+      "score": 0.685
+    },
+    {
+      "word": "a",
+      "start": 1.612,
+      "end": 1.652,
+      "score": 0.538
+    },
+    {
+      "word": "whole",
+      "start": 1.752,
+      "end": 1.992,
+      "score": 0.73
+    },
+    {
+      "word": "day",
+      "start": 2.112,
+      "end": 2.352,
+      "score": 0.854
+    },
+    {
+      "word": "disappeared.",
+      "start": 2.412,
+      "end": 2.972,
+      "score": 0.854
+    },
+    {
+      "word": "Now",
+      "start": 3.493,
+      "end": 3.633,
+      "score": 0.78
+    },
+    {
+      "word": "it",
+      "start": 3.693,
+      "end": 3.733,
+      "score": 0.999
+    },
+    {
+      "word": "happens",
+      "start": 3.773,
+      "end": 4.073,
+      "score": 0.855
+    },
+    {
+      "word": "every",
+      "start": 4.273,
+      "end": 4.493,
+      "score": 0.833
+    },
+    {
+      "word": "time.",
+      "start": 4.553,
+      "end": 4.893,
+      "score": 0.883
+    },
+    {
+      "word": "You",
+      "start": 5.333,
+      "end": 5.473,
+      "score": 0.92
+    },
+    {
+      "word": "bump",
+      "start": 5.493,
+      "end": 5.654,
+      "score": 0.97
+    },
+    {
+      "word": "into",
+      "start": 5.694,
+      "end": 5.874,
+      "score": 0.87
+    },
+    {
+      "word": "a",
+      "start": 5.914,
+      "end": 5.934,
+      "score": 0.997
+    },
+    {
+      "word": "stranger.",
+      "start": 5.994,
+      "end": 6.394,
+      "score": 0.715
+    },
+    {
+      "word": "Sorry.",
+      "start": 6.834,
+      "end": 7.194,
+      "score": 0.809
+    },
+    {
+      "word": "Thursday.",
+      "start": 7.734,
+      "end": 8.215,
+      "score": 0.766
+    },
+    {
+      "word": "Gone.",
+      "start": 8.595,
+      "end": 8.895,
+      "score": 0.811
+    },
+    {
+      "word": "You're",
+      "start": 9.415,
+      "end": 9.575,
+      "score": 0.889
+    },
+    {
+      "word": "late",
+      "start": 9.595,
+      "end": 9.755,
+      "score": 0.814
+    },
+    {
+      "word": "for",
+      "start": 9.775,
+      "end": 9.895,
+      "score": 0.948
+    },
+    {
+      "word": "work.",
+      "start": 9.935,
+      "end": 10.196,
+      "score": 0.791
+    },
+    {
+      "word": "Sorry,",
+      "start": 10.676,
+      "end": 11.016,
+      "score": 0.909
+    },
+    {
+      "word": "sorry,",
+      "start": 11.056,
+      "end": 11.336,
+      "score": 0.973
+    },
+    {
+      "word": "sorry.",
+      "start": 11.376,
+      "end": 11.716,
+      "score": 0.921
+    },
+    {
+      "word": "There",
+      "start": 12.236,
+      "end": 12.417,
+      "score": 0.704
+    },
+    {
+      "word": "goes",
+      "start": 12.457,
+      "end": 12.597,
+      "score": 0.814
+    },
+    {
+      "word": "your",
+      "start": 12.637,
+      "end": 12.757,
+      "score": 0.924
+    },
+    {
+      "word": "weekend.",
+      "start": 12.777,
+      "end": 13.177,
+      "score": 0.81
+    },
+    {
+      "word": "So",
+      "start": 13.757,
+      "end": 13.877,
+      "score": 0.834
+    },
+    {
+      "word": "you",
+      "start": 13.897,
+      "end": 14.057,
+      "score": 0.776
+    },
+    {
+      "word": "stop",
+      "start": 14.097,
+      "end": 14.417,
+      "score": 0.882
+    },
+    {
+      "word": "saying",
+      "start": 14.457,
+      "end": 14.778,
+      "score": 0.706
+    },
+    {
+      "word": "it",
+      "start": 14.818,
+      "end": 14.878,
+      "score": 0.748
+    },
+    {
+      "word": "to",
+      "start": 14.978,
+      "end": 15.058,
+      "score": 0.967
+    },
+    {
+      "word": "anyone.",
+      "start": 15.278,
+      "end": 15.638,
+      "score": 0.85
+    },
+    {
+      "word": "But",
+      "start": 16.158,
+      "end": 16.278,
+      "score": 0.834
+    },
+    {
+      "word": "then",
+      "start": 16.298,
+      "end": 16.538,
+      "score": 0.658
+    },
+    {
+      "word": "your",
+      "start": 16.718,
+      "end": 16.859,
+      "score": 0.644
+    },
+    {
+      "word": "best",
+      "start": 16.919,
+      "end": 17.139,
+      "score": 0.935
+    },
+    {
+      "word": "friend",
+      "start": 17.219,
+      "end": 17.459,
+      "score": 0.822
+    },
+    {
+      "word": "calls,",
+      "start": 17.499,
+      "end": 17.819,
+      "score": 0.904
+    },
+    {
+      "word": "crying.",
+      "start": 18.179,
+      "end": 18.619,
+      "score": 0.916
+    },
+    {
+      "word": "You",
+      "start": 19.12,
+      "end": 19.3,
+      "score": 0.789
+    },
+    {
+      "word": "missed",
+      "start": 19.34,
+      "end": 19.58,
+      "score": 0.912
+    },
+    {
+      "word": "my",
+      "start": 19.62,
+      "end": 19.76,
+      "score": 0.836
+    },
+    {
+      "word": "wedding.",
+      "start": 19.82,
+      "end": 20.22,
+      "score": 0.812
+    },
+    {
+      "word": "The",
+      "start": 20.7,
+      "end": 20.82,
+      "score": 0.877
+    },
+    {
+      "word": "word",
+      "start": 20.88,
+      "end": 21.18,
+      "score": 0.648
+    },
+    {
+      "word": "is",
+      "start": 21.3,
+      "end": 21.381,
+      "score": 0.732
+    },
+    {
+      "word": "right",
+      "start": 21.541,
+      "end": 21.781,
+      "score": 0.729
+    },
+    {
+      "word": "there.",
+      "start": 21.861,
+      "end": 22.121,
+      "score": 0.915
+    },
+    {
+      "word": "but",
+      "start": 22.599,
+      "end": 22.699,
+      "score": 0.857
+    },
+    {
+      "word": "you",
+      "start": 22.719,
+      "end": 22.86,
+      "score": 0.957
+    },
+    {
+      "word": "stay",
+      "start": 22.9,
+      "end": 23.14,
+      "score": 0.726
+    },
+    {
+      "word": "silent",
+      "start": 23.201,
+      "end": 23.622,
+      "score": 0.916
+    },
+    {
+      "word": "and",
+      "start": 23.902,
+      "end": 24.003,
+      "score": 0.671
+    },
+    {
+      "word": "they",
+      "start": 24.023,
+      "end": 24.143,
+      "score": 0.93
+    },
+    {
+      "word": "hang",
+      "start": 24.183,
+      "end": 24.384,
+      "score": 0.801
+    },
+    {
+      "word": "up.",
+      "start": 24.464,
+      "end": 24.544,
+      "score": 0.724
+    },
+    {
+      "word": "So",
+      "start": 25.125,
+      "end": 25.246,
+      "score": 0.67
+    },
+    {
+      "word": "you",
+      "start": 25.266,
+      "end": 25.446,
+      "score": 0.626
+    },
+    {
+      "word": "run",
+      "start": 25.506,
+      "end": 25.667,
+      "score": 0.923
+    },
+    {
+      "word": "to",
+      "start": 25.727,
+      "end": 25.807,
+      "score": 0.999
+    },
+    {
+      "word": "their",
+      "start": 25.847,
+      "end": 26.008,
+      "score": 0.866
+    },
+    {
+      "word": "door",
+      "start": 26.028,
+      "end": 26.268,
+      "score": 0.887
+    },
+    {
+      "word": "and",
+      "start": 26.368,
+      "end": 26.429,
+      "score": 1.0
+    },
+    {
+      "word": "you",
+      "start": 26.469,
+      "end": 26.589,
+      "score": 0.918
+    },
+    {
+      "word": "say",
+      "start": 26.629,
+      "end": 26.789,
+      "score": 0.798
+    },
+    {
+      "word": "it",
+      "start": 26.83,
+      "end": 26.89,
+      "score": 0.75
+    },
+    {
+      "word": "10,000",
+      "start": 26.91,
+      "end": 27.892,
+      "score": 0.775
+    },
+    {
+      "word": "times.",
+      "start": 27.952,
+      "end": 28.353,
+      "score": 0.738
+    },
+    {
+      "word": "But",
+      "start": 28.694,
+      "end": 28.794,
+      "score": 0.918
+    },
+    {
+      "word": "when",
+      "start": 28.814,
+      "end": 28.935,
+      "score": 0.873
+    },
+    {
+      "word": "the",
+      "start": 28.975,
+      "end": 29.055,
+      "score": 0.833
+    },
+    {
+      "word": "door",
+      "start": 29.095,
+      "end": 29.316,
+      "score": 0.799
+    },
+    {
+      "word": "opens,",
+      "start": 29.436,
+      "end": 29.777,
+      "score": 0.91
+    },
+    {
+      "word": "your",
+      "start": 30.258,
+      "end": 30.378,
+      "score": 0.967
+    },
+    {
+      "word": "best",
+      "start": 30.418,
+      "end": 30.619,
+      "score": 0.928
+    },
+    {
+      "word": "friend",
+      "start": 30.699,
+      "end": 30.92,
+      "score": 0.802
+    },
+    {
+      "word": "has",
+      "start": 30.96,
+      "end": 31.1,
+      "score": 0.836
+    },
+    {
+      "word": "gray",
+      "start": 31.18,
+      "end": 31.461,
+      "score": 0.599
+    },
+    {
+      "word": "hair.",
+      "start": 31.501,
+      "end": 31.762,
+      "score": 0.883
+    },
+    {
+      "word": "They",
+      "start": 32.343,
+      "end": 32.463,
+      "score": 0.941
+    },
+    {
+      "word": "look",
+      "start": 32.504,
+      "end": 32.684,
+      "score": 0.865
+    },
+    {
+      "word": "at",
+      "start": 32.704,
+      "end": 32.764,
+      "score": 0.747
+    },
+    {
+      "word": "you",
+      "start": 32.804,
+      "end": 32.905,
+      "score": 0.854
+    },
+    {
+      "word": "and",
+      "start": 32.965,
+      "end": 33.065,
+      "score": 0.827
+    },
+    {
+      "word": "say,",
+      "start": 33.105,
+      "end": 33.366,
+      "score": 0.807
+    },
+    {
+      "word": "you're",
+      "start": 33.867,
+      "end": 34.067,
+      "score": 0.779
+    },
+    {
+      "word": "late.",
+      "start": 34.108,
+      "end": 34.328,
+      "score": 0.984
+    }
+  ]
+}
