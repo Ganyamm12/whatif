@@ -1,0 +1,745 @@
+{
+ "duration": 35.4743125,
+ "words": [
+  {
+   "word": "Midnight.",
+   "para": 0,
+   "sent": 0,
+   "start": 0.64,
+   "end": 1.12
+  },
+  {
+   "word": "Everyone",
+   "para": 0,
+   "sent": 1,
+   "start": 1.801,
+   "end": 2.141
+  },
+  {
+   "word": "on",
+   "para": 0,
+   "sent": 1,
+   "start": 2.201,
+   "end": 2.281
+  },
+  {
+   "word": "Earth",
+   "para": 0,
+   "sent": 1,
+   "start": 2.341,
+   "end": 2.541
+  },
+  {
+   "word": "freezes.",
+   "para": 0,
+   "sent": 1,
+   "start": 2.701,
+   "end": 3.201
+  },
+  {
+   "word": "Except",
+   "para": 0,
+   "sent": 2,
+   "start": 3.722,
+   "end": 4.002
+  },
+  {
+   "word": "you.",
+   "para": 0,
+   "sent": 2,
+   "start": 4.062,
+   "end": 4.242
+  },
+  {
+   "word": "Fireworks",
+   "para": 0,
+   "sent": 3,
+   "start": 5.062,
+   "end": 5.562
+  },
+  {
+   "word": "hang",
+   "para": 0,
+   "sent": 3,
+   "start": 5.602,
+   "end": 5.822
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 3,
+   "start": 5.842,
+   "end": 5.902
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 3,
+   "start": 5.942,
+   "end": 6.002
+  },
+  {
+   "word": "sky.",
+   "para": 0,
+   "sent": 3,
+   "start": 6.042,
+   "end": 6.383
+  },
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 4,
+   "start": 6.783,
+   "end": 6.963
+  },
+  {
+   "word": "dad",
+   "para": 0,
+   "sent": 4,
+   "start": 6.983,
+   "end": 7.283
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 4,
+   "start": 7.343,
+   "end": 7.423
+  },
+  {
+   "word": "stuck",
+   "para": 0,
+   "sent": 4,
+   "start": 7.543,
+   "end": 7.803
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 4,
+   "start": 7.863,
+   "end": 7.923
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 4,
+   "start": 7.943,
+   "end": 8.043
+  },
+  {
+   "word": "middle",
+   "para": 0,
+   "sent": 4,
+   "start": 8.143,
+   "end": 8.363
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "sent": 4,
+   "start": 8.403,
+   "end": 8.443
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 4,
+   "start": 8.503,
+   "end": 8.543
+  },
+  {
+   "word": "sneeze.",
+   "para": 0,
+   "sent": 4,
+   "start": 8.583,
+   "end": 8.944
+  },
+  {
+   "word": "Then",
+   "para": 0,
+   "sent": 5,
+   "start": 9.384,
+   "end": 9.604
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 5,
+   "start": 9.784,
+   "end": 9.924
+  },
+  {
+   "word": "phone",
+   "para": 0,
+   "sent": 5,
+   "start": 9.964,
+   "end": 10.204
+  },
+  {
+   "word": "buzzes.",
+   "para": 0,
+   "sent": 5,
+   "start": 10.244,
+   "end": 10.544
+  },
+  {
+   "word": "\"Wake",
+   "para": 0,
+   "sent": 6,
+   "start": 10.564,
+   "end": 11.305
+  },
+  {
+   "word": "one",
+   "para": 0,
+   "sent": 6,
+   "start": 11.465,
+   "end": 11.585
+  },
+  {
+   "word": "person.",
+   "para": 0,
+   "sent": 6,
+   "start": 11.645,
+   "end": 12.005
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 7,
+   "start": 12.165,
+   "end": 12.265
+  },
+  {
+   "word": "have",
+   "para": 0,
+   "sent": 7,
+   "start": 12.285,
+   "end": 12.405
+  },
+  {
+   "word": "ten",
+   "para": 0,
+   "sent": 7,
+   "start": 12.485,
+   "end": 12.725
+  },
+  {
+   "word": "seconds.\"",
+   "para": 0,
+   "sent": 7,
+   "start": 12.785,
+   "end": 13.145
+  },
+  {
+   "word": "Ten.",
+   "para": 0,
+   "sent": 8,
+   "start": 13.605,
+   "end": 13.886
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 9,
+   "start": 14.166,
+   "end": 14.326
+  },
+  {
+   "word": "run",
+   "para": 0,
+   "sent": 9,
+   "start": 14.366,
+   "end": 14.546
+  },
+  {
+   "word": "past",
+   "para": 0,
+   "sent": 9,
+   "start": 14.586,
+   "end": 14.786
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 9,
+   "start": 14.806,
+   "end": 14.926
+  },
+  {
+   "word": "crush.",
+   "para": 0,
+   "sent": 9,
+   "start": 14.946,
+   "end": 15.266
+  },
+  {
+   "word": "Eight.",
+   "para": 0,
+   "sent": 10,
+   "start": 15.626,
+   "end": 15.806
+  },
+  {
+   "word": "Past",
+   "para": 0,
+   "sent": 11,
+   "start": 16.106,
+   "end": 16.307
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 11,
+   "start": 16.347,
+   "end": 16.447
+  },
+  {
+   "word": "best",
+   "para": 0,
+   "sent": 11,
+   "start": 16.467,
+   "end": 16.647
+  },
+  {
+   "word": "friend.",
+   "para": 0,
+   "sent": 11,
+   "start": 16.687,
+   "end": 16.947
+  },
+  {
+   "word": "Five.",
+   "para": 0,
+   "sent": 12,
+   "start": 17.287,
+   "end": 17.627
+  },
+  {
+   "word": "Four.",
+   "para": 0,
+   "sent": 13,
+   "start": 17.967,
+   "end": 18.287
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 14,
+   "start": 18.487,
+   "end": 18.628
+  },
+  {
+   "word": "grab",
+   "para": 0,
+   "sent": 14,
+   "start": 18.648,
+   "end": 18.868
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 14,
+   "start": 18.888,
+   "end": 18.968
+  },
+  {
+   "word": "mom's",
+   "para": 0,
+   "sent": 14,
+   "start": 19.008,
+   "end": 19.228
+  },
+  {
+   "word": "hand.",
+   "para": 0,
+   "sent": 14,
+   "start": 19.248,
+   "end": 19.528
+  },
+  {
+   "word": "Three.",
+   "para": 0,
+   "sent": 15,
+   "start": 19.808,
+   "end": 20.128
+  },
+  {
+   "word": "Two.",
+   "para": 0,
+   "sent": 16,
+   "start": 20.468,
+   "end": 20.728
+  },
+  {
+   "word": "One.",
+   "para": 0,
+   "sent": 17,
+   "start": 21.269,
+   "end": 21.449
+  },
+  {
+   "word": "Nothing",
+   "para": 0,
+   "sent": 18,
+   "start": 22.389,
+   "end": 22.669
+  },
+  {
+   "word": "happens.",
+   "para": 0,
+   "sent": 18,
+   "start": 22.729,
+   "end": 23.109
+  },
+  {
+   "word": "Then,",
+   "para": 0,
+   "sent": 19,
+   "start": 23.89,
+   "end": 24.13
+  },
+  {
+   "word": "she",
+   "para": 0,
+   "sent": 19,
+   "start": 24.57,
+   "end": 24.71
+  },
+  {
+   "word": "blinks.",
+   "para": 0,
+   "sent": 19,
+   "start": 24.77,
+   "end": 25.09
+  },
+  {
+   "word": "\"You",
+   "para": 0,
+   "sent": 20,
+   "start": 25.11,
+   "end": 26.031
+  },
+  {
+   "word": "picked",
+   "para": 0,
+   "sent": 20,
+   "start": 26.051,
+   "end": 26.291
+  },
+  {
+   "word": "me?\"",
+   "para": 0,
+   "sent": 20,
+   "start": 26.391,
+   "end": 26.591
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 21,
+   "start": 27.311,
+   "end": 27.431
+  },
+  {
+   "word": "nod.",
+   "para": 0,
+   "sent": 21,
+   "start": 27.491,
+   "end": 27.791
+  },
+  {
+   "word": "And",
+   "para": 0,
+   "sent": 22,
+   "start": 28.291,
+   "end": 28.371
+  },
+  {
+   "word": "she",
+   "para": 0,
+   "sent": 22,
+   "start": 28.411,
+   "end": 28.512
+  },
+  {
+   "word": "starts",
+   "para": 0,
+   "sent": 22,
+   "start": 28.572,
+   "end": 28.832
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "sent": 22,
+   "start": 28.872,
+   "end": 28.952
+  },
+  {
+   "word": "cry.",
+   "para": 0,
+   "sent": 22,
+   "start": 29.012,
+   "end": 29.352
+  },
+  {
+   "word": "\"Last",
+   "para": 0,
+   "sent": 23,
+   "start": 29.372,
+   "end": 30.332
+  },
+  {
+   "word": "year,",
+   "para": 0,
+   "sent": 23,
+   "start": 30.372,
+   "end": 30.612
+  },
+  {
+   "word": "I",
+   "para": 0,
+   "sent": 23,
+   "start": 30.892,
+   "end": 30.972
+  },
+  {
+   "word": "picked",
+   "para": 0,
+   "sent": 23,
+   "start": 31.033,
+   "end": 31.293
+  },
+  {
+   "word": "you.\"",
+   "para": 0,
+   "sent": 23,
+   "start": 31.393,
+   "end": 31.653
+  },
+  {
+   "word": "Then",
+   "para": 0,
+   "sent": 24,
+   "start": 32.353,
+   "end": 32.513
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 24,
+   "start": 32.533,
+   "end": 32.653
+  },
+  {
+   "word": "whole",
+   "para": 0,
+   "sent": 24,
+   "start": 32.773,
+   "end": 33.073
+  },
+  {
+   "word": "world",
+   "para": 0,
+   "sent": 24,
+   "start": 33.133,
+   "end": 33.413
+  },
+  {
+   "word": "wakes",
+   "para": 0,
+   "sent": 24,
+   "start": 33.453,
+   "end": 33.694
+  },
+  {
+   "word": "up,",
+   "para": 0,
+   "sent": 24,
+   "start": 33.834,
+   "end": 33.894
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "sent": 24,
+   "start": 34.154,
+   "end": 34.234
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 24,
+   "start": 34.254,
+   "end": 34.334
+  },
+  {
+   "word": "clock",
+   "para": 0,
+   "sent": 24,
+   "start": 34.394,
+   "end": 34.674
+  },
+  {
+   "word": "strikes...",
+   "para": 0,
+   "sent": 24,
+   "start": 34.734,
+   "end": 35.154
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Midnight.",
+   "para": 0,
+   "start": 0.64,
+   "end": 1.12
+  },
+  {
+   "text": "Everyone on Earth freezes.",
+   "para": 0,
+   "start": 1.801,
+   "end": 3.201
+  },
+  {
+   "text": "Except you.",
+   "para": 0,
+   "start": 3.722,
+   "end": 4.242
+  },
+  {
+   "text": "Fireworks hang in the sky.",
+   "para": 0,
+   "start": 5.062,
+   "end": 6.383
+  },
+  {
+   "text": "Your dad is stuck in the middle of a sneeze.",
+   "para": 0,
+   "start": 6.783,
+   "end": 8.944
+  },
+  {
+   "text": "Then your phone buzzes.",
+   "para": 0,
+   "start": 9.384,
+   "end": 10.544
+  },
+  {
+   "text": "\"Wake one person.",
+   "para": 0,
+   "start": 10.564,
+   "end": 12.005
+  },
+  {
+   "text": "You have ten seconds.\"",
+   "para": 0,
+   "start": 12.165,
+   "end": 13.145
+  },
+  {
+   "text": "Ten.",
+   "para": 0,
+   "start": 13.605,
+   "end": 13.886
+  },
+  {
+   "text": "You run past your crush.",
+   "para": 0,
+   "start": 14.166,
+   "end": 15.266
+  },
+  {
+   "text": "Eight.",
+   "para": 0,
+   "start": 15.626,
+   "end": 15.806
+  },
+  {
+   "text": "Past your best friend.",
+   "para": 0,
+   "start": 16.106,
+   "end": 16.947
+  },
+  {
+   "text": "Five.",
+   "para": 0,
+   "start": 17.287,
+   "end": 17.627
+  },
+  {
+   "text": "Four.",
+   "para": 0,
+   "start": 17.967,
+   "end": 18.287
+  },
+  {
+   "text": "You grab your mom's hand.",
+   "para": 0,
+   "start": 18.487,
+   "end": 19.528
+  },
+  {
+   "text": "Three.",
+   "para": 0,
+   "start": 19.808,
+   "end": 20.128
+  },
+  {
+   "text": "Two.",
+   "para": 0,
+   "start": 20.468,
+   "end": 20.728
+  },
+  {
+   "text": "One.",
+   "para": 0,
+   "start": 21.269,
+   "end": 21.449
+  },
+  {
+   "text": "Nothing happens.",
+   "para": 0,
+   "start": 22.389,
+   "end": 23.109
+  },
+  {
+   "text": "Then, she blinks.",
+   "para": 0,
+   "start": 23.89,
+   "end": 25.09
+  },
+  {
+   "text": "\"You picked me?\"",
+   "para": 0,
+   "start": 25.11,
+   "end": 26.591
+  },
+  {
+   "text": "You nod.",
+   "para": 0,
+   "start": 27.311,
+   "end": 27.791
+  },
+  {
+   "text": "And she starts to cry.",
+   "para": 0,
+   "start": 28.291,
+   "end": 29.352
+  },
+  {
+   "text": "\"Last year, I picked you.\"",
+   "para": 0,
+   "start": 29.372,
+   "end": 31.653
+  },
+  {
+   "text": "Then the whole world wakes up, and the clock strikes...",
+   "para": 0,
+   "start": 32.353,
+   "end": 35.154
+  }
+ ]
+}

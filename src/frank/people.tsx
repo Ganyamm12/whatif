@@ -109,7 +109,7 @@ export const Head: React.FC<{who: string; f: Face; sway?: number}> = ({who, f, s
       <path d={back} fill={hair} stroke={INK} strokeWidth={1.5} strokeLinejoin="round" />
       {bald && <path d="M-15,8 C-21,-4 -19,-24 -6,-28 C8,-32 18,-24 17.6,-12 L4,6Z" fill={skin} stroke={INK} strokeWidth={1.5} />}
       <path d={FACE} fill={skin} stroke={INK} strokeWidth={1.5} />
-      {['mom', 'momH', 'mia', 'chief'].includes(who) && <ellipse cx={7} cy={-16} rx={11} ry={6} fill={skinSh} />}
+      {['mom', 'momH', 'mia', 'chief', 'crush'].includes(who) && <ellipse cx={7} cy={-16} rx={11} ry={6} fill={skinSh} />}
       {bald && <path d="M-14.4,-10 L-12,-18 L14,-20 L16.2,-13 Z" fill={skin} />}
       <clipPath id={`face-${who}`}><path d={FACE} /></clipPath>
       <g clipPath={`url(#face-${who})`}>

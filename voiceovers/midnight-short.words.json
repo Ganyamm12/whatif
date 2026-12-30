@@ -1,0 +1,636 @@
+{
+  "text": "Midnight. Everyone on earth freezes. Except you. Fireworks hang in the sky. Your dad is stuck in the middle of a sneeze. Then your phone buzzes. Wake one person. You have ten seconds. Ten. You run past your crush. Eight. Past your best friend. Five. Four. You grab your mom's hand. Three. Two. One. Nothing happens. Then she blinks. You picked me? You nod. And she starts to cry. Last year, I picked you. Then the whole world wakes up and the clock strikes.",
+  "segments": [
+    {
+      "start": 0.631,
+      "end": 1.112,
+      "text": "Midnight."
+    },
+    {
+      "start": 1.812,
+      "end": 3.193,
+      "text": "Everyone on earth freezes."
+    },
+    {
+      "start": 3.714,
+      "end": 4.234,
+      "text": "Except you."
+    },
+    {
+      "start": 5.055,
+      "end": 6.376,
+      "text": "Fireworks hang in the sky."
+    },
+    {
+      "start": 6.796,
+      "end": 8.958,
+      "text": "Your dad is stuck in the middle of a sneeze."
+    },
+    {
+      "start": 9.378,
+      "end": 10.579,
+      "text": "Then your phone buzzes."
+    },
+    {
+      "start": 11.06,
+      "end": 12.02,
+      "text": "Wake one person."
+    },
+    {
+      "start": 12.161,
+      "end": 13.141,
+      "text": "You have ten seconds."
+    },
+    {
+      "start": 13.622,
+      "end": 13.882,
+      "text": "Ten."
+    },
+    {
+      "start": 14.182,
+      "end": 15.283,
+      "text": "You run past your crush."
+    },
+    {
+      "start": 15.623,
+      "end": 15.823,
+      "text": "Eight."
+    },
+    {
+      "start": 16.104,
+      "end": 16.964,
+      "text": "Past your best friend."
+    },
+    {
+      "start": 17.305,
+      "end": 17.645,
+      "text": "Five."
+    },
+    {
+      "start": 17.985,
+      "end": 18.265,
+      "text": "Four."
+    },
+    {
+      "start": 18.506,
+      "end": 19.546,
+      "text": "You grab your mom's hand."
+    },
+    {
+      "start": 19.827,
+      "end": 20.127,
+      "text": "Three."
+    },
+    {
+      "start": 20.467,
+      "end": 20.747,
+      "text": "Two."
+    },
+    {
+      "start": 21.288,
+      "end": 21.408,
+      "text": "One."
+    },
+    {
+      "start": 22.375,
+      "end": 23.096,
+      "text": "Nothing happens."
+    },
+    {
+      "start": 23.877,
+      "end": 25.098,
+      "text": "Then she blinks."
+    },
+    {
+      "start": 25.899,
+      "end": 26.579,
+      "text": "You picked me?"
+    },
+    {
+      "start": 27.3,
+      "end": 27.8,
+      "text": "You nod."
+    },
+    {
+      "start": 28.281,
+      "end": 29.362,
+      "text": "And she starts to cry."
+    },
+    {
+      "start": 30.043,
+      "end": 31.664,
+      "text": "Last year, I picked you."
+    },
+    {
+      "start": 32.365,
+      "end": 35.108,
+      "text": "Then the whole world wakes up and the clock strikes."
+    }
+  ],
+  "words": [
+    {
+      "word": "Midnight.",
+      "start": 0.631,
+      "end": 1.112,
+      "score": 0.837
+    },
+    {
+      "word": "Everyone",
+      "start": 1.812,
+      "end": 2.153,
+      "score": 0.851
+    },
+    {
+      "word": "on",
+      "start": 2.193,
+      "end": 2.273,
+      "score": 0.698
+    },
+    {
+      "word": "earth",
+      "start": 2.333,
+      "end": 2.533,
+      "score": 0.743
+    },
+    {
+      "word": "freezes.",
+      "start": 2.713,
+      "end": 3.193,
+      "score": 0.818
+    },
+    {
+      "word": "Except",
+      "start": 3.714,
+      "end": 3.994,
+      "score": 0.839
+    },
+    {
+      "word": "you.",
+      "start": 4.054,
+      "end": 4.234,
+      "score": 0.854
+    },
+    {
+      "word": "Fireworks",
+      "start": 5.055,
+      "end": 5.555,
+      "score": 0.841
+    },
+    {
+      "word": "hang",
+      "start": 5.615,
+      "end": 5.816,
+      "score": 0.84
+    },
+    {
+      "word": "in",
+      "start": 5.856,
+      "end": 5.916,
+      "score": 0.75
+    },
+    {
+      "word": "the",
+      "start": 5.936,
+      "end": 6.016,
+      "score": 0.838
+    },
+    {
+      "word": "sky.",
+      "start": 6.056,
+      "end": 6.376,
+      "score": 0.999
+    },
+    {
+      "word": "Your",
+      "start": 6.796,
+      "end": 6.956,
+      "score": 0.815
+    },
+    {
+      "word": "dad",
+      "start": 6.996,
+      "end": 7.297,
+      "score": 0.845
+    },
+    {
+      "word": "is",
+      "start": 7.357,
+      "end": 7.437,
+      "score": 0.694
+    },
+    {
+      "word": "stuck",
+      "start": 7.537,
+      "end": 7.817,
+      "score": 0.887
+    },
+    {
+      "word": "in",
+      "start": 7.857,
+      "end": 7.917,
+      "score": 0.754
+    },
+    {
+      "word": "the",
+      "start": 7.957,
+      "end": 8.057,
+      "score": 0.778
+    },
+    {
+      "word": "middle",
+      "start": 8.137,
+      "end": 8.378,
+      "score": 0.804
+    },
+    {
+      "word": "of",
+      "start": 8.398,
+      "end": 8.438,
+      "score": 1.0
+    },
+    {
+      "word": "a",
+      "start": 8.498,
+      "end": 8.538,
+      "score": 0.293
+    },
+    {
+      "word": "sneeze.",
+      "start": 8.598,
+      "end": 8.958,
+      "score": 0.976
+    },
+    {
+      "word": "Then",
+      "start": 9.378,
+      "end": 9.599,
+      "score": 0.71
+    },
+    {
+      "word": "your",
+      "start": 9.779,
+      "end": 9.939,
+      "score": 0.727
+    },
+    {
+      "word": "phone",
+      "start": 9.979,
+      "end": 10.199,
+      "score": 0.984
+    },
+    {
+      "word": "buzzes.",
+      "start": 10.239,
+      "end": 10.579,
+      "score": 0.911
+    },
+    {
+      "word": "Wake",
+      "start": 11.06,
+      "end": 11.3,
+      "score": 0.458
+    },
+    {
+      "word": "one",
+      "start": 11.46,
+      "end": 11.58,
+      "score": 0.554
+    },
+    {
+      "word": "person.",
+      "start": 11.64,
+      "end": 12.02,
+      "score": 0.923
+    },
+    {
+      "word": "You",
+      "start": 12.161,
+      "end": 12.261,
+      "score": 0.749
+    },
+    {
+      "word": "have",
+      "start": 12.281,
+      "end": 12.401,
+      "score": 0.767
+    },
+    {
+      "word": "ten",
+      "start": 12.481,
+      "end": 12.721,
+      "score": 0.773
+    },
+    {
+      "word": "seconds.",
+      "start": 12.801,
+      "end": 13.141,
+      "score": 0.861
+    },
+    {
+      "word": "Ten.",
+      "start": 13.622,
+      "end": 13.882,
+      "score": 0.833
+    },
+    {
+      "word": "You",
+      "start": 14.182,
+      "end": 14.322,
+      "score": 0.774
+    },
+    {
+      "word": "run",
+      "start": 14.382,
+      "end": 14.542,
+      "score": 0.759
+    },
+    {
+      "word": "past",
+      "start": 14.582,
+      "end": 14.783,
+      "score": 0.898
+    },
+    {
+      "word": "your",
+      "start": 14.823,
+      "end": 14.923,
+      "score": 0.68
+    },
+    {
+      "word": "crush.",
+      "start": 14.963,
+      "end": 15.283,
+      "score": 0.864
+    },
+    {
+      "word": "Eight.",
+      "start": 15.623,
+      "end": 15.823,
+      "score": 0.801
+    },
+    {
+      "word": "Past",
+      "start": 16.104,
+      "end": 16.304,
+      "score": 0.909
+    },
+    {
+      "word": "your",
+      "start": 16.344,
+      "end": 16.464,
+      "score": 0.748
+    },
+    {
+      "word": "best",
+      "start": 16.484,
+      "end": 16.644,
+      "score": 0.915
+    },
+    {
+      "word": "friend.",
+      "start": 16.684,
+      "end": 16.964,
+      "score": 0.733
+    },
+    {
+      "word": "Five.",
+      "start": 17.305,
+      "end": 17.645,
+      "score": 0.807
+    },
+    {
+      "word": "Four.",
+      "start": 17.985,
+      "end": 18.265,
+      "score": 0.83
+    },
+    {
+      "word": "You",
+      "start": 18.506,
+      "end": 18.626,
+      "score": 0.917
+    },
+    {
+      "word": "grab",
+      "start": 18.666,
+      "end": 18.866,
+      "score": 0.958
+    },
+    {
+      "word": "your",
+      "start": 18.886,
+      "end": 18.986,
+      "score": 0.873
+    },
+    {
+      "word": "mom's",
+      "start": 19.006,
+      "end": 19.246,
+      "score": 0.704
+    },
+    {
+      "word": "hand.",
+      "start": 19.266,
+      "end": 19.546,
+      "score": 0.921
+    },
+    {
+      "word": "Three.",
+      "start": 19.827,
+      "end": 20.127,
+      "score": 0.849
+    },
+    {
+      "word": "Two.",
+      "start": 20.467,
+      "end": 20.747,
+      "score": 0.748
+    },
+    {
+      "word": "One.",
+      "start": 21.288,
+      "end": 21.408,
+      "score": 0.937
+    },
+    {
+      "word": "Nothing",
+      "start": 22.375,
+      "end": 22.655,
+      "score": 0.918
+    },
+    {
+      "word": "happens.",
+      "start": 22.695,
+      "end": 23.096,
+      "score": 0.856
+    },
+    {
+      "word": "Then",
+      "start": 23.877,
+      "end": 24.117,
+      "score": 0.834
+    },
+    {
+      "word": "she",
+      "start": 24.557,
+      "end": 24.697,
+      "score": 0.837
+    },
+    {
+      "word": "blinks.",
+      "start": 24.757,
+      "end": 25.098,
+      "score": 0.921
+    },
+    {
+      "word": "You",
+      "start": 25.899,
+      "end": 26.019,
+      "score": 0.831
+    },
+    {
+      "word": "picked",
+      "start": 26.059,
+      "end": 26.279,
+      "score": 0.907
+    },
+    {
+      "word": "me?",
+      "start": 26.379,
+      "end": 26.579,
+      "score": 0.916
+    },
+    {
+      "word": "You",
+      "start": 27.3,
+      "end": 27.44,
+      "score": 0.749
+    },
+    {
+      "word": "nod.",
+      "start": 27.5,
+      "end": 27.8,
+      "score": 0.957
+    },
+    {
+      "word": "And",
+      "start": 28.281,
+      "end": 28.361,
+      "score": 0.942
+    },
+    {
+      "word": "she",
+      "start": 28.401,
+      "end": 28.501,
+      "score": 0.831
+    },
+    {
+      "word": "starts",
+      "start": 28.561,
+      "end": 28.821,
+      "score": 0.827
+    },
+    {
+      "word": "to",
+      "start": 28.861,
+      "end": 28.942,
+      "score": 0.977
+    },
+    {
+      "word": "cry.",
+      "start": 29.002,
+      "end": 29.362,
+      "score": 0.875
+    },
+    {
+      "word": "Last",
+      "start": 30.043,
+      "end": 30.323,
+      "score": 0.822
+    },
+    {
+      "word": "year,",
+      "start": 30.363,
+      "end": 30.603,
+      "score": 0.808
+    },
+    {
+      "word": "I",
+      "start": 30.904,
+      "end": 30.984,
+      "score": 0.751
+    },
+    {
+      "word": "picked",
+      "start": 31.024,
+      "end": 31.284,
+      "score": 0.88
+    },
+    {
+      "word": "you.",
+      "start": 31.384,
+      "end": 31.664,
+      "score": 0.921
+    },
+    {
+      "word": "Then",
+      "start": 32.365,
+      "end": 32.505,
+      "score": 0.936
+    },
+    {
+      "word": "the",
+      "start": 32.545,
+      "end": 32.645,
+      "score": 0.845
+    },
+    {
+      "word": "whole",
+      "start": 32.765,
+      "end": 33.066,
+      "score": 0.61
+    },
+    {
+      "word": "world",
+      "start": 33.126,
+      "end": 33.406,
+      "score": 0.764
+    },
+    {
+      "word": "wakes",
+      "start": 33.446,
+      "end": 33.686,
+      "score": 0.83
+    },
+    {
+      "word": "up",
+      "start": 33.826,
+      "end": 33.886,
+      "score": 0.998
+    },
+    {
+      "word": "and",
+      "start": 34.147,
+      "end": 34.227,
+      "score": 0.892
+    },
+    {
+      "word": "the",
+      "start": 34.267,
+      "end": 34.327,
+      "score": 1.0
+    },
+    {
+      "word": "clock",
+      "start": 34.387,
+      "end": 34.667,
+      "score": 0.87
+    },
+    {
+      "word": "strikes.",
+      "start": 34.727,
+      "end": 35.108,
+      "score": 0.872
+    }
+  ]
+}
