@@ -1,5 +1,6 @@
 // Entry point for the vertical Shorts (made at 1080×1920, rendered at 2× for 4K, 60 fps).
 import {Composition, registerRoot, Still} from 'remotion';
+import {LATER_SECONDS, LaterCover, LaterShort} from './later';
 import {PHONE_SECONDS, PhoneCover, PhoneShort} from './phone';
 import {SORRY_SECONDS, SorryCover, SorryShort} from './sorry';
 import {LIE_SECONDS, LieCover, LieShort} from './lie';
@@ -17,5 +18,7 @@ registerRoot(() => (
     <Still id="ShortSorryCover" component={SorryCover} width={1080} height={1920} />
     <Composition id="ShortPhone" component={PhoneShort} defaultProps={{voice: 'voiceover-phone-short.mp3'}} durationInFrames={Math.round(PHONE_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortPhoneCover" component={PhoneCover} width={1080} height={1920} />
+    <Composition id="ShortLater" component={LaterShort} defaultProps={{voice: 'voiceover-later-short.mp3'}} durationInFrames={Math.round(LATER_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortLaterCover" component={LaterCover} width={1080} height={1920} />
   </>
 ));

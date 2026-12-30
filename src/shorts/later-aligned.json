@@ -1,0 +1,747 @@
+{
+ "duration": 33.8024375,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.423,
+   "end": 0.604
+  },
+  {
+   "word": "said",
+   "para": 0,
+   "sent": 0,
+   "start": 0.624,
+   "end": 0.806
+  },
+  {
+   "word": "\"later\",",
+   "para": 0,
+   "sent": 0,
+   "start": 0.826,
+   "end": 1.33
+  },
+  {
+   "word": "and",
+   "para": 0,
+   "sent": 0,
+   "start": 1.753,
+   "end": 1.853
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 0,
+   "start": 1.873,
+   "end": 1.934
+  },
+  {
+   "word": "never",
+   "para": 0,
+   "sent": 0,
+   "start": 2.115,
+   "end": 2.357
+  },
+  {
+   "word": "happened.",
+   "para": 0,
+   "sent": 0,
+   "start": 2.438,
+   "end": 2.881
+  },
+  {
+   "word": "Now",
+   "para": 1,
+   "sent": 1,
+   "start": 3.383,
+   "end": 3.564
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 1,
+   "start": 3.624,
+   "end": 3.664
+  },
+  {
+   "word": "works",
+   "para": 1,
+   "sent": 1,
+   "start": 3.724,
+   "end": 3.985
+  },
+  {
+   "word": "every",
+   "para": 1,
+   "sent": 1,
+   "start": 4.286,
+   "end": 4.527
+  },
+  {
+   "word": "time.",
+   "para": 1,
+   "sent": 1,
+   "start": 4.567,
+   "end": 4.868
+  },
+  {
+   "word": "Homework?",
+   "para": 1,
+   "sent": 2,
+   "start": 5.31,
+   "end": 5.711
+  },
+  {
+   "word": "\"Later.\"",
+   "para": 1,
+   "sent": 3,
+   "start": 5.731,
+   "end": 6.554
+  },
+  {
+   "word": "Gone.",
+   "para": 1,
+   "sent": 4,
+   "start": 7.015,
+   "end": 7.397
+  },
+  {
+   "word": "The",
+   "para": 1,
+   "sent": 5,
+   "start": 7.818,
+   "end": 7.898
+  },
+  {
+   "word": "dentist?",
+   "para": 1,
+   "sent": 5,
+   "start": 7.938,
+   "end": 8.38
+  },
+  {
+   "word": "\"Later.\"",
+   "para": 1,
+   "sent": 6,
+   "start": 8.4,
+   "end": 9.203
+  },
+  {
+   "word": "Gone.",
+   "para": 1,
+   "sent": 7,
+   "start": 9.624,
+   "end": 10.025
+  },
+  {
+   "word": "So",
+   "para": 2,
+   "sent": 8,
+   "start": 10.448,
+   "end": 10.55
+  },
+  {
+   "word": "you",
+   "para": 2,
+   "sent": 8,
+   "start": 10.59,
+   "end": 10.711
+  },
+  {
+   "word": "say",
+   "para": 2,
+   "sent": 8,
+   "start": 10.752,
+   "end": 10.893
+  },
+  {
+   "word": "it",
+   "para": 2,
+   "sent": 8,
+   "start": 10.934,
+   "end": 10.974
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "sent": 8,
+   "start": 11.015,
+   "end": 11.096
+  },
+  {
+   "word": "everything.",
+   "para": 2,
+   "sent": 8,
+   "start": 11.359,
+   "end": 11.864
+  },
+  {
+   "word": "Then",
+   "para": 3,
+   "sent": 9,
+   "start": 12.348,
+   "end": 12.468
+  },
+  {
+   "word": "your",
+   "para": 3,
+   "sent": 9,
+   "start": 12.488,
+   "end": 12.608
+  },
+  {
+   "word": "mom",
+   "para": 3,
+   "sent": 9,
+   "start": 12.649,
+   "end": 12.889
+  },
+  {
+   "word": "calls.",
+   "para": 3,
+   "sent": 9,
+   "start": 12.929,
+   "end": 13.21
+  },
+  {
+   "word": "\"Can",
+   "para": 3,
+   "sent": 10,
+   "start": 13.23,
+   "end": 13.892
+  },
+  {
+   "word": "we",
+   "para": 3,
+   "sent": 10,
+   "start": 13.912,
+   "end": 13.992
+  },
+  {
+   "word": "talk?\"",
+   "para": 3,
+   "sent": 10,
+   "start": 14.052,
+   "end": 14.373
+  },
+  {
+   "word": "But",
+   "para": 3,
+   "sent": 11,
+   "start": 14.835,
+   "end": 14.915
+  },
+  {
+   "word": "you're",
+   "para": 3,
+   "sent": 11,
+   "start": 14.935,
+   "end": 15.115
+  },
+  {
+   "word": "busy.",
+   "para": 3,
+   "sent": 11,
+   "start": 15.156,
+   "end": 15.456
+  },
+  {
+   "word": "\"Later.\"",
+   "para": 3,
+   "sent": 12,
+   "start": 15.476,
+   "end": 16.279
+  },
+  {
+   "word": "And",
+   "para": 4,
+   "sent": 13,
+   "start": 16.861,
+   "end": 16.961
+  },
+  {
+   "word": "that",
+   "para": 4,
+   "sent": 13,
+   "start": 16.981,
+   "end": 17.142
+  },
+  {
+   "word": "talk",
+   "para": 4,
+   "sent": 13,
+   "start": 17.203,
+   "end": 17.524
+  },
+  {
+   "word": "never",
+   "para": 4,
+   "sent": 13,
+   "start": 17.826,
+   "end": 18.067
+  },
+  {
+   "word": "happens.",
+   "para": 4,
+   "sent": 13,
+   "start": 18.127,
+   "end": 18.549
+  },
+  {
+   "word": "Because",
+   "para": 4,
+   "sent": 14,
+   "start": 18.971,
+   "end": 19.192
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "sent": 14,
+   "start": 19.212,
+   "end": 19.293
+  },
+  {
+   "word": "next",
+   "para": 4,
+   "sent": 14,
+   "start": 19.393,
+   "end": 19.614
+  },
+  {
+   "word": "call",
+   "para": 4,
+   "sent": 14,
+   "start": 19.655,
+   "end": 19.936
+  },
+  {
+   "word": "is",
+   "para": 4,
+   "sent": 14,
+   "start": 20.016,
+   "end": 20.077
+  },
+  {
+   "word": "from",
+   "para": 4,
+   "sent": 14,
+   "start": 20.117,
+   "end": 20.238
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "sent": 14,
+   "start": 20.258,
+   "end": 20.338
+  },
+  {
+   "word": "hospital.",
+   "para": 4,
+   "sent": 14,
+   "start": 20.418,
+   "end": 20.881
+  },
+  {
+   "word": "You",
+   "para": 5,
+   "sent": 15,
+   "start": 21.383,
+   "end": 21.564
+  },
+  {
+   "word": "run",
+   "para": 5,
+   "sent": 15,
+   "start": 21.624,
+   "end": 21.805
+  },
+  {
+   "word": "to",
+   "para": 5,
+   "sent": 15,
+   "start": 21.846,
+   "end": 21.926
+  },
+  {
+   "word": "her",
+   "para": 5,
+   "sent": 15,
+   "start": 21.966,
+   "end": 22.067
+  },
+  {
+   "word": "bed.",
+   "para": 5,
+   "sent": 15,
+   "start": 22.107,
+   "end": 22.348
+  },
+  {
+   "word": "She",
+   "para": 5,
+   "sent": 16,
+   "start": 22.73,
+   "end": 22.851
+  },
+  {
+   "word": "tries",
+   "para": 5,
+   "sent": 16,
+   "start": 22.891,
+   "end": 23.152
+  },
+  {
+   "word": "to",
+   "para": 5,
+   "sent": 16,
+   "start": 23.192,
+   "end": 23.273
+  },
+  {
+   "word": "speak,",
+   "para": 5,
+   "sent": 16,
+   "start": 23.333,
+   "end": 23.635
+  },
+  {
+   "word": "but",
+   "para": 5,
+   "sent": 16,
+   "start": 23.876,
+   "end": 23.997
+  },
+  {
+   "word": "no",
+   "para": 5,
+   "sent": 16,
+   "start": 24.137,
+   "end": 24.318
+  },
+  {
+   "word": "sound",
+   "para": 5,
+   "sent": 16,
+   "start": 24.399,
+   "end": 24.66
+  },
+  {
+   "word": "comes",
+   "para": 5,
+   "sent": 16,
+   "start": 24.72,
+   "end": 24.921
+  },
+  {
+   "word": "out.",
+   "para": 5,
+   "sent": 16,
+   "start": 25.042,
+   "end": 25.142
+  },
+  {
+   "word": "Then",
+   "para": 6,
+   "sent": 17,
+   "start": 25.746,
+   "end": 25.886
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "sent": 17,
+   "start": 25.907,
+   "end": 26.007
+  },
+  {
+   "word": "doctor",
+   "para": 6,
+   "sent": 17,
+   "start": 26.047,
+   "end": 26.369
+  },
+  {
+   "word": "walks",
+   "para": 6,
+   "sent": 17,
+   "start": 26.409,
+   "end": 26.651
+  },
+  {
+   "word": "in.",
+   "para": 6,
+   "sent": 17,
+   "start": 26.751,
+   "end": 26.852
+  },
+  {
+   "word": "\"It's",
+   "para": 6,
+   "sent": 18,
+   "start": 26.872,
+   "end": 27.656
+  },
+  {
+   "word": "time",
+   "para": 6,
+   "sent": 18,
+   "start": 27.696,
+   "end": 27.898
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "sent": 18,
+   "start": 27.918,
+   "end": 27.978
+  },
+  {
+   "word": "say",
+   "para": 6,
+   "sent": 18,
+   "start": 28.018,
+   "end": 28.159
+  },
+  {
+   "word": "goodbye.\"",
+   "para": 6,
+   "sent": 18,
+   "start": 28.179,
+   "end": 28.601
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 19,
+   "start": 29.345,
+   "end": 29.505
+  },
+  {
+   "word": "hold",
+   "para": 7,
+   "sent": 19,
+   "start": 29.545,
+   "end": 29.726
+  },
+  {
+   "word": "her",
+   "para": 7,
+   "sent": 19,
+   "start": 29.766,
+   "end": 29.866
+  },
+  {
+   "word": "hand.",
+   "para": 7,
+   "sent": 19,
+   "start": 29.907,
+   "end": 30.188
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 20,
+   "start": 30.689,
+   "end": 30.83
+  },
+  {
+   "word": "look",
+   "para": 7,
+   "sent": 20,
+   "start": 30.85,
+   "end": 31.01
+  },
+  {
+   "word": "at",
+   "para": 7,
+   "sent": 20,
+   "start": 31.05,
+   "end": 31.091
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "sent": 20,
+   "start": 31.131,
+   "end": 31.211
+  },
+  {
+   "word": "doctor.",
+   "para": 7,
+   "sent": 20,
+   "start": 31.251,
+   "end": 31.632
+  },
+  {
+   "word": "And",
+   "para": 7,
+   "sent": 21,
+   "start": 32.074,
+   "end": 32.174
+  },
+  {
+   "word": "you",
+   "para": 7,
+   "sent": 21,
+   "start": 32.194,
+   "end": 32.315
+  },
+  {
+   "word": "say,",
+   "para": 7,
+   "sent": 21,
+   "start": 32.375,
+   "end": 32.596
+  },
+  {
+   "word": "\"Later.\"",
+   "para": 8,
+   "sent": 22,
+   "start": 33.219,
+   "end": 33.541
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You said \"later\", and it never happened.",
+   "para": 0,
+   "start": 0.423,
+   "end": 2.881
+  },
+  {
+   "text": "Now it works every time.",
+   "para": 1,
+   "start": 3.383,
+   "end": 4.868
+  },
+  {
+   "text": "Homework?",
+   "para": 1,
+   "start": 5.31,
+   "end": 5.711
+  },
+  {
+   "text": "\"Later.\"",
+   "para": 1,
+   "start": 5.731,
+   "end": 6.554
+  },
+  {
+   "text": "Gone.",
+   "para": 1,
+   "start": 7.015,
+   "end": 7.397
+  },
+  {
+   "text": "The dentist?",
+   "para": 1,
+   "start": 7.818,
+   "end": 8.38
+  },
+  {
+   "text": "\"Later.\"",
+   "para": 1,
+   "start": 8.4,
+   "end": 9.203
+  },
+  {
+   "text": "Gone.",
+   "para": 1,
+   "start": 9.624,
+   "end": 10.025
+  },
+  {
+   "text": "So you say it to everything.",
+   "para": 2,
+   "start": 10.448,
+   "end": 11.864
+  },
+  {
+   "text": "Then your mom calls.",
+   "para": 3,
+   "start": 12.348,
+   "end": 13.21
+  },
+  {
+   "text": "\"Can we talk?\"",
+   "para": 3,
+   "start": 13.23,
+   "end": 14.373
+  },
+  {
+   "text": "But you're busy.",
+   "para": 3,
+   "start": 14.835,
+   "end": 15.456
+  },
+  {
+   "text": "\"Later.\"",
+   "para": 3,
+   "start": 15.476,
+   "end": 16.279
+  },
+  {
+   "text": "And that talk never happens.",
+   "para": 4,
+   "start": 16.861,
+   "end": 18.549
+  },
+  {
+   "text": "Because the next call is from the hospital.",
+   "para": 4,
+   "start": 18.971,
+   "end": 20.881
+  },
+  {
+   "text": "You run to her bed.",
+   "para": 5,
+   "start": 21.383,
+   "end": 22.348
+  },
+  {
+   "text": "She tries to speak, but no sound comes out.",
+   "para": 5,
+   "start": 22.73,
+   "end": 25.142
+  },
+  {
+   "text": "Then the doctor walks in.",
+   "para": 6,
+   "start": 25.746,
+   "end": 26.852
+  },
+  {
+   "text": "\"It's time to say goodbye.\"",
+   "para": 6,
+   "start": 26.872,
+   "end": 28.601
+  },
+  {
+   "text": "You hold her hand.",
+   "para": 7,
+   "start": 29.345,
+   "end": 30.188
+  },
+  {
+   "text": "You look at the doctor.",
+   "para": 7,
+   "start": 30.689,
+   "end": 31.632
+  },
+  {
+   "text": "And you say,",
+   "para": 7,
+   "start": 32.074,
+   "end": 32.596
+  },
+  {
+   "text": "\"Later.\"",
+   "para": 8,
+   "start": 33.219,
+   "end": 33.541
+  }
+ ]
+}

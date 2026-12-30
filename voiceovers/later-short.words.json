@@ -1,0 +1,623 @@
+{
+  "text": "You said later, and it never happened. Now it works every time. Homework? Later. Gone. The dentist? Later. Gone. So you say it to everything. Then your mom calls. Can we talk? But you're busy. Later. And that talk never happens. Because the next call is from the hospital. You run to her bed. She tries to speak, but no sound comes out. Then the doctor walks in. It's time to say goodbye. You hold her hand, you look at the doctor, and you say, later.",
+  "segments": [
+    {
+      "start": 0.431,
+      "end": 2.852,
+      "text": "You said later, and it never happened."
+    },
+    {
+      "start": 3.393,
+      "end": 4.853,
+      "text": "Now it works every time."
+    },
+    {
+      "start": 5.314,
+      "end": 5.714,
+      "text": "Homework?"
+    },
+    {
+      "start": 6.194,
+      "end": 6.534,
+      "text": "Later."
+    },
+    {
+      "start": 7.015,
+      "end": 7.375,
+      "text": "Gone."
+    },
+    {
+      "start": 7.795,
+      "end": 8.395,
+      "text": "The dentist?"
+    },
+    {
+      "start": 8.815,
+      "end": 9.176,
+      "text": "Later."
+    },
+    {
+      "start": 9.596,
+      "end": 9.996,
+      "text": "Gone."
+    },
+    {
+      "start": 10.456,
+      "end": 11.857,
+      "text": "So you say it to everything."
+    },
+    {
+      "start": 12.357,
+      "end": 13.238,
+      "text": "Then your mom calls."
+    },
+    {
+      "start": 13.738,
+      "end": 14.358,
+      "text": "Can we talk?"
+    },
+    {
+      "start": 14.818,
+      "end": 15.459,
+      "text": "But you're busy."
+    },
+    {
+      "start": 15.939,
+      "end": 16.279,
+      "text": "Later."
+    },
+    {
+      "start": 16.88,
+      "end": 18.54,
+      "text": "And that talk never happens."
+    },
+    {
+      "start": 18.981,
+      "end": 20.882,
+      "text": "Because the next call is from the hospital."
+    },
+    {
+      "start": 21.402,
+      "end": 22.362,
+      "text": "You run to her bed."
+    },
+    {
+      "start": 22.723,
+      "end": 25.144,
+      "text": "She tries to speak, but no sound comes out."
+    },
+    {
+      "start": 25.744,
+      "end": 26.871,
+      "text": "Then the doctor walks in."
+    },
+    {
+      "start": 27.515,
+      "end": 28.601,
+      "text": "It's time to say goodbye."
+    },
+    {
+      "start": 29.366,
+      "end": 33.57,
+      "text": "You hold her hand, you look at the doctor, and you say, later."
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.431,
+      "end": 0.591,
+      "score": 0.599
+    },
+    {
+      "word": "said",
+      "start": 0.611,
+      "end": 0.811,
+      "score": 0.351
+    },
+    {
+      "word": "later,",
+      "start": 0.951,
+      "end": 1.332,
+      "score": 0.818
+    },
+    {
+      "word": "and",
+      "start": 1.732,
+      "end": 1.832,
+      "score": 0.916
+    },
+    {
+      "word": "it",
+      "start": 1.872,
+      "end": 1.932,
+      "score": 0.744
+    },
+    {
+      "word": "never",
+      "start": 2.092,
+      "end": 2.372,
+      "score": 0.783
+    },
+    {
+      "word": "happened.",
+      "start": 2.432,
+      "end": 2.852,
+      "score": 0.841
+    },
+    {
+      "word": "Now",
+      "start": 3.393,
+      "end": 3.573,
+      "score": 0.797
+    },
+    {
+      "word": "it",
+      "start": 3.613,
+      "end": 3.673,
+      "score": 0.748
+    },
+    {
+      "word": "works",
+      "start": 3.713,
+      "end": 3.973,
+      "score": 0.799
+    },
+    {
+      "word": "every",
+      "start": 4.293,
+      "end": 4.533,
+      "score": 0.894
+    },
+    {
+      "word": "time.",
+      "start": 4.573,
+      "end": 4.853,
+      "score": 0.9
+    },
+    {
+      "word": "Homework?",
+      "start": 5.314,
+      "end": 5.714,
+      "score": 0.903
+    },
+    {
+      "word": "Later.",
+      "start": 6.194,
+      "end": 6.534,
+      "score": 0.859
+    },
+    {
+      "word": "Gone.",
+      "start": 7.015,
+      "end": 7.375,
+      "score": 0.843
+    },
+    {
+      "word": "The",
+      "start": 7.795,
+      "end": 7.895,
+      "score": 0.833
+    },
+    {
+      "word": "dentist?",
+      "start": 7.935,
+      "end": 8.395,
+      "score": 0.925
+    },
+    {
+      "word": "Later.",
+      "start": 8.815,
+      "end": 9.176,
+      "score": 0.77
+    },
+    {
+      "word": "Gone.",
+      "start": 9.596,
+      "end": 9.996,
+      "score": 0.813
+    },
+    {
+      "word": "So",
+      "start": 10.456,
+      "end": 10.536,
+      "score": 0.994
+    },
+    {
+      "word": "you",
+      "start": 10.576,
+      "end": 10.716,
+      "score": 0.76
+    },
+    {
+      "word": "say",
+      "start": 10.756,
+      "end": 10.877,
+      "score": 0.9
+    },
+    {
+      "word": "it",
+      "start": 10.917,
+      "end": 10.997,
+      "score": 0.742
+    },
+    {
+      "word": "to",
+      "start": 11.017,
+      "end": 11.077,
+      "score": 0.684
+    },
+    {
+      "word": "everything.",
+      "start": 11.357,
+      "end": 11.857,
+      "score": 0.925
+    },
+    {
+      "word": "Then",
+      "start": 12.357,
+      "end": 12.457,
+      "score": 0.998
+    },
+    {
+      "word": "your",
+      "start": 12.497,
+      "end": 12.617,
+      "score": 0.764
+    },
+    {
+      "word": "mom",
+      "start": 12.657,
+      "end": 12.898,
+      "score": 0.968
+    },
+    {
+      "word": "calls.",
+      "start": 12.938,
+      "end": 13.238,
+      "score": 0.797
+    },
+    {
+      "word": "Can",
+      "start": 13.738,
+      "end": 13.878,
+      "score": 0.939
+    },
+    {
+      "word": "we",
+      "start": 13.918,
+      "end": 13.998,
+      "score": 0.92
+    },
+    {
+      "word": "talk?",
+      "start": 14.038,
+      "end": 14.358,
+      "score": 0.89
+    },
+    {
+      "word": "But",
+      "start": 14.818,
+      "end": 14.919,
+      "score": 0.83
+    },
+    {
+      "word": "you're",
+      "start": 14.939,
+      "end": 15.119,
+      "score": 0.836
+    },
+    {
+      "word": "busy.",
+      "start": 15.159,
+      "end": 15.459,
+      "score": 0.963
+    },
+    {
+      "word": "Later.",
+      "start": 15.939,
+      "end": 16.279,
+      "score": 0.812
+    },
+    {
+      "word": "And",
+      "start": 16.88,
+      "end": 16.96,
+      "score": 0.943
+    },
+    {
+      "word": "that",
+      "start": 17.0,
+      "end": 17.14,
+      "score": 0.874
+    },
+    {
+      "word": "talk",
+      "start": 17.22,
+      "end": 17.52,
+      "score": 0.912
+    },
+    {
+      "word": "never",
+      "start": 17.84,
+      "end": 18.08,
+      "score": 0.808
+    },
+    {
+      "word": "happens.",
+      "start": 18.14,
+      "end": 18.54,
+      "score": 0.915
+    },
+    {
+      "word": "Because",
+      "start": 18.981,
+      "end": 19.181,
+      "score": 0.857
+    },
+    {
+      "word": "the",
+      "start": 19.201,
+      "end": 19.301,
+      "score": 0.692
+    },
+    {
+      "word": "next",
+      "start": 19.381,
+      "end": 19.601,
+      "score": 0.879
+    },
+    {
+      "word": "call",
+      "start": 19.661,
+      "end": 19.941,
+      "score": 0.796
+    },
+    {
+      "word": "is",
+      "start": 20.021,
+      "end": 20.081,
+      "score": 0.778
+    },
+    {
+      "word": "from",
+      "start": 20.101,
+      "end": 20.221,
+      "score": 0.834
+    },
+    {
+      "word": "the",
+      "start": 20.261,
+      "end": 20.341,
+      "score": 0.833
+    },
+    {
+      "word": "hospital.",
+      "start": 20.421,
+      "end": 20.882,
+      "score": 0.845
+    },
+    {
+      "word": "You",
+      "start": 21.402,
+      "end": 21.582,
+      "score": 0.777
+    },
+    {
+      "word": "run",
+      "start": 21.642,
+      "end": 21.822,
+      "score": 0.826
+    },
+    {
+      "word": "to",
+      "start": 21.862,
+      "end": 21.942,
+      "score": 0.752
+    },
+    {
+      "word": "her",
+      "start": 21.982,
+      "end": 22.082,
+      "score": 0.711
+    },
+    {
+      "word": "bed.",
+      "start": 22.122,
+      "end": 22.362,
+      "score": 0.852
+    },
+    {
+      "word": "She",
+      "start": 22.723,
+      "end": 22.843,
+      "score": 0.801
+    },
+    {
+      "word": "tries",
+      "start": 22.903,
+      "end": 23.143,
+      "score": 0.807
+    },
+    {
+      "word": "to",
+      "start": 23.203,
+      "end": 23.283,
+      "score": 0.768
+    },
+    {
+      "word": "speak,",
+      "start": 23.343,
+      "end": 23.643,
+      "score": 0.884
+    },
+    {
+      "word": "but",
+      "start": 23.883,
+      "end": 23.983,
+      "score": 0.841
+    },
+    {
+      "word": "no",
+      "start": 24.143,
+      "end": 24.323,
+      "score": 0.775
+    },
+    {
+      "word": "sound",
+      "start": 24.383,
+      "end": 24.663,
+      "score": 0.655
+    },
+    {
+      "word": "comes",
+      "start": 24.704,
+      "end": 24.904,
+      "score": 0.823
+    },
+    {
+      "word": "out.",
+      "start": 25.024,
+      "end": 25.144,
+      "score": 0.986
+    },
+    {
+      "word": "Then",
+      "start": 25.744,
+      "end": 25.885,
+      "score": 0.814
+    },
+    {
+      "word": "the",
+      "start": 25.905,
+      "end": 26.006,
+      "score": 0.666
+    },
+    {
+      "word": "doctor",
+      "start": 26.046,
+      "end": 26.368,
+      "score": 0.871
+    },
+    {
+      "word": "walks",
+      "start": 26.408,
+      "end": 26.65,
+      "score": 0.867
+    },
+    {
+      "word": "in.",
+      "start": 26.75,
+      "end": 26.871,
+      "score": 0.844
+    },
+    {
+      "word": "It's",
+      "start": 27.515,
+      "end": 27.656,
+      "score": 0.736
+    },
+    {
+      "word": "time",
+      "start": 27.696,
+      "end": 27.877,
+      "score": 0.83
+    },
+    {
+      "word": "to",
+      "start": 27.917,
+      "end": 27.978,
+      "score": 0.784
+    },
+    {
+      "word": "say",
+      "start": 28.038,
+      "end": 28.159,
+      "score": 0.607
+    },
+    {
+      "word": "goodbye.",
+      "start": 28.179,
+      "end": 28.601,
+      "score": 0.682
+    },
+    {
+      "word": "You",
+      "start": 29.366,
+      "end": 29.527,
+      "score": 0.9
+    },
+    {
+      "word": "hold",
+      "start": 29.567,
+      "end": 29.748,
+      "score": 0.796
+    },
+    {
+      "word": "her",
+      "start": 29.788,
+      "end": 29.889,
+      "score": 0.702
+    },
+    {
+      "word": "hand,",
+      "start": 29.929,
+      "end": 30.211,
+      "score": 0.881
+    },
+    {
+      "word": "you",
+      "start": 30.714,
+      "end": 30.855,
+      "score": 0.988
+    },
+    {
+      "word": "look",
+      "start": 30.895,
+      "end": 31.036,
+      "score": 0.984
+    },
+    {
+      "word": "at",
+      "start": 31.076,
+      "end": 31.116,
+      "score": 0.998
+    },
+    {
+      "word": "the",
+      "start": 31.156,
+      "end": 31.237,
+      "score": 0.833
+    },
+    {
+      "word": "doctor,",
+      "start": 31.277,
+      "end": 31.659,
+      "score": 0.829
+    },
+    {
+      "word": "and",
+      "start": 32.102,
+      "end": 32.202,
+      "score": 0.717
+    },
+    {
+      "word": "you",
+      "start": 32.223,
+      "end": 32.363,
+      "score": 0.911
+    },
+    {
+      "word": "say,",
+      "start": 32.404,
+      "end": 32.685,
+      "score": 0.861
+    },
+    {
+      "word": "later.",
+      "start": 33.269,
+      "end": 33.57,
+      "score": 0.923
+    }
+  ]
+}
