@@ -60,7 +60,6 @@ const Me: React.FC<{t: number; f: Face; x?: number; y?: number; s?: number; tilt
 const A1: Shot = (p) => {const {t, u} = p; const a = 0.52; const pre = u < a - 0.14; return <Tall light={['#ff9a7a', '#ffe8d0']}><Rays t={t} a="#5a1838" b="#a83a4e" /><Glow id="a1" x={180} y={280} r={330} c={GOLD} o={0.55} /><g transform={`translate(0 ${hit(u, [a]) * 7})`}><Homework x={180} y={236} r={-4} s={1.22} /><Me t={t} x={176} y={530} s={3.6} f={{wide: 1, mouth: u > 0.05 && u < 1 && Math.floor(u * 9) % 2 === 0 ? 'open' : 'small', look: 0, brow: 0.6}} />
   {pre ? <g transform={`translate(${180 + sin(u * 50) * 2} ${250 + sin(u * 41) * 2}) rotate(-9) scale(${1.24 + 0.4 * ease(u, 0, a - 0.14, 0, 1)})`}><rect x={-142} y={-46} width={284} height={92} rx={12} fill="#05030f" opacity={0.4} transform="translate(12 26)" /><rect x={-142} y={-46} width={284} height={92} rx={12} fill="#fff4e4" stroke={INK} strokeWidth={5} /><rect x={-132} y={-36} width={264} height={72} rx={7} fill="none" stroke={RED} strokeWidth={6} /><text {...PF} y={20} textAnchor="middle" fontSize={43} fill={RED}>LATER</text></g> : <g transform={`translate(180 250) rotate(-9) scale(${1.64 - 0.5 * ease(u, a - 0.14, a, 0, 1, inn) + 0.08 * hit(u, [a], 40, 9)})`}><rect x={-142} y={-46} width={284} height={92} rx={12} fill="#fff4e4" stroke={INK} strokeWidth={5} /><rect x={-132} y={-36} width={264} height={72} rx={7} fill="none" stroke={RED} strokeWidth={6} /><text {...PF} y={20} textAnchor="middle" fontSize={43} fill={RED}>LATER</text></g>}<Bang u={u} at={a} y={250} r={170} /></g></Tall>;};
 const A2: Shot = (p) => {const {t, u} = p; return <Tall light={DAY} ui={<>{u > 0.4 && <Word y={82} s={36 * pop(u, 0.4)}>NEVER</Word>}{u > 0.7 && <Word y={128} s={33 * pop(u, 0.7)} c={GOLD}>HAPPENED</Word>}</>}><Cam p={p} a={1} b={1.12} y={360}><Flat t={t} /><Glow id="a2" x={180} y={290} r={260} c={GOLD} o={0.6} /><Me t={t} x={176} y={530} s={3.6} f={{wide: 1, mouth: u > 0.7 ? 'open' : 'small', look: 0, brow: 0.8}} /><Crumble id="a2c" k={ease(u, 0, 1.35, 0.02, 1.5, lin)} box={[40, 130, 280, 300]} c={PAPER}><Homework x={180} y={276} r={-4} s={0.95} /><Stamp u={9} at={0} y={286} s={0.82} /></Crumble></Cam></Tall>;};
-const A3: Shot = (p) => {const {t, u} = p; const T = [0.1, 0.46, 0.92, 1.24]; return <Tall light={['#ff9a7a', '#ffe8d0']} ui={<Word y={84} s={27}>EVERY TIME</Word>}><g transform={`translate(0 ${hit(u, T) * 4})`}><Rays t={t} a="#3a1a6a" b="#8a3a9a" /><Glow id="a3" x={180} y={390} r={300} c={GOLD} o={0.6} /><Me t={t} y={410} s={4.4} f={{mouth: 'laugh', brow: 0.6, wide: 0.4, look: sin(u * 4)}} tilt={sin(u * 6) * 5} />{[[88, 160, -14], [276, 206, 11], [84, 500, 9], [272, 540, -10]].map(([x, y, r], i) => <Stamp key={i} u={u} at={T[i]} x={x} y={y} r={r} s={0.52} big={4} />)}</g></Tall>;};
 const B1: Shot = (p) => {const {t, u} = p; return <Tall light={DAY} ui={<Word y={96} s={30}>HOMEWORK?</Word>}><Cam p={p} a={1} b={1.12} y={400}><Flat t={t} /><Me t={t} x={52} y={430} s={2.9} f={{mouth: 'sad', wide: 0.8, brow: 0.8, look: 0.9}} /><Desk /><g transform="translate(46 0)"><Books u={u + 1} /></g></Cam></Tall>;};
 const B2: Shot = (p) => {const {t, u} = p; const a = 0.14; const g = 0.92; return <Tall light={DAY} ui={u > g ? <Word y={96} s={46 * pop(u, g)} c={GOLD}>GONE</Word> : null}><g transform={`translate(0 ${hit(u, [a]) * 6})`}><Cam p={p} a={1.05} b={1.14} y={400}><Flat t={t} /><Me t={t} x={70} y={418} s={3.2} f={{mouth: u > g ? 'laugh' : 'smile', wide: 0.5, brow: 0.5, look: 0.9}} /><Desk /><Crumble id="b2c" k={ease(u, g - 0.06, g + 0.75, 0, 1.4, lin)} box={[86, 226, 290, 280]} c={['#d9574a', '#4f7fb0', '#e0a83a', '#5a9a6a', '#fff4e4']}><g transform="translate(46 0)"><Books u={0} /></g><Stamp u={u} at={a} x={248} y={400} s={0.76} /></Crumble><Bang u={u} at={a} x={248} y={400} /></Cam></g></Tall>;};
 const C1: Shot = (p) => {const {t, u} = p; return <Tall light={COLD} ui={<Word y={92} s={34}>DENTIST?</Word>}><Cam p={p} a={1} b={1.18} y={350}><Clinic /><Dentist t={t} u={u} /></Cam></Tall>;};
@@ -96,13 +95,13 @@ const I4: Shot = (p) => {const {t, u} = p; const a = 0.14; const k = ease(u, 0.4
 
 type Fx = [number, string, number, number?];
 const L = 0.32; // silence cut from the start of the recording
+const C = 1.98; // "Now it works every time." (3.22-5.20) is cut: viewers left at that kind of line in earlier Shorts
 const SLAM = (a: number, v = 0.5): Fx => [a, 'impact-wood-medium-000', v, 0.9];
 const DUST = (a: number): Fx => [a, 'whoosh-soft.wav', 0.5, 1.15];
 /** Cut time in seconds of the original recording (about 0.08 s before the word). Sound times count from the cut. */
 export const ROWS: [number, Shot, Fx[]?][] = ([
   [0.32, A1, [SLAM(0.52)]],
   [1.68, A2, [DUST(0.05)]],
-  [3.3, A3, [0.1, 0.46, 0.92, 1.24].map((a, i) => [a, 'impact-wood-light-002', 0.45, 1 + i * 0.07] as Fx)],
   [5.2, B1, [[0, 'book-close', 0.5]]],
   [5.98, B2, [SLAM(0.14), DUST(0.92)]],
   [7.72, C1, [[0, 'phaser-down-2', 0.2, 1.4]]],
@@ -126,8 +125,8 @@ export const ROWS: [number, Shot, Fx[]?][] = ([
   [30.63, I2],
   [31.99, I3, [[0.1, 'heartbeat.wav', 0.8]]],
   [33.0, I4, [SLAM(0.14, 0.55), DUST(0.45)]],
-] as [number, Shot, Fx[]?][]).map(([a, c, f]) => [a - L, c, f]);
-export const LATER_SECONDS = 33.8;
+] as [number, Shot, Fx[]?][]).map(([a, c, f]) => [a - L - (a > 3.2 ? C : 0), c, f]);
+export const LATER_SECONDS = 31.8;
 export const LaterShort: React.FC<{voice?: string}> = ({voice}) => {
   const {fps} = useVideoConfig(); const t = useCurrentFrame() / fps;
   let i = ROWS.length - 1; while (i > 0 && t < ROWS[i][0] - 1e-6) i--;
