@@ -1,6 +1,7 @@
 // Entry point for the vertical Shorts (made at 1080×1920, rendered at 2× for 4K, 60 fps).
 import {Composition, registerRoot, Still} from 'remotion';
 import {BLINK_SECONDS, BlinkCover, BlinkShort} from './blink';
+import {GROWL_SECONDS, GrowlCover, GrowlShort} from './growl';
 import {SNOOZE_SECONDS, SnoozeCover, SnoozeShort} from './snooze';
 import {YELL_SECONDS, YellCover, YellShort} from './yell';
 import {MIDNIGHT_SECONDS, MidnightCover, MidnightShort} from './midnight';
@@ -32,5 +33,7 @@ registerRoot(() => (
     <Still id="ShortSnoozeCover" component={SnoozeCover} width={1080} height={1920} />
     <Composition id="ShortBlink" component={BlinkShort} defaultProps={{voice: 'voiceover-blink-short.mp3'}} durationInFrames={Math.round(BLINK_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortBlinkCover" component={BlinkCover} width={1080} height={1920} />
+    <Composition id="ShortGrowl" component={GrowlShort} defaultProps={{voice: 'voiceover-growl-short.mp3'}} durationInFrames={Math.round(GROWL_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortGrowlCover" component={GrowlCover} width={1080} height={1920} />
   </>
 ));

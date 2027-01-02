@@ -1,0 +1,844 @@
+{
+ "duration": 38.71,
+ "words": [
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 0,
+   "start": 0.62,
+   "end": 0.8
+  },
+  {
+   "word": "stomach",
+   "para": 0,
+   "sent": 0,
+   "start": 0.86,
+   "end": 1.22
+  },
+  {
+   "word": "just",
+   "para": 0,
+   "sent": 0,
+   "start": 1.24,
+   "end": 1.42
+  },
+  {
+   "word": "growled.",
+   "para": 0,
+   "sent": 0,
+   "start": 1.46,
+   "end": 1.86
+  },
+  {
+   "word": "In",
+   "para": 0,
+   "sent": 1,
+   "start": 2.081,
+   "end": 2.141
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 1,
+   "start": 2.181,
+   "end": 2.261
+  },
+  {
+   "word": "middle",
+   "para": 0,
+   "sent": 1,
+   "start": 2.341,
+   "end": 2.641
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "sent": 1,
+   "start": 2.741,
+   "end": 2.801
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 1,
+   "start": 2.841,
+   "end": 2.881
+  },
+  {
+   "word": "silent",
+   "para": 0,
+   "sent": 1,
+   "start": 3.001,
+   "end": 3.361
+  },
+  {
+   "word": "exam.",
+   "para": 0,
+   "sent": 1,
+   "start": 3.421,
+   "end": 3.881
+  },
+  {
+   "word": "And",
+   "para": 0,
+   "sent": 2,
+   "start": 4.181,
+   "end": 4.281
+  },
+  {
+   "word": "every",
+   "para": 0,
+   "sent": 2,
+   "start": 4.361,
+   "end": 4.581
+  },
+  {
+   "word": "growl",
+   "para": 0,
+   "sent": 2,
+   "start": 4.641,
+   "end": 5.001
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 2,
+   "start": 5.081,
+   "end": 5.161
+  },
+  {
+   "word": "ten",
+   "para": 0,
+   "sent": 2,
+   "start": 5.301,
+   "end": 5.561
+  },
+  {
+   "word": "times",
+   "para": 0,
+   "sent": 2,
+   "start": 5.621,
+   "end": 5.882
+  },
+  {
+   "word": "louder",
+   "para": 0,
+   "sent": 2,
+   "start": 5.942,
+   "end": 6.182
+  },
+  {
+   "word": "than",
+   "para": 0,
+   "sent": 2,
+   "start": 6.222,
+   "end": 6.322
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 2,
+   "start": 6.362,
+   "end": 6.422
+  },
+  {
+   "word": "last.",
+   "para": 0,
+   "sent": 2,
+   "start": 6.482,
+   "end": 6.822
+  },
+  {
+   "word": "Growl",
+   "para": 0,
+   "sent": 3,
+   "start": 7.062,
+   "end": 7.422
+  },
+  {
+   "word": "two.",
+   "para": 0,
+   "sent": 3,
+   "start": 7.482,
+   "end": 7.702
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 4,
+   "start": 8.482,
+   "end": 8.582
+  },
+  {
+   "word": "whole",
+   "para": 0,
+   "sent": 4,
+   "start": 8.682,
+   "end": 8.922
+  },
+  {
+   "word": "class",
+   "para": 0,
+   "sent": 4,
+   "start": 8.982,
+   "end": 9.282
+  },
+  {
+   "word": "turns",
+   "para": 0,
+   "sent": 4,
+   "start": 9.342,
+   "end": 9.562
+  },
+  {
+   "word": "around.",
+   "para": 0,
+   "sent": 4,
+   "start": 9.602,
+   "end": 9.903
+  },
+  {
+   "word": "Growl",
+   "para": 0,
+   "sent": 5,
+   "start": 10.163,
+   "end": 10.523
+  },
+  {
+   "word": "three.",
+   "para": 0,
+   "sent": 5,
+   "start": 10.583,
+   "end": 10.883
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 6,
+   "start": 11.683,
+   "end": 11.803
+  },
+  {
+   "word": "windows",
+   "para": 0,
+   "sent": 6,
+   "start": 11.903,
+   "end": 12.323
+  },
+  {
+   "word": "crack!",
+   "para": 0,
+   "sent": 6,
+   "start": 12.423,
+   "end": 12.843
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 7,
+   "start": 13.103,
+   "end": 13.263
+  },
+  {
+   "word": "hug",
+   "para": 0,
+   "sent": 7,
+   "start": 13.323,
+   "end": 13.503
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 7,
+   "start": 13.543,
+   "end": 13.684
+  },
+  {
+   "word": "stomach.",
+   "para": 0,
+   "sent": 7,
+   "start": 13.704,
+   "end": 14.024
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 8,
+   "start": 14.284,
+   "end": 14.444
+  },
+  {
+   "word": "beg",
+   "para": 0,
+   "sent": 8,
+   "start": 14.544,
+   "end": 14.784
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 8,
+   "start": 14.824,
+   "end": 14.904
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "sent": 8,
+   "start": 14.924,
+   "end": 15.004
+  },
+  {
+   "word": "stop.",
+   "para": 0,
+   "sent": 8,
+   "start": 15.064,
+   "end": 15.404
+  },
+  {
+   "word": "Growl",
+   "para": 0,
+   "sent": 9,
+   "start": 15.604,
+   "end": 15.964
+  },
+  {
+   "word": "four.",
+   "para": 0,
+   "sent": 9,
+   "start": 16.024,
+   "end": 16.324
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 10,
+   "start": 17.164,
+   "end": 17.304
+  },
+  {
+   "word": "roof",
+   "para": 0,
+   "sent": 10,
+   "start": 17.404,
+   "end": 17.685
+  },
+  {
+   "word": "flies",
+   "para": 0,
+   "sent": 10,
+   "start": 17.725,
+   "end": 18.025
+  },
+  {
+   "word": "off!",
+   "para": 0,
+   "sent": 10,
+   "start": 18.165,
+   "end": 18.325
+  },
+  {
+   "word": "Growl",
+   "para": 0,
+   "sent": 11,
+   "start": 18.565,
+   "end": 18.925
+  },
+  {
+   "word": "five.",
+   "para": 0,
+   "sent": 11,
+   "start": 18.985,
+   "end": 19.345
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 12,
+   "start": 20.265,
+   "end": 20.385
+  },
+  {
+   "word": "news",
+   "para": 0,
+   "sent": 12,
+   "start": 20.425,
+   "end": 20.645
+  },
+  {
+   "word": "calls",
+   "para": 0,
+   "sent": 12,
+   "start": 20.705,
+   "end": 20.905
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 12,
+   "start": 20.945,
+   "end": 21.025
+  },
+  {
+   "word": "an",
+   "para": 0,
+   "sent": 12,
+   "start": 21.045,
+   "end": 21.105
+  },
+  {
+   "word": "earthquake.",
+   "para": 0,
+   "sent": 12,
+   "start": 21.185,
+   "end": 21.746
+  },
+  {
+   "word": "Then,",
+   "para": 0,
+   "sent": 13,
+   "start": 22.006,
+   "end": 22.246
+  },
+  {
+   "word": "silence.",
+   "para": 0,
+   "sent": 13,
+   "start": 22.646,
+   "end": 23.086
+  },
+  {
+   "word": "And",
+   "para": 0,
+   "sent": 14,
+   "start": 23.766,
+   "end": 23.866
+  },
+  {
+   "word": "something",
+   "para": 0,
+   "sent": 14,
+   "start": 23.966,
+   "end": 24.306
+  },
+  {
+   "word": "growls",
+   "para": 0,
+   "sent": 14,
+   "start": 24.366,
+   "end": 24.686
+  },
+  {
+   "word": "back.",
+   "para": 0,
+   "sent": 14,
+   "start": 24.746,
+   "end": 25.046
+  },
+  {
+   "word": "A",
+   "para": 0,
+   "sent": 15,
+   "start": 26.187,
+   "end": 26.227
+  },
+  {
+   "word": "giant",
+   "para": 0,
+   "sent": 15,
+   "start": 26.387,
+   "end": 26.747
+  },
+  {
+   "word": "monster",
+   "para": 0,
+   "sent": 15,
+   "start": 26.807,
+   "end": 27.167
+  },
+  {
+   "word": "climbs",
+   "para": 0,
+   "sent": 15,
+   "start": 27.247,
+   "end": 27.587
+  },
+  {
+   "word": "out",
+   "para": 0,
+   "sent": 15,
+   "start": 27.627,
+   "end": 27.707
+  },
+  {
+   "word": "of",
+   "para": 0,
+   "sent": 15,
+   "start": 27.747,
+   "end": 27.807
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 15,
+   "start": 27.827,
+   "end": 27.907
+  },
+  {
+   "word": "sea.",
+   "para": 0,
+   "sent": 15,
+   "start": 27.947,
+   "end": 28.187
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "sent": 16,
+   "start": 28.447,
+   "end": 28.507
+  },
+  {
+   "word": "walks",
+   "para": 0,
+   "sent": 16,
+   "start": 28.547,
+   "end": 28.767
+  },
+  {
+   "word": "straight",
+   "para": 0,
+   "sent": 16,
+   "start": 28.887,
+   "end": 29.168
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "sent": 16,
+   "start": 29.188,
+   "end": 29.248
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 16,
+   "start": 29.288,
+   "end": 29.428
+  },
+  {
+   "word": "school.",
+   "para": 0,
+   "sent": 16,
+   "start": 29.468,
+   "end": 29.768
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "sent": 17,
+   "start": 30.028,
+   "end": 30.088
+  },
+  {
+   "word": "leans",
+   "para": 0,
+   "sent": 17,
+   "start": 30.168,
+   "end": 30.428
+  },
+  {
+   "word": "down.",
+   "para": 0,
+   "sent": 17,
+   "start": 30.488,
+   "end": 30.748
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "sent": 18,
+   "start": 31.048,
+   "end": 31.128
+  },
+  {
+   "word": "opens",
+   "para": 0,
+   "sent": 18,
+   "start": 31.248,
+   "end": 31.488
+  },
+  {
+   "word": "its",
+   "para": 0,
+   "sent": 18,
+   "start": 31.548,
+   "end": 31.648
+  },
+  {
+   "word": "hand.",
+   "para": 0,
+   "sent": 18,
+   "start": 31.688,
+   "end": 32.008
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 19,
+   "start": 32.348,
+   "end": 32.488
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 19,
+   "start": 32.548,
+   "end": 32.588
+  },
+  {
+   "word": "sandwich.",
+   "para": 0,
+   "sent": 19,
+   "start": 32.688,
+   "end": 33.209
+  },
+  {
+   "word": "It",
+   "para": 0,
+   "sent": 20,
+   "start": 33.629,
+   "end": 33.709
+  },
+  {
+   "word": "thinks",
+   "para": 0,
+   "sent": 20,
+   "start": 33.749,
+   "end": 33.949
+  },
+  {
+   "word": "you're",
+   "para": 0,
+   "sent": 20,
+   "start": 33.989,
+   "end": 34.129
+  },
+  {
+   "word": "its",
+   "para": 0,
+   "sent": 20,
+   "start": 34.149,
+   "end": 34.269
+  },
+  {
+   "word": "hungry",
+   "para": 0,
+   "sent": 20,
+   "start": 34.289,
+   "end": 34.629
+  },
+  {
+   "word": "baby.",
+   "para": 0,
+   "sent": 20,
+   "start": 34.669,
+   "end": 35.049
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 21,
+   "start": 35.289,
+   "end": 35.469
+  },
+  {
+   "word": "eat",
+   "para": 0,
+   "sent": 21,
+   "start": 35.569,
+   "end": 35.709
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 21,
+   "start": 35.749,
+   "end": 35.829
+  },
+  {
+   "word": "all.",
+   "para": 0,
+   "sent": 21,
+   "start": 36.049,
+   "end": 36.209
+  },
+  {
+   "word": "Finally,",
+   "para": 0,
+   "sent": 22,
+   "start": 36.489,
+   "end": 36.93
+  },
+  {
+   "word": "silence.",
+   "para": 0,
+   "sent": 22,
+   "start": 37.25,
+   "end": 37.71
+  },
+  {
+   "word": "Until...",
+   "para": 0,
+   "sent": 23,
+   "start": 38.13,
+   "end": 38.57
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Your stomach just growled.",
+   "para": 0,
+   "start": 0.62,
+   "end": 1.86
+  },
+  {
+   "text": "In the middle of a silent exam.",
+   "para": 0,
+   "start": 2.081,
+   "end": 3.881
+  },
+  {
+   "text": "And every growl is ten times louder than the last.",
+   "para": 0,
+   "start": 4.181,
+   "end": 6.822
+  },
+  {
+   "text": "Growl two.",
+   "para": 0,
+   "start": 7.062,
+   "end": 7.702
+  },
+  {
+   "text": "The whole class turns around.",
+   "para": 0,
+   "start": 8.482,
+   "end": 9.903
+  },
+  {
+   "text": "Growl three.",
+   "para": 0,
+   "start": 10.163,
+   "end": 10.883
+  },
+  {
+   "text": "The windows crack!",
+   "para": 0,
+   "start": 11.683,
+   "end": 12.843
+  },
+  {
+   "text": "You hug your stomach.",
+   "para": 0,
+   "start": 13.103,
+   "end": 14.024
+  },
+  {
+   "text": "You beg it to stop.",
+   "para": 0,
+   "start": 14.284,
+   "end": 15.404
+  },
+  {
+   "text": "Growl four.",
+   "para": 0,
+   "start": 15.604,
+   "end": 16.324
+  },
+  {
+   "text": "The roof flies off!",
+   "para": 0,
+   "start": 17.164,
+   "end": 18.325
+  },
+  {
+   "text": "Growl five.",
+   "para": 0,
+   "start": 18.565,
+   "end": 19.345
+  },
+  {
+   "text": "The news calls it an earthquake.",
+   "para": 0,
+   "start": 20.265,
+   "end": 21.746
+  },
+  {
+   "text": "Then, silence.",
+   "para": 0,
+   "start": 22.006,
+   "end": 23.086
+  },
+  {
+   "text": "And something growls back.",
+   "para": 0,
+   "start": 23.766,
+   "end": 25.046
+  },
+  {
+   "text": "A giant monster climbs out of the sea.",
+   "para": 0,
+   "start": 26.187,
+   "end": 28.187
+  },
+  {
+   "text": "It walks straight to your school.",
+   "para": 0,
+   "start": 28.447,
+   "end": 29.768
+  },
+  {
+   "text": "It leans down.",
+   "para": 0,
+   "start": 30.028,
+   "end": 30.748
+  },
+  {
+   "text": "It opens its hand.",
+   "para": 0,
+   "start": 31.048,
+   "end": 32.008
+  },
+  {
+   "text": "It's a sandwich.",
+   "para": 0,
+   "start": 32.348,
+   "end": 33.209
+  },
+  {
+   "text": "It thinks you're its hungry baby.",
+   "para": 0,
+   "start": 33.629,
+   "end": 35.049
+  },
+  {
+   "text": "You eat it all.",
+   "para": 0,
+   "start": 35.289,
+   "end": 36.209
+  },
+  {
+   "text": "Finally, silence.",
+   "para": 0,
+   "start": 36.489,
+   "end": 37.71
+  },
+  {
+   "text": "Until...",
+   "para": 0,
+   "start": 38.13,
+   "end": 38.57
+  }
+ ]
+}

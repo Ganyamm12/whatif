@@ -1,0 +1,710 @@
+{
+  "text": "Your stomach just growled. In the middle of a silent exam. And every growl is ten times louder than the last. Growl two. The whole class turns around. Growl three. The windows crack! You hug your stomach. You beg it to stop. Growl four. The roof flies off! Growl five. The news calls it an earthquake. Then silence. And something growls back. A giant monster climbs out of the sea. It walks straight to your school. It leans down. It opens its hand. It's a sandwich. It thinks you're its hungry baby. You eat it all. Finally, silence.",
+  "segments": [
+    {
+      "start": 0.131,
+      "end": 1.432,
+      "text": "Your stomach just growled."
+    },
+    {
+      "start": 2.013,
+      "end": 3.894,
+      "text": "In the middle of a silent exam."
+    },
+    {
+      "start": 4.415,
+      "end": 7.237,
+      "text": "And every growl is ten times louder than the last."
+    },
+    {
+      "start": 7.758,
+      "end": 8.398,
+      "text": "Growl two."
+    },
+    {
+      "start": 8.858,
+      "end": 10.38,
+      "text": "The whole class turns around."
+    },
+    {
+      "start": 10.88,
+      "end": 11.601,
+      "text": "Growl three."
+    },
+    {
+      "start": 11.981,
+      "end": 13.202,
+      "text": "The windows crack!"
+    },
+    {
+      "start": 13.682,
+      "end": 14.643,
+      "text": "You hug your stomach."
+    },
+    {
+      "start": 14.924,
+      "end": 16.085,
+      "text": "You beg it to stop."
+    },
+    {
+      "start": 16.565,
+      "end": 17.286,
+      "text": "Growl four."
+    },
+    {
+      "start": 17.666,
+      "end": 18.887,
+      "text": "The roof flies off!"
+    },
+    {
+      "start": 19.367,
+      "end": 20.148,
+      "text": "Growl five."
+    },
+    {
+      "start": 20.568,
+      "end": 22.13,
+      "text": "The news calls it an earthquake."
+    },
+    {
+      "start": 22.59,
+      "end": 23.891,
+      "text": "Then silence."
+    },
+    {
+      "start": 24.532,
+      "end": 25.833,
+      "text": "And something growls back."
+    },
+    {
+      "start": 26.433,
+      "end": 28.514,
+      "text": "A giant monster climbs out of the sea."
+    },
+    {
+      "start": 28.894,
+      "end": 30.314,
+      "text": "It walks straight to your school."
+    },
+    {
+      "start": 30.835,
+      "end": 31.575,
+      "text": "It leans down."
+    },
+    {
+      "start": 32.015,
+      "end": 33.015,
+      "text": "It opens its hand."
+    },
+    {
+      "start": 33.496,
+      "end": 34.376,
+      "text": "It's a sandwich."
+    },
+    {
+      "start": 34.856,
+      "end": 36.357,
+      "text": "It thinks you're its hungry baby."
+    },
+    {
+      "start": 36.777,
+      "end": 37.737,
+      "text": "You eat it all."
+    },
+    {
+      "start": 38.237,
+      "end": 39.718,
+      "text": "Finally, silence."
+    }
+  ],
+  "words": [
+    {
+      "word": "Your",
+      "start": 0.131,
+      "end": 0.311,
+      "score": 0.911
+    },
+    {
+      "word": "stomach",
+      "start": 0.371,
+      "end": 0.732,
+      "score": 0.785
+    },
+    {
+      "word": "just",
+      "start": 0.752,
+      "end": 0.952,
+      "score": 0.775
+    },
+    {
+      "word": "growled.",
+      "start": 0.992,
+      "end": 1.432,
+      "score": 0.919
+    },
+    {
+      "word": "In",
+      "start": 2.013,
+      "end": 2.073,
+      "score": 0.993
+    },
+    {
+      "word": "the",
+      "start": 2.113,
+      "end": 2.193,
+      "score": 0.86
+    },
+    {
+      "word": "middle",
+      "start": 2.293,
+      "end": 2.573,
+      "score": 0.839
+    },
+    {
+      "word": "of",
+      "start": 2.693,
+      "end": 2.773,
+      "score": 0.702
+    },
+    {
+      "word": "a",
+      "start": 2.813,
+      "end": 2.833,
+      "score": 0.968
+    },
+    {
+      "word": "silent",
+      "start": 2.973,
+      "end": 3.354,
+      "score": 0.874
+    },
+    {
+      "word": "exam.",
+      "start": 3.434,
+      "end": 3.894,
+      "score": 0.812
+    },
+    {
+      "word": "And",
+      "start": 4.415,
+      "end": 4.515,
+      "score": 0.771
+    },
+    {
+      "word": "every",
+      "start": 4.595,
+      "end": 4.815,
+      "score": 0.833
+    },
+    {
+      "word": "growl",
+      "start": 4.875,
+      "end": 5.255,
+      "score": 0.83
+    },
+    {
+      "word": "is",
+      "start": 5.355,
+      "end": 5.436,
+      "score": 0.709
+    },
+    {
+      "word": "ten",
+      "start": 5.596,
+      "end": 5.876,
+      "score": 0.7
+    },
+    {
+      "word": "times",
+      "start": 5.936,
+      "end": 6.216,
+      "score": 0.667
+    },
+    {
+      "word": "louder",
+      "start": 6.276,
+      "end": 6.536,
+      "score": 0.973
+    },
+    {
+      "word": "than",
+      "start": 6.577,
+      "end": 6.697,
+      "score": 0.875
+    },
+    {
+      "word": "the",
+      "start": 6.717,
+      "end": 6.797,
+      "score": 0.998
+    },
+    {
+      "word": "last.",
+      "start": 6.837,
+      "end": 7.237,
+      "score": 0.826
+    },
+    {
+      "word": "Growl",
+      "start": 7.758,
+      "end": 8.118,
+      "score": 0.826
+    },
+    {
+      "word": "two.",
+      "start": 8.178,
+      "end": 8.398,
+      "score": 0.908
+    },
+    {
+      "word": "The",
+      "start": 8.858,
+      "end": 8.979,
+      "score": 0.727
+    },
+    {
+      "word": "whole",
+      "start": 9.059,
+      "end": 9.319,
+      "score": 0.646
+    },
+    {
+      "word": "class",
+      "start": 9.379,
+      "end": 9.699,
+      "score": 0.949
+    },
+    {
+      "word": "turns",
+      "start": 9.759,
+      "end": 9.999,
+      "score": 0.754
+    },
+    {
+      "word": "around.",
+      "start": 10.039,
+      "end": 10.38,
+      "score": 0.832
+    },
+    {
+      "word": "Growl",
+      "start": 10.88,
+      "end": 11.24,
+      "score": 0.762
+    },
+    {
+      "word": "three.",
+      "start": 11.3,
+      "end": 11.601,
+      "score": 0.81
+    },
+    {
+      "word": "The",
+      "start": 11.981,
+      "end": 12.101,
+      "score": 0.659
+    },
+    {
+      "word": "windows",
+      "start": 12.201,
+      "end": 12.642,
+      "score": 0.876
+    },
+    {
+      "word": "crack!",
+      "start": 12.762,
+      "end": 13.202,
+      "score": 0.825
+    },
+    {
+      "word": "You",
+      "start": 13.682,
+      "end": 13.823,
+      "score": 1.0
+    },
+    {
+      "word": "hug",
+      "start": 13.903,
+      "end": 14.103,
+      "score": 0.948
+    },
+    {
+      "word": "your",
+      "start": 14.123,
+      "end": 14.263,
+      "score": 0.863
+    },
+    {
+      "word": "stomach.",
+      "start": 14.303,
+      "end": 14.643,
+      "score": 0.907
+    },
+    {
+      "word": "You",
+      "start": 14.924,
+      "end": 15.084,
+      "score": 0.85
+    },
+    {
+      "word": "beg",
+      "start": 15.204,
+      "end": 15.424,
+      "score": 0.942
+    },
+    {
+      "word": "it",
+      "start": 15.464,
+      "end": 15.564,
+      "score": 0.554
+    },
+    {
+      "word": "to",
+      "start": 15.584,
+      "end": 15.684,
+      "score": 0.564
+    },
+    {
+      "word": "stop.",
+      "start": 15.744,
+      "end": 16.085,
+      "score": 0.884
+    },
+    {
+      "word": "Growl",
+      "start": 16.565,
+      "end": 16.905,
+      "score": 0.833
+    },
+    {
+      "word": "four.",
+      "start": 16.985,
+      "end": 17.286,
+      "score": 0.861
+    },
+    {
+      "word": "The",
+      "start": 17.666,
+      "end": 17.806,
+      "score": 0.837
+    },
+    {
+      "word": "roof",
+      "start": 17.906,
+      "end": 18.186,
+      "score": 0.826
+    },
+    {
+      "word": "flies",
+      "start": 18.226,
+      "end": 18.547,
+      "score": 0.785
+    },
+    {
+      "word": "off!",
+      "start": 18.727,
+      "end": 18.887,
+      "score": 0.983
+    },
+    {
+      "word": "Growl",
+      "start": 19.367,
+      "end": 19.708,
+      "score": 0.794
+    },
+    {
+      "word": "five.",
+      "start": 19.768,
+      "end": 20.148,
+      "score": 0.973
+    },
+    {
+      "word": "The",
+      "start": 20.568,
+      "end": 20.668,
+      "score": 0.917
+    },
+    {
+      "word": "news",
+      "start": 20.728,
+      "end": 20.949,
+      "score": 0.945
+    },
+    {
+      "word": "calls",
+      "start": 21.009,
+      "end": 21.229,
+      "score": 0.791
+    },
+    {
+      "word": "it",
+      "start": 21.269,
+      "end": 21.349,
+      "score": 0.674
+    },
+    {
+      "word": "an",
+      "start": 21.389,
+      "end": 21.449,
+      "score": 0.746
+    },
+    {
+      "word": "earthquake.",
+      "start": 21.549,
+      "end": 22.13,
+      "score": 0.688
+    },
+    {
+      "word": "Then",
+      "start": 22.59,
+      "end": 22.81,
+      "score": 0.83
+    },
+    {
+      "word": "silence.",
+      "start": 23.451,
+      "end": 23.891,
+      "score": 0.845
+    },
+    {
+      "word": "And",
+      "start": 24.532,
+      "end": 24.632,
+      "score": 0.734
+    },
+    {
+      "word": "something",
+      "start": 24.712,
+      "end": 25.092,
+      "score": 0.847
+    },
+    {
+      "word": "growls",
+      "start": 25.152,
+      "end": 25.472,
+      "score": 0.763
+    },
+    {
+      "word": "back.",
+      "start": 25.573,
+      "end": 25.833,
+      "score": 0.988
+    },
+    {
+      "word": "A",
+      "start": 26.433,
+      "end": 26.473,
+      "score": 0.756
+    },
+    {
+      "word": "giant",
+      "start": 26.613,
+      "end": 27.013,
+      "score": 0.802
+    },
+    {
+      "word": "monster",
+      "start": 27.073,
+      "end": 27.453,
+      "score": 0.754
+    },
+    {
+      "word": "climbs",
+      "start": 27.553,
+      "end": 27.914,
+      "score": 0.865
+    },
+    {
+      "word": "out",
+      "start": 27.954,
+      "end": 28.034,
+      "score": 0.995
+    },
+    {
+      "word": "of",
+      "start": 28.074,
+      "end": 28.134,
+      "score": 0.746
+    },
+    {
+      "word": "the",
+      "start": 28.154,
+      "end": 28.234,
+      "score": 0.706
+    },
+    {
+      "word": "sea.",
+      "start": 28.294,
+      "end": 28.514,
+      "score": 0.866
+    },
+    {
+      "word": "It",
+      "start": 28.894,
+      "end": 28.954,
+      "score": 0.976
+    },
+    {
+      "word": "walks",
+      "start": 28.994,
+      "end": 29.254,
+      "score": 0.848
+    },
+    {
+      "word": "straight",
+      "start": 29.354,
+      "end": 29.654,
+      "score": 0.709
+    },
+    {
+      "word": "to",
+      "start": 29.674,
+      "end": 29.754,
+      "score": 0.506
+    },
+    {
+      "word": "your",
+      "start": 29.794,
+      "end": 29.934,
+      "score": 0.863
+    },
+    {
+      "word": "school.",
+      "start": 29.974,
+      "end": 30.314,
+      "score": 0.728
+    },
+    {
+      "word": "It",
+      "start": 30.835,
+      "end": 30.895,
+      "score": 0.8
+    },
+    {
+      "word": "leans",
+      "start": 30.975,
+      "end": 31.235,
+      "score": 0.826
+    },
+    {
+      "word": "down.",
+      "start": 31.295,
+      "end": 31.575,
+      "score": 0.869
+    },
+    {
+      "word": "It",
+      "start": 32.015,
+      "end": 32.095,
+      "score": 0.718
+    },
+    {
+      "word": "opens",
+      "start": 32.215,
+      "end": 32.475,
+      "score": 0.861
+    },
+    {
+      "word": "its",
+      "start": 32.535,
+      "end": 32.635,
+      "score": 0.831
+    },
+    {
+      "word": "hand.",
+      "start": 32.675,
+      "end": 33.015,
+      "score": 0.899
+    },
+    {
+      "word": "It's",
+      "start": 33.496,
+      "end": 33.636,
+      "score": 0.808
+    },
+    {
+      "word": "a",
+      "start": 33.696,
+      "end": 33.736,
+      "score": 0.498
+    },
+    {
+      "word": "sandwich.",
+      "start": 33.816,
+      "end": 34.376,
+      "score": 0.877
+    },
+    {
+      "word": "It",
+      "start": 34.856,
+      "end": 34.936,
+      "score": 0.81
+    },
+    {
+      "word": "thinks",
+      "start": 34.996,
+      "end": 35.196,
+      "score": 0.958
+    },
+    {
+      "word": "you're",
+      "start": 35.216,
+      "end": 35.376,
+      "score": 0.879
+    },
+    {
+      "word": "its",
+      "start": 35.416,
+      "end": 35.516,
+      "score": 0.88
+    },
+    {
+      "word": "hungry",
+      "start": 35.556,
+      "end": 35.896,
+      "score": 0.859
+    },
+    {
+      "word": "baby.",
+      "start": 35.956,
+      "end": 36.357,
+      "score": 0.922
+    },
+    {
+      "word": "You",
+      "start": 36.777,
+      "end": 36.957,
+      "score": 0.812
+    },
+    {
+      "word": "eat",
+      "start": 37.057,
+      "end": 37.197,
+      "score": 0.873
+    },
+    {
+      "word": "it",
+      "start": 37.237,
+      "end": 37.317,
+      "score": 0.664
+    },
+    {
+      "word": "all.",
+      "start": 37.577,
+      "end": 37.737,
+      "score": 0.847
+    },
+    {
+      "word": "Finally,",
+      "start": 38.237,
+      "end": 38.677,
+      "score": 0.902
+    },
+    {
+      "word": "silence.",
+      "start": 39.278,
+      "end": 39.718,
+      "score": 0.937
+    }
+  ]
+}
