@@ -1,0 +1,723 @@
+{
+ "duration": 40.6726875,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.08,
+   "end": 0.181
+  },
+  {
+   "word": "press",
+   "para": 0,
+   "sent": 0,
+   "start": 0.241,
+   "end": 0.482
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 0,
+   "start": 0.502,
+   "end": 0.603
+  },
+  {
+   "word": "elevator",
+   "para": 0,
+   "sent": 0,
+   "start": 0.683,
+   "end": 1.065
+  },
+  {
+   "word": "button.",
+   "para": 0,
+   "sent": 0,
+   "start": 1.105,
+   "end": 1.366
+  },
+  {
+   "word": "Floor",
+   "para": 0,
+   "sent": 1,
+   "start": 1.928,
+   "end": 2.27
+  },
+  {
+   "word": "ten.",
+   "para": 0,
+   "sent": 1,
+   "start": 2.35,
+   "end": 2.632
+  },
+  {
+   "word": "Wrong",
+   "para": 1,
+   "sent": 2,
+   "start": 3.455,
+   "end": 3.756
+  },
+  {
+   "word": "floor.",
+   "para": 1,
+   "sent": 2,
+   "start": 3.856,
+   "end": 4.298
+  },
+  {
+   "word": "You",
+   "para": 1,
+   "sent": 3,
+   "start": 5.02,
+   "end": 5.12
+  },
+  {
+   "word": "press",
+   "para": 1,
+   "sent": 3,
+   "start": 5.161,
+   "end": 5.401
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 3,
+   "start": 5.422,
+   "end": 5.482
+  },
+  {
+   "word": "again.",
+   "para": 1,
+   "sent": 3,
+   "start": 5.522,
+   "end": 5.763
+  },
+  {
+   "word": "Floor",
+   "para": 2,
+   "sent": 4,
+   "start": 6.445,
+   "end": 6.726
+  },
+  {
+   "word": "one",
+   "para": 2,
+   "sent": 4,
+   "start": 6.866,
+   "end": 6.987
+  },
+  {
+   "word": "hundred.",
+   "para": 2,
+   "sent": 4,
+   "start": 7.127,
+   "end": 7.649
+  },
+  {
+   "word": "Your",
+   "para": 2,
+   "sent": 5,
+   "start": 8.11,
+   "end": 8.291
+  },
+  {
+   "word": "ears",
+   "para": 2,
+   "sent": 5,
+   "start": 8.432,
+   "end": 8.652
+  },
+  {
+   "word": "pop.",
+   "para": 2,
+   "sent": 5,
+   "start": 8.813,
+   "end": 9.174
+  },
+  {
+   "word": "Again.",
+   "para": 3,
+   "sent": 6,
+   "start": 9.856,
+   "end": 10.137
+  },
+  {
+   "word": "Floor",
+   "para": 3,
+   "sent": 7,
+   "start": 10.678,
+   "end": 10.999
+  },
+  {
+   "word": "one",
+   "para": 3,
+   "sent": 7,
+   "start": 11.139,
+   "end": 11.3
+  },
+  {
+   "word": "thousand.",
+   "para": 3,
+   "sent": 7,
+   "start": 11.44,
+   "end": 12.002
+  },
+  {
+   "word": "You're",
+   "para": 3,
+   "sent": 8,
+   "start": 12.423,
+   "end": 12.603
+  },
+  {
+   "word": "above",
+   "para": 3,
+   "sent": 8,
+   "start": 12.663,
+   "end": 13.044
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "sent": 8,
+   "start": 13.105,
+   "end": 13.185
+  },
+  {
+   "word": "clouds.",
+   "para": 3,
+   "sent": 8,
+   "start": 13.225,
+   "end": 13.726
+  },
+  {
+   "word": "Again!",
+   "para": 4,
+   "sent": 9,
+   "start": 14.248,
+   "end": 14.709
+  },
+  {
+   "word": "Floor",
+   "para": 4,
+   "sent": 10,
+   "start": 14.729,
+   "end": 15.451
+  },
+  {
+   "word": "ten",
+   "para": 4,
+   "sent": 10,
+   "start": 15.611,
+   "end": 15.932
+  },
+  {
+   "word": "thousand!",
+   "para": 4,
+   "sent": 10,
+   "start": 16.033,
+   "end": 16.554
+  },
+  {
+   "word": "The",
+   "para": 4,
+   "sent": 11,
+   "start": 16.955,
+   "end": 17.055
+  },
+  {
+   "word": "sky",
+   "para": 4,
+   "sent": 11,
+   "start": 17.156,
+   "end": 17.496
+  },
+  {
+   "word": "turns",
+   "para": 4,
+   "sent": 11,
+   "start": 17.577,
+   "end": 17.857
+  },
+  {
+   "word": "black.",
+   "para": 4,
+   "sent": 11,
+   "start": 17.978,
+   "end": 18.359
+  },
+  {
+   "word": "Again!",
+   "para": 5,
+   "sent": 12,
+   "start": 18.881,
+   "end": 19.363
+  },
+  {
+   "word": "Floor",
+   "para": 5,
+   "sent": 13,
+   "start": 19.383,
+   "end": 20.106
+  },
+  {
+   "word": "one",
+   "para": 5,
+   "sent": 13,
+   "start": 20.427,
+   "end": 20.588
+  },
+  {
+   "word": "hundred",
+   "para": 5,
+   "sent": 13,
+   "start": 20.769,
+   "end": 21.231
+  },
+  {
+   "word": "thousand!",
+   "para": 5,
+   "sent": 13,
+   "start": 21.311,
+   "end": 21.934
+  },
+  {
+   "word": "You",
+   "para": 5,
+   "sent": 14,
+   "start": 22.376,
+   "end": 22.537
+  },
+  {
+   "word": "start",
+   "para": 5,
+   "sent": 14,
+   "start": 22.577,
+   "end": 22.838
+  },
+  {
+   "word": "to",
+   "para": 5,
+   "sent": 14,
+   "start": 22.858,
+   "end": 22.938
+  },
+  {
+   "word": "float.",
+   "para": 5,
+   "sent": 14,
+   "start": 23.079,
+   "end": 23.441
+  },
+  {
+   "word": "The",
+   "para": 6,
+   "sent": 15,
+   "start": 24.123,
+   "end": 24.204
+  },
+  {
+   "word": "elevator",
+   "para": 6,
+   "sent": 15,
+   "start": 24.284,
+   "end": 24.665
+  },
+  {
+   "word": "stops.",
+   "para": 6,
+   "sent": 15,
+   "start": 24.726,
+   "end": 25.107
+  },
+  {
+   "word": "Ding.",
+   "para": 6,
+   "sent": 16,
+   "start": 25.669,
+   "end": 25.91
+  },
+  {
+   "word": "The",
+   "para": 7,
+   "sent": 17,
+   "start": 26.694,
+   "end": 26.794
+  },
+  {
+   "word": "doors",
+   "para": 7,
+   "sent": 17,
+   "start": 26.855,
+   "end": 27.217
+  },
+  {
+   "word": "open.",
+   "para": 7,
+   "sent": 17,
+   "start": 27.378,
+   "end": 27.579
+  },
+  {
+   "word": "An",
+   "para": 8,
+   "sent": 18,
+   "start": 28.223,
+   "end": 28.323
+  },
+  {
+   "word": "alien",
+   "para": 8,
+   "sent": 18,
+   "start": 28.584,
+   "end": 28.966
+  },
+  {
+   "word": "walks",
+   "para": 8,
+   "sent": 18,
+   "start": 29.006,
+   "end": 29.307
+  },
+  {
+   "word": "in.",
+   "para": 8,
+   "sent": 18,
+   "start": 29.408,
+   "end": 29.508
+  },
+  {
+   "word": "It's",
+   "para": 8,
+   "sent": 19,
+   "start": 29.95,
+   "end": 30.05
+  },
+  {
+   "word": "holding",
+   "para": 8,
+   "sent": 19,
+   "start": 30.131,
+   "end": 30.412
+  },
+  {
+   "word": "its",
+   "para": 8,
+   "sent": 19,
+   "start": 30.452,
+   "end": 30.573
+  },
+  {
+   "word": "shopping.",
+   "para": 8,
+   "sent": 19,
+   "start": 30.633,
+   "end": 31.055
+  },
+  {
+   "word": "\"Ground",
+   "para": 9,
+   "sent": 20,
+   "start": 31.658,
+   "end": 31.941
+  },
+  {
+   "word": "floor,",
+   "para": 9,
+   "sent": 20,
+   "start": 31.961,
+   "end": 32.243
+  },
+  {
+   "word": "please.\"",
+   "para": 9,
+   "sent": 20,
+   "start": 32.283,
+   "end": 32.586
+  },
+  {
+   "word": "Finally!",
+   "para": 10,
+   "sent": 21,
+   "start": 33.349,
+   "end": 33.89
+  },
+  {
+   "word": "You",
+   "para": 10,
+   "sent": 22,
+   "start": 34.25,
+   "end": 34.39
+  },
+  {
+   "word": "go",
+   "para": 10,
+   "sent": 22,
+   "start": 34.41,
+   "end": 34.55
+  },
+  {
+   "word": "all",
+   "para": 10,
+   "sent": 22,
+   "start": 34.851,
+   "end": 35.031
+  },
+  {
+   "word": "the",
+   "para": 10,
+   "sent": 22,
+   "start": 35.051,
+   "end": 35.131
+  },
+  {
+   "word": "way",
+   "para": 10,
+   "sent": 22,
+   "start": 35.171,
+   "end": 35.311
+  },
+  {
+   "word": "down.",
+   "para": 10,
+   "sent": 22,
+   "start": 35.371,
+   "end": 35.672
+  },
+  {
+   "word": "You're",
+   "para": 10,
+   "sent": 23,
+   "start": 36.032,
+   "end": 36.233
+  },
+  {
+   "word": "home.",
+   "para": 10,
+   "sent": 23,
+   "start": 36.293,
+   "end": 36.613
+  },
+  {
+   "word": "And",
+   "para": 11,
+   "sent": 24,
+   "start": 37.296,
+   "end": 37.377
+  },
+  {
+   "word": "then",
+   "para": 11,
+   "sent": 24,
+   "start": 37.457,
+   "end": 37.639
+  },
+  {
+   "word": "you",
+   "para": 11,
+   "sent": 24,
+   "start": 37.659,
+   "end": 37.8
+  },
+  {
+   "word": "remember.",
+   "para": 11,
+   "sent": 24,
+   "start": 37.84,
+   "end": 38.264
+  },
+  {
+   "word": "You",
+   "para": 12,
+   "sent": 25,
+   "start": 38.686,
+   "end": 38.847
+  },
+  {
+   "word": "left",
+   "para": 12,
+   "sent": 25,
+   "start": 38.887,
+   "end": 39.047
+  },
+  {
+   "word": "your",
+   "para": 12,
+   "sent": 25,
+   "start": 39.067,
+   "end": 39.208
+  },
+  {
+   "word": "phone",
+   "para": 12,
+   "sent": 25,
+   "start": 39.348,
+   "end": 39.669
+  },
+  {
+   "word": "upstairs.",
+   "para": 12,
+   "sent": 25,
+   "start": 39.71,
+   "end": 40.271
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You press the elevator button.",
+   "para": 0,
+   "start": 0.08,
+   "end": 1.366
+  },
+  {
+   "text": "Floor ten.",
+   "para": 0,
+   "start": 1.928,
+   "end": 2.632
+  },
+  {
+   "text": "Wrong floor.",
+   "para": 1,
+   "start": 3.455,
+   "end": 4.298
+  },
+  {
+   "text": "You press it again.",
+   "para": 1,
+   "start": 5.02,
+   "end": 5.763
+  },
+  {
+   "text": "Floor one hundred.",
+   "para": 2,
+   "start": 6.445,
+   "end": 7.649
+  },
+  {
+   "text": "Your ears pop.",
+   "para": 2,
+   "start": 8.11,
+   "end": 9.174
+  },
+  {
+   "text": "Again.",
+   "para": 3,
+   "start": 9.856,
+   "end": 10.137
+  },
+  {
+   "text": "Floor one thousand.",
+   "para": 3,
+   "start": 10.678,
+   "end": 12.002
+  },
+  {
+   "text": "You're above the clouds.",
+   "para": 3,
+   "start": 12.423,
+   "end": 13.726
+  },
+  {
+   "text": "Again!",
+   "para": 4,
+   "start": 14.248,
+   "end": 14.709
+  },
+  {
+   "text": "Floor ten thousand!",
+   "para": 4,
+   "start": 14.729,
+   "end": 16.554
+  },
+  {
+   "text": "The sky turns black.",
+   "para": 4,
+   "start": 16.955,
+   "end": 18.359
+  },
+  {
+   "text": "Again!",
+   "para": 5,
+   "start": 18.881,
+   "end": 19.363
+  },
+  {
+   "text": "Floor one hundred thousand!",
+   "para": 5,
+   "start": 19.383,
+   "end": 21.934
+  },
+  {
+   "text": "You start to float.",
+   "para": 5,
+   "start": 22.376,
+   "end": 23.441
+  },
+  {
+   "text": "The elevator stops.",
+   "para": 6,
+   "start": 24.123,
+   "end": 25.107
+  },
+  {
+   "text": "Ding.",
+   "para": 6,
+   "start": 25.669,
+   "end": 25.91
+  },
+  {
+   "text": "The doors open.",
+   "para": 7,
+   "start": 26.694,
+   "end": 27.579
+  },
+  {
+   "text": "An alien walks in.",
+   "para": 8,
+   "start": 28.223,
+   "end": 29.508
+  },
+  {
+   "text": "It's holding its shopping.",
+   "para": 8,
+   "start": 29.95,
+   "end": 31.055
+  },
+  {
+   "text": "\"Ground floor, please.\"",
+   "para": 9,
+   "start": 31.658,
+   "end": 32.586
+  },
+  {
+   "text": "Finally!",
+   "para": 10,
+   "start": 33.349,
+   "end": 33.89
+  },
+  {
+   "text": "You go all the way down.",
+   "para": 10,
+   "start": 34.25,
+   "end": 35.672
+  },
+  {
+   "text": "You're home.",
+   "para": 10,
+   "start": 36.032,
+   "end": 36.613
+  },
+  {
+   "text": "And then you remember.",
+   "para": 11,
+   "start": 37.296,
+   "end": 38.264
+  },
+  {
+   "text": "You left your phone upstairs.",
+   "para": 12,
+   "start": 38.686,
+   "end": 40.271
+  }
+ ]
+}

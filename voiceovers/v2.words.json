@@ -1,0 +1,779 @@
+{
+  "text": "You pet your puppy. Good boy. And he gets ten times bigger. Now he's as big as an elephant. And he still wants to sit on your lap. You pet him again. Now he's taller than your house. Again. Now he's as tall as the Eiffel Tower. He wags his tail. There goes the city. You have to stop. But he gives you the eyes. Okay. One more. Now he's a mountain. Pet! Pet! Pet! Pet! Now he's bigger than Earth! Then he runs away. And he comes back with something in his mouth. It's the moon! He wants you to throw it! Who's a good boy?",
+  "segments": [
+    {
+      "start": 0.371,
+      "end": 1.512,
+      "text": "You pet your puppy."
+    },
+    {
+      "start": 1.972,
+      "end": 2.993,
+      "text": "Good boy."
+    },
+    {
+      "start": 3.513,
+      "end": 5.354,
+      "text": "And he gets ten times bigger."
+    },
+    {
+      "start": 6.475,
+      "end": 8.236,
+      "text": "Now he's as big as an elephant."
+    },
+    {
+      "start": 8.716,
+      "end": 10.557,
+      "text": "And he still wants to sit on your lap."
+    },
+    {
+      "start": 11.157,
+      "end": 11.978,
+      "text": "You pet him again."
+    },
+    {
+      "start": 12.638,
+      "end": 14.319,
+      "text": "Now he's taller than your house."
+    },
+    {
+      "start": 14.939,
+      "end": 15.28,
+      "text": "Again."
+    },
+    {
+      "start": 15.94,
+      "end": 18.161,
+      "text": "Now he's as tall as the Eiffel Tower."
+    },
+    {
+      "start": 18.681,
+      "end": 19.602,
+      "text": "He wags his tail."
+    },
+    {
+      "start": 20.002,
+      "end": 21.043,
+      "text": "There goes the city."
+    },
+    {
+      "start": 21.483,
+      "end": 22.524,
+      "text": "You have to stop."
+    },
+    {
+      "start": 23.004,
+      "end": 24.185,
+      "text": "But he gives you the eyes."
+    },
+    {
+      "start": 24.845,
+      "end": 25.185,
+      "text": "Okay."
+    },
+    {
+      "start": 25.765,
+      "end": 26.246,
+      "text": "One more."
+    },
+    {
+      "start": 26.866,
+      "end": 28.107,
+      "text": "Now he's a mountain."
+    },
+    {
+      "start": 28.718,
+      "end": 29.018,
+      "text": "Pet!"
+    },
+    {
+      "start": 29.359,
+      "end": 29.679,
+      "text": "Pet!"
+    },
+    {
+      "start": 30.0,
+      "end": 30.32,
+      "text": "Pet!"
+    },
+    {
+      "start": 30.64,
+      "end": 30.961,
+      "text": "Pet!"
+    },
+    {
+      "start": 31.361,
+      "end": 33.043,
+      "text": "Now he's bigger than Earth!"
+    },
+    {
+      "start": 33.764,
+      "end": 34.645,
+      "text": "Then he runs away."
+    },
+    {
+      "start": 35.246,
+      "end": 37.128,
+      "text": "And he comes back with something in his mouth."
+    },
+    {
+      "start": 37.789,
+      "end": 38.69,
+      "text": "It's the moon!"
+    },
+    {
+      "start": 39.17,
+      "end": 40.272,
+      "text": "He wants you to throw it!"
+    },
+    {
+      "start": 41.373,
+      "end": 42.715,
+      "text": "Who's a good boy?"
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.371,
+      "end": 0.551,
+      "score": 0.935
+    },
+    {
+      "word": "pet",
+      "start": 0.631,
+      "end": 0.871,
+      "score": 0.888
+    },
+    {
+      "word": "your",
+      "start": 0.891,
+      "end": 1.052,
+      "score": 0.626
+    },
+    {
+      "word": "puppy.",
+      "start": 1.112,
+      "end": 1.512,
+      "score": 0.942
+    },
+    {
+      "word": "Good",
+      "start": 1.972,
+      "end": 2.232,
+      "score": 0.765
+    },
+    {
+      "word": "boy.",
+      "start": 2.372,
+      "end": 2.993,
+      "score": 0.818
+    },
+    {
+      "word": "And",
+      "start": 3.513,
+      "end": 3.613,
+      "score": 0.698
+    },
+    {
+      "word": "he",
+      "start": 3.653,
+      "end": 3.733,
+      "score": 0.893
+    },
+    {
+      "word": "gets",
+      "start": 3.753,
+      "end": 3.953,
+      "score": 0.802
+    },
+    {
+      "word": "ten",
+      "start": 4.133,
+      "end": 4.433,
+      "score": 0.821
+    },
+    {
+      "word": "times",
+      "start": 4.514,
+      "end": 4.854,
+      "score": 0.849
+    },
+    {
+      "word": "bigger.",
+      "start": 4.954,
+      "end": 5.354,
+      "score": 0.776
+    },
+    {
+      "word": "Now",
+      "start": 6.475,
+      "end": 6.675,
+      "score": 0.818
+    },
+    {
+      "word": "he's",
+      "start": 6.715,
+      "end": 6.855,
+      "score": 0.74
+    },
+    {
+      "word": "as",
+      "start": 6.895,
+      "end": 6.975,
+      "score": 0.5
+    },
+    {
+      "word": "big",
+      "start": 7.095,
+      "end": 7.295,
+      "score": 0.792
+    },
+    {
+      "word": "as",
+      "start": 7.335,
+      "end": 7.415,
+      "score": 0.674
+    },
+    {
+      "word": "an",
+      "start": 7.435,
+      "end": 7.515,
+      "score": 0.494
+    },
+    {
+      "word": "elephant.",
+      "start": 7.755,
+      "end": 8.236,
+      "score": 0.875
+    },
+    {
+      "word": "And",
+      "start": 8.716,
+      "end": 8.796,
+      "score": 0.868
+    },
+    {
+      "word": "he",
+      "start": 8.836,
+      "end": 8.956,
+      "score": 0.874
+    },
+    {
+      "word": "still",
+      "start": 9.076,
+      "end": 9.416,
+      "score": 0.795
+    },
+    {
+      "word": "wants",
+      "start": 9.436,
+      "end": 9.676,
+      "score": 0.64
+    },
+    {
+      "word": "to",
+      "start": 9.716,
+      "end": 9.816,
+      "score": 0.74
+    },
+    {
+      "word": "sit",
+      "start": 9.857,
+      "end": 9.997,
+      "score": 0.818
+    },
+    {
+      "word": "on",
+      "start": 10.037,
+      "end": 10.097,
+      "score": 0.958
+    },
+    {
+      "word": "your",
+      "start": 10.137,
+      "end": 10.257,
+      "score": 0.835
+    },
+    {
+      "word": "lap.",
+      "start": 10.297,
+      "end": 10.557,
+      "score": 0.99
+    },
+    {
+      "word": "You",
+      "start": 11.157,
+      "end": 11.297,
+      "score": 0.935
+    },
+    {
+      "word": "pet",
+      "start": 11.357,
+      "end": 11.517,
+      "score": 0.955
+    },
+    {
+      "word": "him",
+      "start": 11.557,
+      "end": 11.658,
+      "score": 0.775
+    },
+    {
+      "word": "again.",
+      "start": 11.698,
+      "end": 11.978,
+      "score": 0.866
+    },
+    {
+      "word": "Now",
+      "start": 12.638,
+      "end": 12.818,
+      "score": 0.885
+    },
+    {
+      "word": "he's",
+      "start": 12.878,
+      "end": 13.018,
+      "score": 0.657
+    },
+    {
+      "word": "taller",
+      "start": 13.118,
+      "end": 13.459,
+      "score": 0.884
+    },
+    {
+      "word": "than",
+      "start": 13.499,
+      "end": 13.619,
+      "score": 0.875
+    },
+    {
+      "word": "your",
+      "start": 13.639,
+      "end": 13.799,
+      "score": 0.726
+    },
+    {
+      "word": "house.",
+      "start": 13.879,
+      "end": 14.319,
+      "score": 0.96
+    },
+    {
+      "word": "Again.",
+      "start": 14.939,
+      "end": 15.28,
+      "score": 0.863
+    },
+    {
+      "word": "Now",
+      "start": 15.94,
+      "end": 16.12,
+      "score": 0.779
+    },
+    {
+      "word": "he's",
+      "start": 16.16,
+      "end": 16.3,
+      "score": 0.819
+    },
+    {
+      "word": "as",
+      "start": 16.36,
+      "end": 16.42,
+      "score": 0.75
+    },
+    {
+      "word": "tall",
+      "start": 16.5,
+      "end": 16.8,
+      "score": 0.941
+    },
+    {
+      "word": "as",
+      "start": 16.84,
+      "end": 16.9,
+      "score": 0.701
+    },
+    {
+      "word": "the",
+      "start": 16.94,
+      "end": 17.021,
+      "score": 0.843
+    },
+    {
+      "word": "Eiffel",
+      "start": 17.041,
+      "end": 17.521,
+      "score": 0.678
+    },
+    {
+      "word": "Tower.",
+      "start": 17.601,
+      "end": 18.161,
+      "score": 0.847
+    },
+    {
+      "word": "He",
+      "start": 18.681,
+      "end": 18.802,
+      "score": 0.78
+    },
+    {
+      "word": "wags",
+      "start": 18.842,
+      "end": 19.122,
+      "score": 0.87
+    },
+    {
+      "word": "his",
+      "start": 19.142,
+      "end": 19.242,
+      "score": 0.705
+    },
+    {
+      "word": "tail.",
+      "start": 19.282,
+      "end": 19.602,
+      "score": 0.898
+    },
+    {
+      "word": "There",
+      "start": 20.002,
+      "end": 20.202,
+      "score": 0.895
+    },
+    {
+      "word": "goes",
+      "start": 20.242,
+      "end": 20.442,
+      "score": 0.618
+    },
+    {
+      "word": "the",
+      "start": 20.502,
+      "end": 20.603,
+      "score": 0.981
+    },
+    {
+      "word": "city.",
+      "start": 20.663,
+      "end": 21.043,
+      "score": 0.89
+    },
+    {
+      "word": "You",
+      "start": 21.483,
+      "end": 21.663,
+      "score": 0.896
+    },
+    {
+      "word": "have",
+      "start": 21.783,
+      "end": 22.003,
+      "score": 0.858
+    },
+    {
+      "word": "to",
+      "start": 22.023,
+      "end": 22.123,
+      "score": 0.589
+    },
+    {
+      "word": "stop.",
+      "start": 22.183,
+      "end": 22.524,
+      "score": 0.984
+    },
+    {
+      "word": "But",
+      "start": 23.004,
+      "end": 23.124,
+      "score": 0.903
+    },
+    {
+      "word": "he",
+      "start": 23.164,
+      "end": 23.264,
+      "score": 0.628
+    },
+    {
+      "word": "gives",
+      "start": 23.304,
+      "end": 23.504,
+      "score": 0.804
+    },
+    {
+      "word": "you",
+      "start": 23.524,
+      "end": 23.644,
+      "score": 0.884
+    },
+    {
+      "word": "the",
+      "start": 23.664,
+      "end": 23.764,
+      "score": 0.783
+    },
+    {
+      "word": "eyes.",
+      "start": 24.004,
+      "end": 24.185,
+      "score": 0.771
+    },
+    {
+      "word": "Okay.",
+      "start": 24.845,
+      "end": 25.185,
+      "score": 0.818
+    },
+    {
+      "word": "One",
+      "start": 25.765,
+      "end": 25.906,
+      "score": 0.791
+    },
+    {
+      "word": "more.",
+      "start": 25.966,
+      "end": 26.246,
+      "score": 0.827
+    },
+    {
+      "word": "Now",
+      "start": 26.866,
+      "end": 27.046,
+      "score": 0.852
+    },
+    {
+      "word": "he's",
+      "start": 27.106,
+      "end": 27.266,
+      "score": 0.822
+    },
+    {
+      "word": "a",
+      "start": 27.346,
+      "end": 27.406,
+      "score": 0.533
+    },
+    {
+      "word": "mountain.",
+      "start": 27.586,
+      "end": 28.107,
+      "score": 0.846
+    },
+    {
+      "word": "Pet!",
+      "start": 28.718,
+      "end": 29.018,
+      "score": 0.899
+    },
+    {
+      "word": "Pet!",
+      "start": 29.359,
+      "end": 29.679,
+      "score": 0.888
+    },
+    {
+      "word": "Pet!",
+      "start": 30.0,
+      "end": 30.32,
+      "score": 0.9
+    },
+    {
+      "word": "Pet!",
+      "start": 30.64,
+      "end": 30.961,
+      "score": 0.85
+    },
+    {
+      "word": "Now",
+      "start": 31.361,
+      "end": 31.561,
+      "score": 0.925
+    },
+    {
+      "word": "he's",
+      "start": 31.601,
+      "end": 31.802,
+      "score": 0.745
+    },
+    {
+      "word": "bigger",
+      "start": 31.922,
+      "end": 32.222,
+      "score": 0.695
+    },
+    {
+      "word": "than",
+      "start": 32.262,
+      "end": 32.422,
+      "score": 0.79
+    },
+    {
+      "word": "Earth!",
+      "start": 32.442,
+      "end": 33.043,
+      "score": 0.751
+    },
+    {
+      "word": "Then",
+      "start": 33.764,
+      "end": 33.884,
+      "score": 0.992
+    },
+    {
+      "word": "he",
+      "start": 33.924,
+      "end": 34.004,
+      "score": 0.514
+    },
+    {
+      "word": "runs",
+      "start": 34.064,
+      "end": 34.285,
+      "score": 0.764
+    },
+    {
+      "word": "away.",
+      "start": 34.365,
+      "end": 34.645,
+      "score": 0.904
+    },
+    {
+      "word": "And",
+      "start": 35.246,
+      "end": 35.326,
+      "score": 0.949
+    },
+    {
+      "word": "he",
+      "start": 35.366,
+      "end": 35.426,
+      "score": 0.744
+    },
+    {
+      "word": "comes",
+      "start": 35.486,
+      "end": 35.706,
+      "score": 0.788
+    },
+    {
+      "word": "back",
+      "start": 35.806,
+      "end": 36.047,
+      "score": 0.963
+    },
+    {
+      "word": "with",
+      "start": 36.107,
+      "end": 36.227,
+      "score": 0.878
+    },
+    {
+      "word": "something",
+      "start": 36.287,
+      "end": 36.567,
+      "score": 0.893
+    },
+    {
+      "word": "in",
+      "start": 36.587,
+      "end": 36.627,
+      "score": 0.996
+    },
+    {
+      "word": "his",
+      "start": 36.667,
+      "end": 36.768,
+      "score": 0.837
+    },
+    {
+      "word": "mouth.",
+      "start": 36.848,
+      "end": 37.128,
+      "score": 0.805
+    },
+    {
+      "word": "It's",
+      "start": 37.789,
+      "end": 37.909,
+      "score": 0.872
+    },
+    {
+      "word": "the",
+      "start": 37.989,
+      "end": 38.089,
+      "score": 0.821
+    },
+    {
+      "word": "moon!",
+      "start": 38.249,
+      "end": 38.69,
+      "score": 0.888
+    },
+    {
+      "word": "He",
+      "start": 39.17,
+      "end": 39.251,
+      "score": 0.875
+    },
+    {
+      "word": "wants",
+      "start": 39.311,
+      "end": 39.491,
+      "score": 0.78
+    },
+    {
+      "word": "you",
+      "start": 39.511,
+      "end": 39.611,
+      "score": 0.984
+    },
+    {
+      "word": "to",
+      "start": 39.651,
+      "end": 39.711,
+      "score": 0.749
+    },
+    {
+      "word": "throw",
+      "start": 39.811,
+      "end": 40.152,
+      "score": 0.844
+    },
+    {
+      "word": "it!",
+      "start": 40.212,
+      "end": 40.272,
+      "score": 0.988
+    },
+    {
+      "word": "Who's",
+      "start": 41.373,
+      "end": 41.653,
+      "score": 0.846
+    },
+    {
+      "word": "a",
+      "start": 41.713,
+      "end": 41.754,
+      "score": 0.499
+    },
+    {
+      "word": "good",
+      "start": 41.874,
+      "end": 42.134,
+      "score": 0.767
+    },
+    {
+      "word": "boy?",
+      "start": 42.234,
+      "end": 42.715,
+      "score": 0.91
+    }
+  ]
+}

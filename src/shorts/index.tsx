@@ -2,6 +2,9 @@
 import {Composition, registerRoot, Still} from 'remotion';
 import {BLINK_SECONDS, BlinkCover, BlinkShort} from './blink';
 import {GROWL_SECONDS, GrowlCover, GrowlShort} from './growl';
+import {MOSQUITO_SECONDS, MosquitoCover, MosquitoShort} from './mosquito';
+import {DOG_SECONDS, DogCover, DogShort} from './dog';
+import {YAWN_SECONDS, YawnCover, YawnShort} from './yawn';
 import {SNOOZE_SECONDS, SnoozeCover, SnoozeShort} from './snooze';
 import {YELL_SECONDS, YellCover, YellShort} from './yell';
 import {MIDNIGHT_SECONDS, MidnightCover, MidnightShort} from './midnight';
@@ -35,5 +38,11 @@ registerRoot(() => (
     <Still id="ShortBlinkCover" component={BlinkCover} width={1080} height={1920} />
     <Composition id="ShortGrowl" component={GrowlShort} defaultProps={{voice: 'voiceover-growl-short.mp3'}} durationInFrames={Math.round(GROWL_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortGrowlCover" component={GrowlCover} width={1080} height={1920} />
+    <Composition id="ShortMosquito" component={MosquitoShort} defaultProps={{voice: 'voiceover-mosquito-short.mp3'}} durationInFrames={Math.round(MOSQUITO_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortMosquitoCover" component={MosquitoCover} width={1080} height={1920} />
+    <Composition id="ShortDog" component={DogShort} defaultProps={{voice: 'voiceover-dog-short.mp3'}} durationInFrames={Math.round(DOG_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortDogCover" component={DogCover} width={1080} height={1920} />
+    <Composition id="ShortYawn" component={YawnShort} defaultProps={{voice: 'voiceover-yawn-short.mp3'}} durationInFrames={Math.round(YAWN_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortYawnCover" component={YawnCover} width={1080} height={1920} />
   </>
 ));

@@ -1,0 +1,755 @@
+{
+ "duration": 39.3926875,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.242,
+   "end": 0.484
+  },
+  {
+   "word": "yawn.",
+   "para": 0,
+   "sent": 0,
+   "start": 0.525,
+   "end": 1.009
+  },
+  {
+   "word": "And",
+   "para": 1,
+   "sent": 1,
+   "start": 1.754,
+   "end": 1.895
+  },
+  {
+   "word": "ten",
+   "para": 1,
+   "sent": 1,
+   "start": 2.075,
+   "end": 2.357
+  },
+  {
+   "word": "people",
+   "para": 1,
+   "sent": 1,
+   "start": 2.417,
+   "end": 2.718
+  },
+  {
+   "word": "yawn",
+   "para": 1,
+   "sent": 1,
+   "start": 2.779,
+   "end": 3.04
+  },
+  {
+   "word": "with",
+   "para": 1,
+   "sent": 1,
+   "start": 3.08,
+   "end": 3.281
+  },
+  {
+   "word": "you.",
+   "para": 1,
+   "sent": 1,
+   "start": 3.321,
+   "end": 3.462
+  },
+  {
+   "word": "You",
+   "para": 2,
+   "sent": 2,
+   "start": 4.045,
+   "end": 4.206
+  },
+  {
+   "word": "yawn",
+   "para": 2,
+   "sent": 2,
+   "start": 4.246,
+   "end": 4.547
+  },
+  {
+   "word": "again.",
+   "para": 2,
+   "sent": 2,
+   "start": 4.587,
+   "end": 4.989
+  },
+  {
+   "word": "One",
+   "para": 2,
+   "sent": 3,
+   "start": 5.612,
+   "end": 5.733
+  },
+  {
+   "word": "hundred",
+   "para": 2,
+   "sent": 3,
+   "start": 5.894,
+   "end": 6.296
+  },
+  {
+   "word": "people.",
+   "para": 2,
+   "sent": 3,
+   "start": 6.356,
+   "end": 6.698
+  },
+  {
+   "word": "Your",
+   "para": 2,
+   "sent": 4,
+   "start": 7.039,
+   "end": 7.2
+  },
+  {
+   "word": "whole",
+   "para": 2,
+   "sent": 4,
+   "start": 7.26,
+   "end": 7.481
+  },
+  {
+   "word": "street",
+   "para": 2,
+   "sent": 4,
+   "start": 7.582,
+   "end": 7.903
+  },
+  {
+   "word": "is",
+   "para": 2,
+   "sent": 4,
+   "start": 7.944,
+   "end": 8.024
+  },
+  {
+   "word": "asleep.",
+   "para": 2,
+   "sent": 4,
+   "start": 8.084,
+   "end": 8.426
+  },
+  {
+   "word": "Again.",
+   "para": 3,
+   "sent": 5,
+   "start": 8.868,
+   "end": 9.289
+  },
+  {
+   "word": "One",
+   "para": 3,
+   "sent": 6,
+   "start": 9.911,
+   "end": 10.032
+  },
+  {
+   "word": "thousand.",
+   "para": 3,
+   "sent": 6,
+   "start": 10.172,
+   "end": 10.754
+  },
+  {
+   "word": "Your",
+   "para": 3,
+   "sent": 7,
+   "start": 10.995,
+   "end": 11.176
+  },
+  {
+   "word": "school",
+   "para": 3,
+   "sent": 7,
+   "start": 11.296,
+   "end": 11.637
+  },
+  {
+   "word": "is",
+   "para": 3,
+   "sent": 7,
+   "start": 11.718,
+   "end": 11.798
+  },
+  {
+   "word": "snoring.",
+   "para": 3,
+   "sent": 7,
+   "start": 11.838,
+   "end": 12.259
+  },
+  {
+   "word": "You",
+   "para": 4,
+   "sent": 8,
+   "start": 12.621,
+   "end": 12.761
+  },
+  {
+   "word": "try",
+   "para": 4,
+   "sent": 8,
+   "start": 12.821,
+   "end": 13.022
+  },
+  {
+   "word": "to",
+   "para": 4,
+   "sent": 8,
+   "start": 13.062,
+   "end": 13.123
+  },
+  {
+   "word": "hold",
+   "para": 4,
+   "sent": 8,
+   "start": 13.143,
+   "end": 13.323
+  },
+  {
+   "word": "it",
+   "para": 4,
+   "sent": 8,
+   "start": 13.364,
+   "end": 13.424
+  },
+  {
+   "word": "in.",
+   "para": 4,
+   "sent": 8,
+   "start": 13.484,
+   "end": 13.604
+  },
+  {
+   "word": "You",
+   "para": 4,
+   "sent": 9,
+   "start": 14.066,
+   "end": 14.207
+  },
+  {
+   "word": "drink",
+   "para": 4,
+   "sent": 9,
+   "start": 14.227,
+   "end": 14.407
+  },
+  {
+   "word": "ten",
+   "para": 4,
+   "sent": 9,
+   "start": 14.528,
+   "end": 14.809
+  },
+  {
+   "word": "coffees.",
+   "para": 4,
+   "sent": 9,
+   "start": 14.889,
+   "end": 15.331
+  },
+  {
+   "word": "You",
+   "para": 5,
+   "sent": 10,
+   "start": 15.833,
+   "end": 16.054
+  },
+  {
+   "word": "yawn.",
+   "para": 5,
+   "sent": 10,
+   "start": 16.094,
+   "end": 16.476
+  },
+  {
+   "word": "Ten",
+   "para": 5,
+   "sent": 11,
+   "start": 16.978,
+   "end": 17.279
+  },
+  {
+   "word": "thousand!",
+   "para": 5,
+   "sent": 11,
+   "start": 17.38,
+   "end": 17.862
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "sent": 12,
+   "start": 18.143,
+   "end": 18.263
+  },
+  {
+   "word": "whole",
+   "para": 5,
+   "sent": 12,
+   "start": 18.303,
+   "end": 18.504
+  },
+  {
+   "word": "stadium",
+   "para": 5,
+   "sent": 12,
+   "start": 18.625,
+   "end": 19.127
+  },
+  {
+   "word": "falls",
+   "para": 5,
+   "sent": 12,
+   "start": 19.167,
+   "end": 19.408
+  },
+  {
+   "word": "asleep.",
+   "para": 5,
+   "sent": 12,
+   "start": 19.468,
+   "end": 19.79
+  },
+  {
+   "word": "Even",
+   "para": 5,
+   "sent": 13,
+   "start": 20.131,
+   "end": 20.292
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "sent": 13,
+   "start": 20.332,
+   "end": 20.412
+  },
+  {
+   "word": "goalkeeper.",
+   "para": 5,
+   "sent": 13,
+   "start": 20.473,
+   "end": 21.095
+  },
+  {
+   "word": "Yawn.",
+   "para": 6,
+   "sent": 14,
+   "start": 21.457,
+   "end": 21.979
+  },
+  {
+   "word": "Yawn.",
+   "para": 6,
+   "sent": 15,
+   "start": 22.521,
+   "end": 23.023
+  },
+  {
+   "word": "Yawn.",
+   "para": 6,
+   "sent": 16,
+   "start": 23.405,
+   "end": 23.807
+  },
+  {
+   "word": "Ten",
+   "para": 6,
+   "sent": 17,
+   "start": 24.309,
+   "end": 24.63
+  },
+  {
+   "word": "million!",
+   "para": 6,
+   "sent": 17,
+   "start": 24.751,
+   "end": 25.212
+  },
+  {
+   "word": "The",
+   "para": 6,
+   "sent": 18,
+   "start": 25.574,
+   "end": 25.694
+  },
+  {
+   "word": "city",
+   "para": 6,
+   "sent": 18,
+   "start": 25.795,
+   "end": 26.056
+  },
+  {
+   "word": "goes",
+   "para": 6,
+   "sent": 18,
+   "start": 26.096,
+   "end": 26.317
+  },
+  {
+   "word": "dark.",
+   "para": 6,
+   "sent": 18,
+   "start": 26.458,
+   "end": 26.819
+  },
+  {
+   "word": "Yawn.",
+   "para": 7,
+   "sent": 19,
+   "start": 27.22,
+   "end": 27.742
+  },
+  {
+   "word": "Yawn.",
+   "para": 7,
+   "sent": 20,
+   "start": 27.762,
+   "end": 27.862
+  },
+  {
+   "word": "Yawn.",
+   "para": 7,
+   "sent": 21,
+   "start": 28.263,
+   "end": 28.804
+  },
+  {
+   "word": "Now",
+   "para": 7,
+   "sent": 22,
+   "start": 29.165,
+   "end": 29.446
+  },
+  {
+   "word": "the",
+   "para": 7,
+   "sent": 22,
+   "start": 29.506,
+   "end": 29.606
+  },
+  {
+   "word": "whole",
+   "para": 7,
+   "sent": 22,
+   "start": 30.067,
+   "end": 30.308
+  },
+  {
+   "word": "world",
+   "para": 7,
+   "sent": 22,
+   "start": 30.328,
+   "end": 30.468
+  },
+  {
+   "word": "is",
+   "para": 7,
+   "sent": 22,
+   "start": 30.488,
+   "end": 30.548
+  },
+  {
+   "word": "asleep.",
+   "para": 7,
+   "sent": 22,
+   "start": 30.668,
+   "end": 30.809
+  },
+  {
+   "word": "Everyone.",
+   "para": 8,
+   "sent": 23,
+   "start": 30.969,
+   "end": 31.41
+  },
+  {
+   "word": "Except",
+   "para": 8,
+   "sent": 24,
+   "start": 31.47,
+   "end": 31.851
+  },
+  {
+   "word": "one",
+   "para": 8,
+   "sent": 24,
+   "start": 31.871,
+   "end": 32.412
+  },
+  {
+   "word": "person.",
+   "para": 8,
+   "sent": 24,
+   "start": 32.452,
+   "end": 32.752
+  },
+  {
+   "word": "The",
+   "para": 9,
+   "sent": 25,
+   "start": 34.816,
+   "end": 34.937
+  },
+  {
+   "word": "one",
+   "para": 9,
+   "sent": 25,
+   "start": 35.037,
+   "end": 35.178
+  },
+  {
+   "word": "watching",
+   "para": 9,
+   "sent": 25,
+   "start": 35.238,
+   "end": 35.6
+  },
+  {
+   "word": "this",
+   "para": 9,
+   "sent": 25,
+   "start": 35.62,
+   "end": 35.761
+  },
+  {
+   "word": "video.",
+   "para": 9,
+   "sent": 25,
+   "start": 35.821,
+   "end": 36.243
+  },
+  {
+   "word": "Wait.",
+   "para": 10,
+   "sent": 26,
+   "start": 36.665,
+   "end": 36.886
+  },
+  {
+   "word": "Did",
+   "para": 10,
+   "sent": 27,
+   "start": 37.247,
+   "end": 37.388
+  },
+  {
+   "word": "you",
+   "para": 10,
+   "sent": 27,
+   "start": 37.408,
+   "end": 37.509
+  },
+  {
+   "word": "just",
+   "para": 10,
+   "sent": 27,
+   "start": 37.549,
+   "end": 37.71
+  },
+  {
+   "word": "yawn?",
+   "para": 10,
+   "sent": 27,
+   "start": 37.77,
+   "end": 38.031
+  },
+  {
+   "word": "Oh",
+   "para": 11,
+   "sent": 28,
+   "start": 38.577,
+   "end": 38.679
+  },
+  {
+   "word": "no.",
+   "para": 11,
+   "sent": 28,
+   "start": 38.821,
+   "end": 39.066
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You yawn.",
+   "para": 0,
+   "start": 0.242,
+   "end": 1.009
+  },
+  {
+   "text": "And ten people yawn with you.",
+   "para": 1,
+   "start": 1.754,
+   "end": 3.462
+  },
+  {
+   "text": "You yawn again.",
+   "para": 2,
+   "start": 4.045,
+   "end": 4.989
+  },
+  {
+   "text": "One hundred people.",
+   "para": 2,
+   "start": 5.612,
+   "end": 6.698
+  },
+  {
+   "text": "Your whole street is asleep.",
+   "para": 2,
+   "start": 7.039,
+   "end": 8.426
+  },
+  {
+   "text": "Again.",
+   "para": 3,
+   "start": 8.868,
+   "end": 9.289
+  },
+  {
+   "text": "One thousand.",
+   "para": 3,
+   "start": 9.911,
+   "end": 10.754
+  },
+  {
+   "text": "Your school is snoring.",
+   "para": 3,
+   "start": 10.995,
+   "end": 12.259
+  },
+  {
+   "text": "You try to hold it in.",
+   "para": 4,
+   "start": 12.621,
+   "end": 13.604
+  },
+  {
+   "text": "You drink ten coffees.",
+   "para": 4,
+   "start": 14.066,
+   "end": 15.331
+  },
+  {
+   "text": "You yawn.",
+   "para": 5,
+   "start": 15.833,
+   "end": 16.476
+  },
+  {
+   "text": "Ten thousand!",
+   "para": 5,
+   "start": 16.978,
+   "end": 17.862
+  },
+  {
+   "text": "The whole stadium falls asleep.",
+   "para": 5,
+   "start": 18.143,
+   "end": 19.79
+  },
+  {
+   "text": "Even the goalkeeper.",
+   "para": 5,
+   "start": 20.131,
+   "end": 21.095
+  },
+  {
+   "text": "Yawn.",
+   "para": 6,
+   "start": 21.457,
+   "end": 21.979
+  },
+  {
+   "text": "Yawn.",
+   "para": 6,
+   "start": 22.521,
+   "end": 23.023
+  },
+  {
+   "text": "Yawn.",
+   "para": 6,
+   "start": 23.405,
+   "end": 23.807
+  },
+  {
+   "text": "Ten million!",
+   "para": 6,
+   "start": 24.309,
+   "end": 25.212
+  },
+  {
+   "text": "The city goes dark.",
+   "para": 6,
+   "start": 25.574,
+   "end": 26.819
+  },
+  {
+   "text": "Yawn.",
+   "para": 7,
+   "start": 27.22,
+   "end": 27.742
+  },
+  {
+   "text": "Yawn.",
+   "para": 7,
+   "start": 27.762,
+   "end": 27.862
+  },
+  {
+   "text": "Yawn.",
+   "para": 7,
+   "start": 28.263,
+   "end": 28.804
+  },
+  {
+   "text": "Now the whole world is asleep.",
+   "para": 7,
+   "start": 29.165,
+   "end": 30.809
+  },
+  {
+   "text": "Everyone.",
+   "para": 8,
+   "start": 30.969,
+   "end": 31.41
+  },
+  {
+   "text": "Except one person.",
+   "para": 8,
+   "start": 31.47,
+   "end": 32.752
+  },
+  {
+   "text": "The one watching this video.",
+   "para": 9,
+   "start": 34.816,
+   "end": 36.243
+  },
+  {
+   "text": "Wait.",
+   "para": 10,
+   "start": 36.665,
+   "end": 36.886
+  },
+  {
+   "text": "Did you just yawn?",
+   "para": 10,
+   "start": 37.247,
+   "end": 38.031
+  },
+  {
+   "text": "Oh no.",
+   "para": 11,
+   "start": 38.577,
+   "end": 39.066
+  }
+ ]
+}

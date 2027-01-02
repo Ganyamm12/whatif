@@ -1,0 +1,582 @@
+{
+  "text": "You press the elevator button. Floor 10. Wrong floor. You press it again. Floor 100. Your ears pop. Again. Floor 1000. You're above the clouds. Again. Floor 10,000. The sky turns black. Again. Floor 100,000. You start to float. The elevator stops. Ding. The door's open. An alien walks in. It's holding its shopping. Ground floor, please. Finally, you go all the way down. You're home. And then you remember. You left your phone upstairs.",
+  "segments": [
+    {
+      "start": 0.091,
+      "end": 1.352,
+      "text": "You press the elevator button."
+    },
+    {
+      "start": 1.932,
+      "end": 2.672,
+      "text": "Floor 10."
+    },
+    {
+      "start": 3.453,
+      "end": 4.293,
+      "text": "Wrong floor."
+    },
+    {
+      "start": 5.013,
+      "end": 5.794,
+      "text": "You press it again."
+    },
+    {
+      "start": 6.454,
+      "end": 7.614,
+      "text": "Floor 100."
+    },
+    {
+      "start": 8.115,
+      "end": 9.135,
+      "text": "Your ears pop."
+    },
+    {
+      "start": 9.855,
+      "end": 10.136,
+      "text": "Again."
+    },
+    {
+      "start": 10.696,
+      "end": 11.976,
+      "text": "Floor 1000."
+    },
+    {
+      "start": 12.417,
+      "end": 13.717,
+      "text": "You're above the clouds."
+    },
+    {
+      "start": 14.257,
+      "end": 14.738,
+      "text": "Again."
+    },
+    {
+      "start": 15.158,
+      "end": 16.539,
+      "text": "Floor 10,000."
+    },
+    {
+      "start": 16.959,
+      "end": 18.359,
+      "text": "The sky turns black."
+    },
+    {
+      "start": 18.88,
+      "end": 19.4,
+      "text": "Again."
+    },
+    {
+      "start": 19.8,
+      "end": 21.921,
+      "text": "Floor 100,000."
+    },
+    {
+      "start": 22.361,
+      "end": 23.442,
+      "text": "You start to float."
+    },
+    {
+      "start": 24.122,
+      "end": 25.102,
+      "text": "The elevator stops."
+    },
+    {
+      "start": 25.663,
+      "end": 25.923,
+      "text": "Ding."
+    },
+    {
+      "start": 26.7,
+      "end": 27.621,
+      "text": "The door's open."
+    },
+    {
+      "start": 28.222,
+      "end": 29.504,
+      "text": "An alien walks in."
+    },
+    {
+      "start": 29.924,
+      "end": 31.046,
+      "text": "It's holding its shopping."
+    },
+    {
+      "start": 31.666,
+      "end": 32.588,
+      "text": "Ground floor, please."
+    },
+    {
+      "start": 33.349,
+      "end": 35.672,
+      "text": "Finally, you go all the way down."
+    },
+    {
+      "start": 36.032,
+      "end": 36.673,
+      "text": "You're home."
+    },
+    {
+      "start": 37.314,
+      "end": 38.275,
+      "text": "And then you remember."
+    },
+    {
+      "start": 38.696,
+      "end": 40.258,
+      "text": "You left your phone upstairs."
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.091,
+      "end": 0.191,
+      "score": 0.892
+    },
+    {
+      "word": "press",
+      "start": 0.231,
+      "end": 0.491,
+      "score": 0.751
+    },
+    {
+      "word": "the",
+      "start": 0.511,
+      "end": 0.591,
+      "score": 0.837
+    },
+    {
+      "word": "elevator",
+      "start": 0.671,
+      "end": 1.051,
+      "score": 0.868
+    },
+    {
+      "word": "button.",
+      "start": 1.091,
+      "end": 1.352,
+      "score": 0.933
+    },
+    {
+      "word": "Floor",
+      "start": 1.932,
+      "end": 2.252,
+      "score": 0.837
+    },
+    {
+      "word": "10.",
+      "start": 2.352,
+      "end": 2.672,
+      "score": 0.929
+    },
+    {
+      "word": "Wrong",
+      "start": 3.453,
+      "end": 3.773,
+      "score": 0.697
+    },
+    {
+      "word": "floor.",
+      "start": 3.853,
+      "end": 4.293,
+      "score": 0.818
+    },
+    {
+      "word": "You",
+      "start": 5.013,
+      "end": 5.113,
+      "score": 0.855
+    },
+    {
+      "word": "press",
+      "start": 5.153,
+      "end": 5.393,
+      "score": 0.847
+    },
+    {
+      "word": "it",
+      "start": 5.413,
+      "end": 5.473,
+      "score": 0.748
+    },
+    {
+      "word": "again.",
+      "start": 5.513,
+      "end": 5.794,
+      "score": 0.937
+    },
+    {
+      "word": "Floor",
+      "start": 6.454,
+      "end": 6.994,
+      "score": 0.708
+    },
+    {
+      "word": "100.",
+      "start": 7.134,
+      "end": 7.614,
+      "score": 0.854
+    },
+    {
+      "word": "Your",
+      "start": 8.115,
+      "end": 8.275,
+      "score": 0.91
+    },
+    {
+      "word": "ears",
+      "start": 8.415,
+      "end": 8.655,
+      "score": 0.764
+    },
+    {
+      "word": "pop.",
+      "start": 8.795,
+      "end": 9.135,
+      "score": 0.854
+    },
+    {
+      "word": "Again.",
+      "start": 9.855,
+      "end": 10.136,
+      "score": 0.911
+    },
+    {
+      "word": "Floor",
+      "start": 10.696,
+      "end": 11.296,
+      "score": 0.635
+    },
+    {
+      "word": "1000.",
+      "start": 11.636,
+      "end": 11.976,
+      "score": 0.821
+    },
+    {
+      "word": "You're",
+      "start": 12.417,
+      "end": 12.597,
+      "score": 0.938
+    },
+    {
+      "word": "above",
+      "start": 12.657,
+      "end": 13.037,
+      "score": 0.866
+    },
+    {
+      "word": "the",
+      "start": 13.097,
+      "end": 13.177,
+      "score": 0.882
+    },
+    {
+      "word": "clouds.",
+      "start": 13.237,
+      "end": 13.717,
+      "score": 0.91
+    },
+    {
+      "word": "Again.",
+      "start": 14.257,
+      "end": 14.738,
+      "score": 0.779
+    },
+    {
+      "word": "Floor",
+      "start": 15.158,
+      "end": 15.458,
+      "score": 0.647
+    },
+    {
+      "word": "10,000.",
+      "start": 15.618,
+      "end": 16.539,
+      "score": 0.808
+    },
+    {
+      "word": "The",
+      "start": 16.959,
+      "end": 17.059,
+      "score": 0.833
+    },
+    {
+      "word": "sky",
+      "start": 17.159,
+      "end": 17.519,
+      "score": 0.927
+    },
+    {
+      "word": "turns",
+      "start": 17.579,
+      "end": 17.859,
+      "score": 0.75
+    },
+    {
+      "word": "black.",
+      "start": 17.959,
+      "end": 18.359,
+      "score": 0.903
+    },
+    {
+      "word": "Again.",
+      "start": 18.88,
+      "end": 19.4,
+      "score": 0.843
+    },
+    {
+      "word": "Floor",
+      "start": 19.8,
+      "end": 20.58,
+      "score": 0.78
+    },
+    {
+      "word": "100,000.",
+      "start": 20.6,
+      "end": 21.921,
+      "score": 0.816
+    },
+    {
+      "word": "You",
+      "start": 22.361,
+      "end": 22.521,
+      "score": 0.837
+    },
+    {
+      "word": "start",
+      "start": 22.581,
+      "end": 22.821,
+      "score": 0.984
+    },
+    {
+      "word": "to",
+      "start": 22.861,
+      "end": 22.941,
+      "score": 0.879
+    },
+    {
+      "word": "float.",
+      "start": 23.081,
+      "end": 23.442,
+      "score": 0.956
+    },
+    {
+      "word": "The",
+      "start": 24.122,
+      "end": 24.222,
+      "score": 0.714
+    },
+    {
+      "word": "elevator",
+      "start": 24.302,
+      "end": 24.682,
+      "score": 0.792
+    },
+    {
+      "word": "stops.",
+      "start": 24.742,
+      "end": 25.102,
+      "score": 0.929
+    },
+    {
+      "word": "Ding.",
+      "start": 25.663,
+      "end": 25.923,
+      "score": 0.784
+    },
+    {
+      "word": "The",
+      "start": 26.7,
+      "end": 26.8,
+      "score": 0.952
+    },
+    {
+      "word": "door's",
+      "start": 26.86,
+      "end": 27.201,
+      "score": 0.642
+    },
+    {
+      "word": "open.",
+      "start": 27.381,
+      "end": 27.621,
+      "score": 0.947
+    },
+    {
+      "word": "An",
+      "start": 28.222,
+      "end": 28.322,
+      "score": 0.859
+    },
+    {
+      "word": "alien",
+      "start": 28.582,
+      "end": 28.963,
+      "score": 0.944
+    },
+    {
+      "word": "walks",
+      "start": 29.003,
+      "end": 29.303,
+      "score": 0.957
+    },
+    {
+      "word": "in.",
+      "start": 29.404,
+      "end": 29.504,
+      "score": 0.888
+    },
+    {
+      "word": "It's",
+      "start": 29.924,
+      "end": 30.064,
+      "score": 0.654
+    },
+    {
+      "word": "holding",
+      "start": 30.104,
+      "end": 30.405,
+      "score": 0.809
+    },
+    {
+      "word": "its",
+      "start": 30.445,
+      "end": 30.565,
+      "score": 0.754
+    },
+    {
+      "word": "shopping.",
+      "start": 30.625,
+      "end": 31.046,
+      "score": 0.917
+    },
+    {
+      "word": "Ground",
+      "start": 31.666,
+      "end": 31.927,
+      "score": 0.913
+    },
+    {
+      "word": "floor,",
+      "start": 31.967,
+      "end": 32.247,
+      "score": 0.793
+    },
+    {
+      "word": "please.",
+      "start": 32.287,
+      "end": 32.588,
+      "score": 0.899
+    },
+    {
+      "word": "Finally,",
+      "start": 33.349,
+      "end": 33.909,
+      "score": 0.89
+    },
+    {
+      "word": "you",
+      "start": 34.25,
+      "end": 34.39,
+      "score": 0.832
+    },
+    {
+      "word": "go",
+      "start": 34.43,
+      "end": 34.55,
+      "score": 0.755
+    },
+    {
+      "word": "all",
+      "start": 34.851,
+      "end": 35.031,
+      "score": 0.712
+    },
+    {
+      "word": "the",
+      "start": 35.071,
+      "end": 35.151,
+      "score": 0.836
+    },
+    {
+      "word": "way",
+      "start": 35.191,
+      "end": 35.331,
+      "score": 0.781
+    },
+    {
+      "word": "down.",
+      "start": 35.371,
+      "end": 35.672,
+      "score": 0.845
+    },
+    {
+      "word": "You're",
+      "start": 36.032,
+      "end": 36.252,
+      "score": 0.465
+    },
+    {
+      "word": "home.",
+      "start": 36.312,
+      "end": 36.673,
+      "score": 0.863
+    },
+    {
+      "word": "And",
+      "start": 37.314,
+      "end": 37.394,
+      "score": 0.876
+    },
+    {
+      "word": "then",
+      "start": 37.474,
+      "end": 37.634,
+      "score": 0.982
+    },
+    {
+      "word": "you",
+      "start": 37.674,
+      "end": 37.814,
+      "score": 0.913
+    },
+    {
+      "word": "remember.",
+      "start": 37.854,
+      "end": 38.275,
+      "score": 0.917
+    },
+    {
+      "word": "You",
+      "start": 38.696,
+      "end": 38.876,
+      "score": 0.8
+    },
+    {
+      "word": "left",
+      "start": 38.896,
+      "end": 39.056,
+      "score": 0.966
+    },
+    {
+      "word": "your",
+      "start": 39.096,
+      "end": 39.236,
+      "score": 0.763
+    },
+    {
+      "word": "phone",
+      "start": 39.376,
+      "end": 39.677,
+      "score": 0.95
+    },
+    {
+      "word": "upstairs.",
+      "start": 39.737,
+      "end": 40.258,
+      "score": 0.84
+    }
+  ]
+}

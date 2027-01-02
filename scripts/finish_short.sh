@@ -6,5 +6,5 @@ ffmpeg -v error -y -t $((H+1)) -i $V -vf scale=360:-2 -an -preset ultrafast $W/p
 for i in 1 2; do ffmpeg -hide_banner -nostats -i $W/p$i.mp4 -vf "freezedetect=n=0.0005:d=1.5,blackdetect=d=0.03" -f null - 2>&1 | grep -E "freeze_|black_start"; ffmpeg -v error -y -i $W/p$i.mp4 -vf "fps=1,scale=150:-1,tile=10x2" -frames:v 1 $W/t$i.jpg; done
 ffmpeg -hide_banner -nostats -i $V -vn -af volumedetect -f null - 2>&1 | grep -o "max_volume.*"
 convert $W/t1.jpg $W/t2.jpg -append $W/final.jpg
-rm -rf $W/zip; mkdir -p $W/zip; cp $V $W/zip/1-video.mp4; cp $D/cover-$N.jpg $W/zip/2-thumbnail.jpg; cp $D/upload-$N.md $W/zip/3-upload-details.txt
+rm -rf "${W:?}"/zip; mkdir -p $W/zip; cp $V $W/zip/1-video.mp4; cp $D/cover-$N.jpg $W/zip/2-thumbnail.jpg; cp $D/upload-$N.md $W/zip/3-upload-details.txt
 rm -f $D/$N-upload.zip; (cd $W/zip && zip -q -0 "$OLDPWD/$D/$N-upload.zip" *); unzip -t $D/$N-upload.zip | tail -1; ls -lh $D/$N-upload.zip

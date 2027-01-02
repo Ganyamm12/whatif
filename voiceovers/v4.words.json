@@ -1,0 +1,628 @@
+{
+  "text": "You take one bite of grandma's noodles. Yum. But every bite is ten times spicier. Bite two. Your nose is running. Bite three. Smoke comes out of your ears! You want to stop. But grandma is watching. Bite four. You breathe fire! The curtains are gone! Bite five! You shoot through the roof like a rocket! You land back in your chair. The bowl is empty. You did it! Grandma tastes the last drop. She thinks about it. Too mild. And she fills your bowl again.",
+  "segments": [
+    {
+      "start": 0.091,
+      "end": 2.254,
+      "text": "You take one bite of grandma's noodles."
+    },
+    {
+      "start": 2.674,
+      "end": 3.055,
+      "text": "Yum."
+    },
+    {
+      "start": 3.636,
+      "end": 6.399,
+      "text": "But every bite is ten times spicier."
+    },
+    {
+      "start": 7.1,
+      "end": 7.621,
+      "text": "Bite two."
+    },
+    {
+      "start": 8.202,
+      "end": 9.143,
+      "text": "Your nose is running."
+    },
+    {
+      "start": 9.804,
+      "end": 10.404,
+      "text": "Bite three."
+    },
+    {
+      "start": 10.985,
+      "end": 12.527,
+      "text": "Smoke comes out of your ears!"
+    },
+    {
+      "start": 12.988,
+      "end": 13.909,
+      "text": "You want to stop."
+    },
+    {
+      "start": 14.33,
+      "end": 15.531,
+      "text": "But grandma is watching."
+    },
+    {
+      "start": 16.052,
+      "end": 16.572,
+      "text": "Bite four."
+    },
+    {
+      "start": 17.053,
+      "end": 18.174,
+      "text": "You breathe fire!"
+    },
+    {
+      "start": 18.534,
+      "end": 19.635,
+      "text": "The curtains are gone!"
+    },
+    {
+      "start": 20.075,
+      "end": 20.736,
+      "text": "Bite five!"
+    },
+    {
+      "start": 21.096,
+      "end": 22.957,
+      "text": "You shoot through the roof like a rocket!"
+    },
+    {
+      "start": 23.457,
+      "end": 24.638,
+      "text": "You land back in your chair."
+    },
+    {
+      "start": 25.119,
+      "end": 25.879,
+      "text": "The bowl is empty."
+    },
+    {
+      "start": 26.359,
+      "end": 26.78,
+      "text": "You did it!"
+    },
+    {
+      "start": 27.32,
+      "end": 28.881,
+      "text": "Grandma tastes the last drop."
+    },
+    {
+      "start": 29.401,
+      "end": 30.142,
+      "text": "She thinks about it."
+    },
+    {
+      "start": 30.662,
+      "end": 31.223,
+      "text": "Too mild."
+    },
+    {
+      "start": 31.703,
+      "end": 33.064,
+      "text": "And she fills your bowl again."
+    }
+  ],
+  "words": [
+    {
+      "word": "You",
+      "start": 0.091,
+      "end": 0.251,
+      "score": 0.793
+    },
+    {
+      "word": "take",
+      "start": 0.271,
+      "end": 0.492,
+      "score": 0.847
+    },
+    {
+      "word": "one",
+      "start": 0.812,
+      "end": 0.932,
+      "score": 0.756
+    },
+    {
+      "word": "bite",
+      "start": 1.012,
+      "end": 1.213,
+      "score": 0.87
+    },
+    {
+      "word": "of",
+      "start": 1.253,
+      "end": 1.313,
+      "score": 0.75
+    },
+    {
+      "word": "grandma's",
+      "start": 1.353,
+      "end": 1.813,
+      "score": 0.723
+    },
+    {
+      "word": "noodles.",
+      "start": 1.873,
+      "end": 2.254,
+      "score": 0.854
+    },
+    {
+      "word": "Yum.",
+      "start": 2.674,
+      "end": 3.055,
+      "score": 0.631
+    },
+    {
+      "word": "But",
+      "start": 3.636,
+      "end": 3.816,
+      "score": 0.914
+    },
+    {
+      "word": "every",
+      "start": 4.156,
+      "end": 4.397,
+      "score": 0.667
+    },
+    {
+      "word": "bite",
+      "start": 4.497,
+      "end": 4.757,
+      "score": 0.851
+    },
+    {
+      "word": "is",
+      "start": 4.837,
+      "end": 4.917,
+      "score": 0.67
+    },
+    {
+      "word": "ten",
+      "start": 5.098,
+      "end": 5.378,
+      "score": 0.879
+    },
+    {
+      "word": "times",
+      "start": 5.458,
+      "end": 5.738,
+      "score": 0.702
+    },
+    {
+      "word": "spicier.",
+      "start": 5.819,
+      "end": 6.399,
+      "score": 0.87
+    },
+    {
+      "word": "Bite",
+      "start": 7.1,
+      "end": 7.3,
+      "score": 0.964
+    },
+    {
+      "word": "two.",
+      "start": 7.381,
+      "end": 7.621,
+      "score": 0.916
+    },
+    {
+      "word": "Your",
+      "start": 8.202,
+      "end": 8.362,
+      "score": 0.719
+    },
+    {
+      "word": "nose",
+      "start": 8.422,
+      "end": 8.662,
+      "score": 0.985
+    },
+    {
+      "word": "is",
+      "start": 8.702,
+      "end": 8.802,
+      "score": 0.631
+    },
+    {
+      "word": "running.",
+      "start": 8.862,
+      "end": 9.143,
+      "score": 0.908
+    },
+    {
+      "word": "Bite",
+      "start": 9.804,
+      "end": 10.004,
+      "score": 0.874
+    },
+    {
+      "word": "three.",
+      "start": 10.104,
+      "end": 10.404,
+      "score": 0.775
+    },
+    {
+      "word": "Smoke",
+      "start": 10.985,
+      "end": 11.326,
+      "score": 0.817
+    },
+    {
+      "word": "comes",
+      "start": 11.366,
+      "end": 11.566,
+      "score": 0.893
+    },
+    {
+      "word": "out",
+      "start": 11.606,
+      "end": 11.706,
+      "score": 0.861
+    },
+    {
+      "word": "of",
+      "start": 11.726,
+      "end": 11.786,
+      "score": 0.748
+    },
+    {
+      "word": "your",
+      "start": 11.806,
+      "end": 11.966,
+      "score": 0.851
+    },
+    {
+      "word": "ears!",
+      "start": 12.187,
+      "end": 12.527,
+      "score": 0.753
+    },
+    {
+      "word": "You",
+      "start": 12.988,
+      "end": 13.148,
+      "score": 0.916
+    },
+    {
+      "word": "want",
+      "start": 13.188,
+      "end": 13.408,
+      "score": 0.654
+    },
+    {
+      "word": "to",
+      "start": 13.448,
+      "end": 13.529,
+      "score": 0.838
+    },
+    {
+      "word": "stop.",
+      "start": 13.589,
+      "end": 13.909,
+      "score": 0.932
+    },
+    {
+      "word": "But",
+      "start": 14.33,
+      "end": 14.47,
+      "score": 0.789
+    },
+    {
+      "word": "grandma",
+      "start": 14.53,
+      "end": 14.95,
+      "score": 0.85
+    },
+    {
+      "word": "is",
+      "start": 14.99,
+      "end": 15.071,
+      "score": 0.504
+    },
+    {
+      "word": "watching.",
+      "start": 15.131,
+      "end": 15.531,
+      "score": 0.872
+    },
+    {
+      "word": "Bite",
+      "start": 16.052,
+      "end": 16.252,
+      "score": 0.923
+    },
+    {
+      "word": "four.",
+      "start": 16.332,
+      "end": 16.572,
+      "score": 0.844
+    },
+    {
+      "word": "You",
+      "start": 17.053,
+      "end": 17.213,
+      "score": 0.997
+    },
+    {
+      "word": "breathe",
+      "start": 17.273,
+      "end": 17.573,
+      "score": 0.874
+    },
+    {
+      "word": "fire!",
+      "start": 17.714,
+      "end": 18.174,
+      "score": 0.818
+    },
+    {
+      "word": "The",
+      "start": 18.534,
+      "end": 18.614,
+      "score": 0.864
+    },
+    {
+      "word": "curtains",
+      "start": 18.694,
+      "end": 19.034,
+      "score": 0.838
+    },
+    {
+      "word": "are",
+      "start": 19.094,
+      "end": 19.195,
+      "score": 0.778
+    },
+    {
+      "word": "gone!",
+      "start": 19.255,
+      "end": 19.635,
+      "score": 0.835
+    },
+    {
+      "word": "Bite",
+      "start": 20.075,
+      "end": 20.275,
+      "score": 0.844
+    },
+    {
+      "word": "five!",
+      "start": 20.375,
+      "end": 20.736,
+      "score": 0.836
+    },
+    {
+      "word": "You",
+      "start": 21.096,
+      "end": 21.276,
+      "score": 0.926
+    },
+    {
+      "word": "shoot",
+      "start": 21.336,
+      "end": 21.536,
+      "score": 0.911
+    },
+    {
+      "word": "through",
+      "start": 21.576,
+      "end": 21.756,
+      "score": 0.858
+    },
+    {
+      "word": "the",
+      "start": 21.776,
+      "end": 21.856,
+      "score": 0.822
+    },
+    {
+      "word": "roof",
+      "start": 21.916,
+      "end": 22.157,
+      "score": 0.814
+    },
+    {
+      "word": "like",
+      "start": 22.197,
+      "end": 22.317,
+      "score": 0.886
+    },
+    {
+      "word": "a",
+      "start": 22.377,
+      "end": 22.417,
+      "score": 0.496
+    },
+    {
+      "word": "rocket!",
+      "start": 22.517,
+      "end": 22.957,
+      "score": 0.936
+    },
+    {
+      "word": "You",
+      "start": 23.457,
+      "end": 23.597,
+      "score": 0.914
+    },
+    {
+      "word": "land",
+      "start": 23.617,
+      "end": 23.838,
+      "score": 0.898
+    },
+    {
+      "word": "back",
+      "start": 23.878,
+      "end": 24.078,
+      "score": 0.792
+    },
+    {
+      "word": "in",
+      "start": 24.118,
+      "end": 24.178,
+      "score": 0.756
+    },
+    {
+      "word": "your",
+      "start": 24.218,
+      "end": 24.338,
+      "score": 0.838
+    },
+    {
+      "word": "chair.",
+      "start": 24.378,
+      "end": 24.638,
+      "score": 0.842
+    },
+    {
+      "word": "The",
+      "start": 25.119,
+      "end": 25.219,
+      "score": 0.673
+    },
+    {
+      "word": "bowl",
+      "start": 25.239,
+      "end": 25.439,
+      "score": 0.883
+    },
+    {
+      "word": "is",
+      "start": 25.499,
+      "end": 25.559,
+      "score": 0.904
+    },
+    {
+      "word": "empty.",
+      "start": 25.619,
+      "end": 25.879,
+      "score": 0.833
+    },
+    {
+      "word": "You",
+      "start": 26.359,
+      "end": 26.479,
+      "score": 0.883
+    },
+    {
+      "word": "did",
+      "start": 26.519,
+      "end": 26.7,
+      "score": 0.797
+    },
+    {
+      "word": "it!",
+      "start": 26.72,
+      "end": 26.78,
+      "score": 0.915
+    },
+    {
+      "word": "Grandma",
+      "start": 27.32,
+      "end": 27.68,
+      "score": 0.848
+    },
+    {
+      "word": "tastes",
+      "start": 27.74,
+      "end": 28.02,
+      "score": 0.759
+    },
+    {
+      "word": "the",
+      "start": 28.061,
+      "end": 28.161,
+      "score": 0.835
+    },
+    {
+      "word": "last",
+      "start": 28.201,
+      "end": 28.501,
+      "score": 0.755
+    },
+    {
+      "word": "drop.",
+      "start": 28.561,
+      "end": 28.881,
+      "score": 0.933
+    },
+    {
+      "word": "She",
+      "start": 29.401,
+      "end": 29.501,
+      "score": 0.999
+    },
+    {
+      "word": "thinks",
+      "start": 29.542,
+      "end": 29.762,
+      "score": 0.906
+    },
+    {
+      "word": "about",
+      "start": 29.822,
+      "end": 30.062,
+      "score": 0.923
+    },
+    {
+      "word": "it.",
+      "start": 30.082,
+      "end": 30.142,
+      "score": 0.994
+    },
+    {
+      "word": "Too",
+      "start": 30.662,
+      "end": 30.802,
+      "score": 0.965
+    },
+    {
+      "word": "mild.",
+      "start": 30.862,
+      "end": 31.223,
+      "score": 0.881
+    },
+    {
+      "word": "And",
+      "start": 31.703,
+      "end": 31.783,
+      "score": 0.991
+    },
+    {
+      "word": "she",
+      "start": 31.843,
+      "end": 31.983,
+      "score": 0.869
+    },
+    {
+      "word": "fills",
+      "start": 32.043,
+      "end": 32.303,
+      "score": 0.919
+    },
+    {
+      "word": "your",
+      "start": 32.343,
+      "end": 32.483,
+      "score": 0.821
+    },
+    {
+      "word": "bowl",
+      "start": 32.544,
+      "end": 32.784,
+      "score": 0.881
+    },
+    {
+      "word": "again.",
+      "start": 32.844,
+      "end": 33.064,
+      "score": 0.88
+    }
+  ]
+}

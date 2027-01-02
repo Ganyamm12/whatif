@@ -1,0 +1,686 @@
+{
+ "duration": 32.130625,
+ "words": [
+  {
+   "word": "Snip!",
+   "para": 0,
+   "sent": 0,
+   "start": 0.161,
+   "end": 0.483
+  },
+  {
+   "word": "Nice",
+   "para": 0,
+   "sent": 1,
+   "start": 0.926,
+   "end": 1.187
+  },
+  {
+   "word": "haircut.",
+   "para": 0,
+   "sent": 1,
+   "start": 1.228,
+   "end": 1.771
+  },
+  {
+   "word": "But",
+   "para": 1,
+   "sent": 2,
+   "start": 2.113,
+   "end": 2.253
+  },
+  {
+   "word": "it",
+   "para": 1,
+   "sent": 2,
+   "start": 2.293,
+   "end": 2.354
+  },
+  {
+   "word": "grows",
+   "para": 1,
+   "sent": 2,
+   "start": 2.374,
+   "end": 2.635
+  },
+  {
+   "word": "back.",
+   "para": 1,
+   "sent": 2,
+   "start": 2.735,
+   "end": 3.116
+  },
+  {
+   "word": "Ten",
+   "para": 1,
+   "sent": 3,
+   "start": 3.578,
+   "end": 3.799
+  },
+  {
+   "word": "times",
+   "para": 1,
+   "sent": 3,
+   "start": 3.879,
+   "end": 4.18
+  },
+  {
+   "word": "longer.",
+   "para": 1,
+   "sent": 3,
+   "start": 4.261,
+   "end": 4.642
+  },
+  {
+   "word": "Snip!",
+   "para": 2,
+   "sent": 4,
+   "start": 5.064,
+   "end": 5.405
+  },
+  {
+   "word": "Now",
+   "para": 2,
+   "sent": 5,
+   "start": 5.867,
+   "end": 6.048
+  },
+  {
+   "word": "it's",
+   "para": 2,
+   "sent": 5,
+   "start": 6.108,
+   "end": 6.229
+  },
+  {
+   "word": "longer",
+   "para": 2,
+   "sent": 5,
+   "start": 6.289,
+   "end": 6.55
+  },
+  {
+   "word": "than",
+   "para": 2,
+   "sent": 5,
+   "start": 6.59,
+   "end": 6.711
+  },
+  {
+   "word": "a",
+   "para": 2,
+   "sent": 5,
+   "start": 6.751,
+   "end": 6.771
+  },
+  {
+   "word": "bus.",
+   "para": 2,
+   "sent": 5,
+   "start": 6.912,
+   "end": 7.334
+  },
+  {
+   "word": "Snip!",
+   "para": 3,
+   "sent": 6,
+   "start": 7.736,
+   "end": 8.059
+  },
+  {
+   "word": "Now",
+   "para": 3,
+   "sent": 7,
+   "start": 8.462,
+   "end": 8.643
+  },
+  {
+   "word": "it",
+   "para": 3,
+   "sent": 7,
+   "start": 8.684,
+   "end": 8.764
+  },
+  {
+   "word": "fills",
+   "para": 3,
+   "sent": 7,
+   "start": 8.825,
+   "end": 9.067
+  },
+  {
+   "word": "the",
+   "para": 3,
+   "sent": 7,
+   "start": 9.107,
+   "end": 9.208
+  },
+  {
+   "word": "whole",
+   "para": 3,
+   "sent": 7,
+   "start": 9.248,
+   "end": 9.45
+  },
+  {
+   "word": "street!",
+   "para": 3,
+   "sent": 7,
+   "start": 9.551,
+   "end": 9.994
+  },
+  {
+   "word": "Cars",
+   "para": 4,
+   "sent": 8,
+   "start": 10.377,
+   "end": 10.657
+  },
+  {
+   "word": "are",
+   "para": 4,
+   "sent": 8,
+   "start": 10.697,
+   "end": 10.818
+  },
+  {
+   "word": "stuck.",
+   "para": 4,
+   "sent": 8,
+   "start": 10.958,
+   "end": 11.379
+  },
+  {
+   "word": "Birds",
+   "para": 4,
+   "sent": 9,
+   "start": 11.78,
+   "end": 12.101
+  },
+  {
+   "word": "move",
+   "para": 4,
+   "sent": 9,
+   "start": 12.161,
+   "end": 12.362
+  },
+  {
+   "word": "in.",
+   "para": 4,
+   "sent": 9,
+   "start": 12.442,
+   "end": 12.563
+  },
+  {
+   "word": "Somebody",
+   "para": 4,
+   "sent": 10,
+   "start": 12.984,
+   "end": 13.224
+  },
+  {
+   "word": "lost",
+   "para": 4,
+   "sent": 10,
+   "start": 13.245,
+   "end": 13.445
+  },
+  {
+   "word": "a",
+   "para": 4,
+   "sent": 10,
+   "start": 13.505,
+   "end": 13.565
+  },
+  {
+   "word": "dog",
+   "para": 4,
+   "sent": 10,
+   "start": 13.646,
+   "end": 13.946
+  },
+  {
+   "word": "in",
+   "para": 4,
+   "sent": 10,
+   "start": 13.987,
+   "end": 14.047
+  },
+  {
+   "word": "there.",
+   "para": 4,
+   "sent": 10,
+   "start": 14.087,
+   "end": 14.267
+  },
+  {
+   "word": "The",
+   "para": 5,
+   "sent": 11,
+   "start": 14.669,
+   "end": 14.769
+  },
+  {
+   "word": "barber",
+   "para": 5,
+   "sent": 11,
+   "start": 14.85,
+   "end": 15.232
+  },
+  {
+   "word": "brings",
+   "para": 5,
+   "sent": 11,
+   "start": 15.332,
+   "end": 15.574
+  },
+  {
+   "word": "a",
+   "para": 5,
+   "sent": 11,
+   "start": 15.634,
+   "end": 15.674
+  },
+  {
+   "word": "chainsaw.",
+   "para": 5,
+   "sent": 11,
+   "start": 15.755,
+   "end": 16.338
+  },
+  {
+   "word": "Now",
+   "para": 6,
+   "sent": 12,
+   "start": 16.7,
+   "end": 16.881
+  },
+  {
+   "word": "your",
+   "para": 6,
+   "sent": 12,
+   "start": 16.921,
+   "end": 17.061
+  },
+  {
+   "word": "hair",
+   "para": 6,
+   "sent": 12,
+   "start": 17.102,
+   "end": 17.262
+  },
+  {
+   "word": "covers",
+   "para": 6,
+   "sent": 12,
+   "start": 17.323,
+   "end": 17.624
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "sent": 12,
+   "start": 17.664,
+   "end": 17.785
+  },
+  {
+   "word": "whole",
+   "para": 6,
+   "sent": 12,
+   "start": 17.865,
+   "end": 18.107
+  },
+  {
+   "word": "city!",
+   "para": 6,
+   "sent": 12,
+   "start": 18.247,
+   "end": 18.589
+  },
+  {
+   "word": "You",
+   "para": 7,
+   "sent": 13,
+   "start": 18.971,
+   "end": 19.132
+  },
+  {
+   "word": "climb",
+   "para": 7,
+   "sent": 13,
+   "start": 19.172,
+   "end": 19.433
+  },
+  {
+   "word": "on",
+   "para": 7,
+   "sent": 13,
+   "start": 19.493,
+   "end": 19.574
+  },
+  {
+   "word": "top,",
+   "para": 7,
+   "sent": 13,
+   "start": 19.654,
+   "end": 19.955
+  },
+  {
+   "word": "all",
+   "para": 7,
+   "sent": 13,
+   "start": 20.377,
+   "end": 20.538
+  },
+  {
+   "word": "alone.",
+   "para": 7,
+   "sent": 13,
+   "start": 20.598,
+   "end": 20.9
+  },
+  {
+   "word": "Then",
+   "para": 8,
+   "sent": 14,
+   "start": 21.443,
+   "end": 21.645
+  },
+  {
+   "word": "something",
+   "para": 8,
+   "sent": 14,
+   "start": 21.726,
+   "end": 22.11
+  },
+  {
+   "word": "pulls",
+   "para": 8,
+   "sent": 14,
+   "start": 22.191,
+   "end": 22.493
+  },
+  {
+   "word": "on",
+   "para": 8,
+   "sent": 14,
+   "start": 22.554,
+   "end": 22.615
+  },
+  {
+   "word": "your",
+   "para": 8,
+   "sent": 14,
+   "start": 22.655,
+   "end": 22.796
+  },
+  {
+   "word": "hair.",
+   "para": 8,
+   "sent": 14,
+   "start": 22.857,
+   "end": 23.059
+  },
+  {
+   "word": "Someone",
+   "para": 9,
+   "sent": 15,
+   "start": 23.664,
+   "end": 24.006
+  },
+  {
+   "word": "is",
+   "para": 9,
+   "sent": 15,
+   "start": 24.046,
+   "end": 24.127
+  },
+  {
+   "word": "climbing",
+   "para": 9,
+   "sent": 15,
+   "start": 24.207,
+   "end": 24.57
+  },
+  {
+   "word": "up.",
+   "para": 9,
+   "sent": 15,
+   "start": 24.731,
+   "end": 24.832
+  },
+  {
+   "word": "Closer.",
+   "para": 10,
+   "sent": 16,
+   "start": 25.235,
+   "end": 25.7
+  },
+  {
+   "word": "Closer.",
+   "para": 10,
+   "sent": 17,
+   "start": 26.186,
+   "end": 26.711
+  },
+  {
+   "word": "It's",
+   "para": 11,
+   "sent": 18,
+   "start": 27.137,
+   "end": 27.3
+  },
+  {
+   "word": "the",
+   "para": 11,
+   "sent": 18,
+   "start": 27.341,
+   "end": 27.442
+  },
+  {
+   "word": "barber.",
+   "para": 11,
+   "sent": 18,
+   "start": 27.483,
+   "end": 27.89
+  },
+  {
+   "word": "\"That'll",
+   "para": 12,
+   "sent": 19,
+   "start": 28.295,
+   "end": 28.558
+  },
+  {
+   "word": "be",
+   "para": 12,
+   "sent": 19,
+   "start": 28.578,
+   "end": 28.659
+  },
+  {
+   "word": "ten",
+   "para": 12,
+   "sent": 19,
+   "start": 28.699,
+   "end": 28.901
+  },
+  {
+   "word": "dollars.\"",
+   "para": 12,
+   "sent": 19,
+   "start": 28.941,
+   "end": 29.305
+  },
+  {
+   "word": "\"And",
+   "para": 13,
+   "sent": 20,
+   "start": 30.718,
+   "end": 30.798
+  },
+  {
+   "word": "you",
+   "para": 13,
+   "sent": 20,
+   "start": 30.879,
+   "end": 31.02
+  },
+  {
+   "word": "need",
+   "para": 13,
+   "sent": 20,
+   "start": 31.061,
+   "end": 31.222
+  },
+  {
+   "word": "a",
+   "para": 13,
+   "sent": 20,
+   "start": 31.263,
+   "end": 31.283
+  },
+  {
+   "word": "little",
+   "para": 13,
+   "sent": 20,
+   "start": 31.323,
+   "end": 31.525
+  },
+  {
+   "word": "trim.\"",
+   "para": 13,
+   "sent": 20,
+   "start": 31.586,
+   "end": 31.888
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Snip!",
+   "para": 0,
+   "start": 0.161,
+   "end": 0.483
+  },
+  {
+   "text": "Nice haircut.",
+   "para": 0,
+   "start": 0.926,
+   "end": 1.771
+  },
+  {
+   "text": "But it grows back.",
+   "para": 1,
+   "start": 2.113,
+   "end": 3.116
+  },
+  {
+   "text": "Ten times longer.",
+   "para": 1,
+   "start": 3.578,
+   "end": 4.642
+  },
+  {
+   "text": "Snip!",
+   "para": 2,
+   "start": 5.064,
+   "end": 5.405
+  },
+  {
+   "text": "Now it's longer than a bus.",
+   "para": 2,
+   "start": 5.867,
+   "end": 7.334
+  },
+  {
+   "text": "Snip!",
+   "para": 3,
+   "start": 7.736,
+   "end": 8.059
+  },
+  {
+   "text": "Now it fills the whole street!",
+   "para": 3,
+   "start": 8.462,
+   "end": 9.994
+  },
+  {
+   "text": "Cars are stuck.",
+   "para": 4,
+   "start": 10.377,
+   "end": 11.379
+  },
+  {
+   "text": "Birds move in.",
+   "para": 4,
+   "start": 11.78,
+   "end": 12.563
+  },
+  {
+   "text": "Somebody lost a dog in there.",
+   "para": 4,
+   "start": 12.984,
+   "end": 14.267
+  },
+  {
+   "text": "The barber brings a chainsaw.",
+   "para": 5,
+   "start": 14.669,
+   "end": 16.338
+  },
+  {
+   "text": "Now your hair covers the whole city!",
+   "para": 6,
+   "start": 16.7,
+   "end": 18.589
+  },
+  {
+   "text": "You climb on top, all alone.",
+   "para": 7,
+   "start": 18.971,
+   "end": 20.9
+  },
+  {
+   "text": "Then something pulls on your hair.",
+   "para": 8,
+   "start": 21.443,
+   "end": 23.059
+  },
+  {
+   "text": "Someone is climbing up.",
+   "para": 9,
+   "start": 23.664,
+   "end": 24.832
+  },
+  {
+   "text": "Closer.",
+   "para": 10,
+   "start": 25.235,
+   "end": 25.7
+  },
+  {
+   "text": "Closer.",
+   "para": 10,
+   "start": 26.186,
+   "end": 26.711
+  },
+  {
+   "text": "It's the barber.",
+   "para": 11,
+   "start": 27.137,
+   "end": 27.89
+  },
+  {
+   "text": "\"That'll be ten dollars.\"",
+   "para": 12,
+   "start": 28.295,
+   "end": 29.305
+  },
+  {
+   "text": "\"And you need a little trim.\"",
+   "para": 13,
+   "start": 30.718,
+   "end": 31.888
+  }
+ ]
+}

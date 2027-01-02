@@ -1,0 +1,575 @@
+{
+  "text": "Snip. Nice haircut. But it grows back 10 times longer. Snip. Now it's longer than a bus. Snip. Now it fills the whole street. Cars are stuck. Birds move in. Somebody lost a dog in there. The barber brings a chainsaw. Now your hair covers the whole city. You climb on top all alone. Then something pulls on your hair. Someone is climbing up. Closer. Closer. It's the barber. That'll be $10. And you need a little trim.",
+  "segments": [
+    {
+      "start": 0.131,
+      "end": 0.471,
+      "text": "Snip."
+    },
+    {
+      "start": 0.931,
+      "end": 1.772,
+      "text": "Nice haircut."
+    },
+    {
+      "start": 2.092,
+      "end": 4.653,
+      "text": "But it grows back 10 times longer."
+    },
+    {
+      "start": 5.073,
+      "end": 5.394,
+      "text": "Snip."
+    },
+    {
+      "start": 5.854,
+      "end": 7.314,
+      "text": "Now it's longer than a bus."
+    },
+    {
+      "start": 7.755,
+      "end": 8.055,
+      "text": "Snip."
+    },
+    {
+      "start": 8.475,
+      "end": 9.996,
+      "text": "Now it fills the whole street."
+    },
+    {
+      "start": 10.396,
+      "end": 11.376,
+      "text": "Cars are stuck."
+    },
+    {
+      "start": 11.797,
+      "end": 12.577,
+      "text": "Birds move in."
+    },
+    {
+      "start": 12.977,
+      "end": 14.298,
+      "text": "Somebody lost a dog in there."
+    },
+    {
+      "start": 14.678,
+      "end": 16.399,
+      "text": "The barber brings a chainsaw."
+    },
+    {
+      "start": 16.719,
+      "end": 18.6,
+      "text": "Now your hair covers the whole city."
+    },
+    {
+      "start": 18.98,
+      "end": 20.921,
+      "text": "You climb on top all alone."
+    },
+    {
+      "start": 21.441,
+      "end": 23.122,
+      "text": "Then something pulls on your hair."
+    },
+    {
+      "start": 23.682,
+      "end": 24.823,
+      "text": "Someone is climbing up."
+    },
+    {
+      "start": 25.243,
+      "end": 25.703,
+      "text": "Closer."
+    },
+    {
+      "start": 26.183,
+      "end": 26.744,
+      "text": "Closer."
+    },
+    {
+      "start": 27.164,
+      "end": 27.944,
+      "text": "It's the barber."
+    },
+    {
+      "start": 28.324,
+      "end": 28.745,
+      "text": "That'll be $10."
+    },
+    {
+      "start": 30.571,
+      "end": 31.893,
+      "text": "And you need a little trim."
+    }
+  ],
+  "words": [
+    {
+      "word": "Snip.",
+      "start": 0.131,
+      "end": 0.471,
+      "score": 0.928
+    },
+    {
+      "word": "Nice",
+      "start": 0.931,
+      "end": 1.172,
+      "score": 0.848
+    },
+    {
+      "word": "haircut.",
+      "start": 1.232,
+      "end": 1.772,
+      "score": 0.818
+    },
+    {
+      "word": "But",
+      "start": 2.092,
+      "end": 2.232,
+      "score": 0.993
+    },
+    {
+      "word": "it",
+      "start": 2.292,
+      "end": 2.352,
+      "score": 0.776
+    },
+    {
+      "word": "grows",
+      "start": 2.392,
+      "end": 2.652,
+      "score": 0.82
+    },
+    {
+      "word": "back",
+      "start": 2.732,
+      "end": 3.092,
+      "score": 0.866
+    },
+    {
+      "word": "10",
+      "start": 3.573,
+      "end": 3.793,
+      "score": 0.78
+    },
+    {
+      "word": "times",
+      "start": 3.873,
+      "end": 4.193,
+      "score": 0.64
+    },
+    {
+      "word": "longer.",
+      "start": 4.253,
+      "end": 4.653,
+      "score": 0.778
+    },
+    {
+      "word": "Snip.",
+      "start": 5.073,
+      "end": 5.394,
+      "score": 0.887
+    },
+    {
+      "word": "Now",
+      "start": 5.854,
+      "end": 6.034,
+      "score": 0.822
+    },
+    {
+      "word": "it's",
+      "start": 6.094,
+      "end": 6.214,
+      "score": 0.859
+    },
+    {
+      "word": "longer",
+      "start": 6.294,
+      "end": 6.554,
+      "score": 0.838
+    },
+    {
+      "word": "than",
+      "start": 6.594,
+      "end": 6.694,
+      "score": 0.896
+    },
+    {
+      "word": "a",
+      "start": 6.734,
+      "end": 6.774,
+      "score": 0.5
+    },
+    {
+      "word": "bus.",
+      "start": 6.934,
+      "end": 7.314,
+      "score": 0.981
+    },
+    {
+      "word": "Snip.",
+      "start": 7.755,
+      "end": 8.055,
+      "score": 0.932
+    },
+    {
+      "word": "Now",
+      "start": 8.475,
+      "end": 8.615,
+      "score": 0.865
+    },
+    {
+      "word": "it",
+      "start": 8.675,
+      "end": 8.755,
+      "score": 0.842
+    },
+    {
+      "word": "fills",
+      "start": 8.815,
+      "end": 9.055,
+      "score": 0.894
+    },
+    {
+      "word": "the",
+      "start": 9.095,
+      "end": 9.195,
+      "score": 0.758
+    },
+    {
+      "word": "whole",
+      "start": 9.235,
+      "end": 9.415,
+      "score": 0.706
+    },
+    {
+      "word": "street.",
+      "start": 9.535,
+      "end": 9.996,
+      "score": 0.881
+    },
+    {
+      "word": "Cars",
+      "start": 10.396,
+      "end": 10.656,
+      "score": 0.808
+    },
+    {
+      "word": "are",
+      "start": 10.716,
+      "end": 10.816,
+      "score": 0.672
+    },
+    {
+      "word": "stuck.",
+      "start": 10.976,
+      "end": 11.376,
+      "score": 0.894
+    },
+    {
+      "word": "Birds",
+      "start": 11.797,
+      "end": 12.097,
+      "score": 0.827
+    },
+    {
+      "word": "move",
+      "start": 12.157,
+      "end": 12.357,
+      "score": 0.854
+    },
+    {
+      "word": "in.",
+      "start": 12.437,
+      "end": 12.577,
+      "score": 0.817
+    },
+    {
+      "word": "Somebody",
+      "start": 12.977,
+      "end": 13.237,
+      "score": 0.886
+    },
+    {
+      "word": "lost",
+      "start": 13.257,
+      "end": 13.457,
+      "score": 0.371
+    },
+    {
+      "word": "a",
+      "start": 13.517,
+      "end": 13.577,
+      "score": 0.436
+    },
+    {
+      "word": "dog",
+      "start": 13.657,
+      "end": 13.938,
+      "score": 0.999
+    },
+    {
+      "word": "in",
+      "start": 13.978,
+      "end": 14.058,
+      "score": 0.776
+    },
+    {
+      "word": "there.",
+      "start": 14.098,
+      "end": 14.298,
+      "score": 0.902
+    },
+    {
+      "word": "The",
+      "start": 14.678,
+      "end": 14.778,
+      "score": 0.959
+    },
+    {
+      "word": "barber",
+      "start": 14.858,
+      "end": 15.258,
+      "score": 0.792
+    },
+    {
+      "word": "brings",
+      "start": 15.338,
+      "end": 15.578,
+      "score": 0.775
+    },
+    {
+      "word": "a",
+      "start": 15.638,
+      "end": 15.678,
+      "score": 0.498
+    },
+    {
+      "word": "chainsaw.",
+      "start": 15.758,
+      "end": 16.399,
+      "score": 0.82
+    },
+    {
+      "word": "Now",
+      "start": 16.719,
+      "end": 16.879,
+      "score": 0.894
+    },
+    {
+      "word": "your",
+      "start": 16.919,
+      "end": 17.079,
+      "score": 0.705
+    },
+    {
+      "word": "hair",
+      "start": 17.099,
+      "end": 17.279,
+      "score": 0.707
+    },
+    {
+      "word": "covers",
+      "start": 17.339,
+      "end": 17.639,
+      "score": 0.825
+    },
+    {
+      "word": "the",
+      "start": 17.679,
+      "end": 17.799,
+      "score": 0.775
+    },
+    {
+      "word": "whole",
+      "start": 17.879,
+      "end": 18.14,
+      "score": 0.689
+    },
+    {
+      "word": "city.",
+      "start": 18.26,
+      "end": 18.6,
+      "score": 0.86
+    },
+    {
+      "word": "You",
+      "start": 18.98,
+      "end": 19.14,
+      "score": 0.992
+    },
+    {
+      "word": "climb",
+      "start": 19.18,
+      "end": 19.44,
+      "score": 0.799
+    },
+    {
+      "word": "on",
+      "start": 19.48,
+      "end": 19.58,
+      "score": 0.742
+    },
+    {
+      "word": "top",
+      "start": 19.64,
+      "end": 19.94,
+      "score": 0.949
+    },
+    {
+      "word": "all",
+      "start": 20.381,
+      "end": 20.541,
+      "score": 0.813
+    },
+    {
+      "word": "alone.",
+      "start": 20.601,
+      "end": 20.921,
+      "score": 0.925
+    },
+    {
+      "word": "Then",
+      "start": 21.441,
+      "end": 21.641,
+      "score": 0.94
+    },
+    {
+      "word": "something",
+      "start": 21.741,
+      "end": 22.101,
+      "score": 0.848
+    },
+    {
+      "word": "pulls",
+      "start": 22.181,
+      "end": 22.482,
+      "score": 0.823
+    },
+    {
+      "word": "on",
+      "start": 22.542,
+      "end": 22.622,
+      "score": 0.795
+    },
+    {
+      "word": "your",
+      "start": 22.642,
+      "end": 22.782,
+      "score": 0.796
+    },
+    {
+      "word": "hair.",
+      "start": 22.842,
+      "end": 23.122,
+      "score": 0.917
+    },
+    {
+      "word": "Someone",
+      "start": 23.682,
+      "end": 24.002,
+      "score": 0.921
+    },
+    {
+      "word": "is",
+      "start": 24.062,
+      "end": 24.142,
+      "score": 0.507
+    },
+    {
+      "word": "climbing",
+      "start": 24.202,
+      "end": 24.583,
+      "score": 0.784
+    },
+    {
+      "word": "up.",
+      "start": 24.723,
+      "end": 24.823,
+      "score": 0.978
+    },
+    {
+      "word": "Closer.",
+      "start": 25.243,
+      "end": 25.703,
+      "score": 0.851
+    },
+    {
+      "word": "Closer.",
+      "start": 26.183,
+      "end": 26.744,
+      "score": 0.777
+    },
+    {
+      "word": "It's",
+      "start": 27.164,
+      "end": 27.304,
+      "score": 0.739
+    },
+    {
+      "word": "the",
+      "start": 27.344,
+      "end": 27.444,
+      "score": 0.833
+    },
+    {
+      "word": "barber.",
+      "start": 27.504,
+      "end": 27.944,
+      "score": 0.836
+    },
+    {
+      "word": "That'll",
+      "start": 28.324,
+      "end": 28.564,
+      "score": 0.944
+    },
+    {
+      "word": "be",
+      "start": 28.584,
+      "end": 28.644,
+      "score": 0.994
+    },
+    {
+      "word": "$10.",
+      "start": 28.664,
+      "end": 28.745,
+      "score": 0.96
+    },
+    {
+      "word": "And",
+      "start": 30.571,
+      "end": 30.778,
+      "score": 0.291
+    },
+    {
+      "word": "you",
+      "start": 30.881,
+      "end": 31.046,
+      "score": 0.818
+    },
+    {
+      "word": "need",
+      "start": 31.067,
+      "end": 31.232,
+      "score": 0.968
+    },
+    {
+      "word": "a",
+      "start": 31.273,
+      "end": 31.294,
+      "score": 0.999
+    },
+    {
+      "word": "little",
+      "start": 31.335,
+      "end": 31.542,
+      "score": 0.828
+    },
+    {
+      "word": "trim.",
+      "start": 31.604,
+      "end": 31.893,
+      "score": 0.926
+    }
+  ]
+}

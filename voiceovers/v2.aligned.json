@@ -1,0 +1,912 @@
+{
+ "duration": 43.2326875,
+ "words": [
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 0,
+   "start": 0.382,
+   "end": 0.562
+  },
+  {
+   "word": "pet",
+   "para": 0,
+   "sent": 0,
+   "start": 0.643,
+   "end": 0.863
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 0,
+   "start": 0.904,
+   "end": 1.064
+  },
+  {
+   "word": "puppy.",
+   "para": 0,
+   "sent": 0,
+   "start": 1.124,
+   "end": 1.526
+  },
+  {
+   "word": "Good",
+   "para": 0,
+   "sent": 1,
+   "start": 1.968,
+   "end": 2.249
+  },
+  {
+   "word": "boy.",
+   "para": 0,
+   "sent": 1,
+   "start": 2.39,
+   "end": 2.912
+  },
+  {
+   "word": "And",
+   "para": 1,
+   "sent": 2,
+   "start": 3.515,
+   "end": 3.616
+  },
+  {
+   "word": "he",
+   "para": 1,
+   "sent": 2,
+   "start": 3.656,
+   "end": 3.717
+  },
+  {
+   "word": "gets",
+   "para": 1,
+   "sent": 2,
+   "start": 3.757,
+   "end": 3.959
+  },
+  {
+   "word": "ten",
+   "para": 1,
+   "sent": 2,
+   "start": 4.12,
+   "end": 4.443
+  },
+  {
+   "word": "times",
+   "para": 1,
+   "sent": 2,
+   "start": 4.523,
+   "end": 4.866
+  },
+  {
+   "word": "bigger.",
+   "para": 1,
+   "sent": 2,
+   "start": 4.967,
+   "end": 5.35
+  },
+  {
+   "word": "Now",
+   "para": 2,
+   "sent": 3,
+   "start": 6.477,
+   "end": 6.658
+  },
+  {
+   "word": "he's",
+   "para": 2,
+   "sent": 3,
+   "start": 6.718,
+   "end": 6.859
+  },
+  {
+   "word": "as",
+   "para": 2,
+   "sent": 3,
+   "start": 6.899,
+   "end": 6.979
+  },
+  {
+   "word": "big",
+   "para": 2,
+   "sent": 3,
+   "start": 7.1,
+   "end": 7.301
+  },
+  {
+   "word": "as",
+   "para": 2,
+   "sent": 3,
+   "start": 7.341,
+   "end": 7.421
+  },
+  {
+   "word": "an",
+   "para": 2,
+   "sent": 3,
+   "start": 7.441,
+   "end": 7.502
+  },
+  {
+   "word": "elephant.",
+   "para": 2,
+   "sent": 3,
+   "start": 7.763,
+   "end": 8.245
+  },
+  {
+   "word": "And",
+   "para": 2,
+   "sent": 4,
+   "start": 8.707,
+   "end": 8.808
+  },
+  {
+   "word": "he",
+   "para": 2,
+   "sent": 4,
+   "start": 8.848,
+   "end": 8.928
+  },
+  {
+   "word": "still",
+   "para": 2,
+   "sent": 4,
+   "start": 9.069,
+   "end": 9.431
+  },
+  {
+   "word": "wants",
+   "para": 2,
+   "sent": 4,
+   "start": 9.491,
+   "end": 9.692
+  },
+  {
+   "word": "to",
+   "para": 2,
+   "sent": 4,
+   "start": 9.732,
+   "end": 9.832
+  },
+  {
+   "word": "sit",
+   "para": 2,
+   "sent": 4,
+   "start": 9.873,
+   "end": 10.013
+  },
+  {
+   "word": "on",
+   "para": 2,
+   "sent": 4,
+   "start": 10.053,
+   "end": 10.114
+  },
+  {
+   "word": "your",
+   "para": 2,
+   "sent": 4,
+   "start": 10.134,
+   "end": 10.274
+  },
+  {
+   "word": "lap.",
+   "para": 2,
+   "sent": 4,
+   "start": 10.294,
+   "end": 10.576
+  },
+  {
+   "word": "You",
+   "para": 3,
+   "sent": 5,
+   "start": 11.158,
+   "end": 11.318
+  },
+  {
+   "word": "pet",
+   "para": 3,
+   "sent": 5,
+   "start": 11.339,
+   "end": 11.519
+  },
+  {
+   "word": "him",
+   "para": 3,
+   "sent": 5,
+   "start": 11.559,
+   "end": 11.66
+  },
+  {
+   "word": "again.",
+   "para": 3,
+   "sent": 5,
+   "start": 11.7,
+   "end": 11.981
+  },
+  {
+   "word": "Now",
+   "para": 3,
+   "sent": 6,
+   "start": 12.001,
+   "end": 12.823
+  },
+  {
+   "word": "he's",
+   "para": 3,
+   "sent": 6,
+   "start": 12.863,
+   "end": 13.044
+  },
+  {
+   "word": "taller",
+   "para": 3,
+   "sent": 6,
+   "start": 13.104,
+   "end": 13.465
+  },
+  {
+   "word": "than",
+   "para": 3,
+   "sent": 6,
+   "start": 13.485,
+   "end": 13.606
+  },
+  {
+   "word": "your",
+   "para": 3,
+   "sent": 6,
+   "start": 13.646,
+   "end": 13.806
+  },
+  {
+   "word": "house!",
+   "para": 3,
+   "sent": 6,
+   "start": 13.887,
+   "end": 14.288
+  },
+  {
+   "word": "Again.",
+   "para": 4,
+   "sent": 7,
+   "start": 14.93,
+   "end": 15.251
+  },
+  {
+   "word": "Now",
+   "para": 4,
+   "sent": 8,
+   "start": 15.933,
+   "end": 16.114
+  },
+  {
+   "word": "he's",
+   "para": 4,
+   "sent": 8,
+   "start": 16.154,
+   "end": 16.294
+  },
+  {
+   "word": "as",
+   "para": 4,
+   "sent": 8,
+   "start": 16.354,
+   "end": 16.415
+  },
+  {
+   "word": "tall",
+   "para": 4,
+   "sent": 8,
+   "start": 16.495,
+   "end": 16.796
+  },
+  {
+   "word": "as",
+   "para": 4,
+   "sent": 8,
+   "start": 16.836,
+   "end": 16.896
+  },
+  {
+   "word": "the",
+   "para": 4,
+   "sent": 8,
+   "start": 16.936,
+   "end": 17.017
+  },
+  {
+   "word": "Eiffel",
+   "para": 4,
+   "sent": 8,
+   "start": 17.037,
+   "end": 17.538
+  },
+  {
+   "word": "Tower!",
+   "para": 4,
+   "sent": 8,
+   "start": 17.598,
+   "end": 18.06
+  },
+  {
+   "word": "He",
+   "para": 5,
+   "sent": 9,
+   "start": 18.683,
+   "end": 18.784
+  },
+  {
+   "word": "wags",
+   "para": 5,
+   "sent": 9,
+   "start": 18.844,
+   "end": 19.106
+  },
+  {
+   "word": "his",
+   "para": 5,
+   "sent": 9,
+   "start": 19.147,
+   "end": 19.227
+  },
+  {
+   "word": "tail.",
+   "para": 5,
+   "sent": 9,
+   "start": 19.268,
+   "end": 19.59
+  },
+  {
+   "word": "There",
+   "para": 5,
+   "sent": 10,
+   "start": 19.993,
+   "end": 20.195
+  },
+  {
+   "word": "goes",
+   "para": 5,
+   "sent": 10,
+   "start": 20.235,
+   "end": 20.457
+  },
+  {
+   "word": "the",
+   "para": 5,
+   "sent": 10,
+   "start": 20.497,
+   "end": 20.618
+  },
+  {
+   "word": "city.",
+   "para": 5,
+   "sent": 10,
+   "start": 20.678,
+   "end": 21.021
+  },
+  {
+   "word": "You",
+   "para": 6,
+   "sent": 11,
+   "start": 21.464,
+   "end": 21.644
+  },
+  {
+   "word": "have",
+   "para": 6,
+   "sent": 11,
+   "start": 21.765,
+   "end": 21.986
+  },
+  {
+   "word": "to",
+   "para": 6,
+   "sent": 11,
+   "start": 22.026,
+   "end": 22.106
+  },
+  {
+   "word": "stop.",
+   "para": 6,
+   "sent": 11,
+   "start": 22.166,
+   "end": 22.508
+  },
+  {
+   "word": "But",
+   "para": 6,
+   "sent": 12,
+   "start": 23.009,
+   "end": 23.11
+  },
+  {
+   "word": "he",
+   "para": 6,
+   "sent": 12,
+   "start": 23.15,
+   "end": 23.25
+  },
+  {
+   "word": "gives",
+   "para": 6,
+   "sent": 12,
+   "start": 23.311,
+   "end": 23.491
+  },
+  {
+   "word": "you",
+   "para": 6,
+   "sent": 12,
+   "start": 23.531,
+   "end": 23.632
+  },
+  {
+   "word": "the",
+   "para": 6,
+   "sent": 12,
+   "start": 23.672,
+   "end": 23.772
+  },
+  {
+   "word": "eyes.",
+   "para": 6,
+   "sent": 12,
+   "start": 24.013,
+   "end": 24.154
+  },
+  {
+   "word": "Okay.",
+   "para": 7,
+   "sent": 13,
+   "start": 24.836,
+   "end": 25.178
+  },
+  {
+   "word": "One",
+   "para": 7,
+   "sent": 14,
+   "start": 25.761,
+   "end": 25.901
+  },
+  {
+   "word": "more.",
+   "para": 7,
+   "sent": 14,
+   "start": 25.941,
+   "end": 26.243
+  },
+  {
+   "word": "Now",
+   "para": 7,
+   "sent": 15,
+   "start": 26.845,
+   "end": 27.046
+  },
+  {
+   "word": "he's",
+   "para": 7,
+   "sent": 15,
+   "start": 27.107,
+   "end": 27.267
+  },
+  {
+   "word": "a",
+   "para": 7,
+   "sent": 15,
+   "start": 27.328,
+   "end": 27.388
+  },
+  {
+   "word": "mountain!",
+   "para": 7,
+   "sent": 15,
+   "start": 27.589,
+   "end": 28.111
+  },
+  {
+   "word": "Pet.",
+   "para": 8,
+   "sent": 16,
+   "start": 28.693,
+   "end": 29.014
+  },
+  {
+   "word": "Pet.",
+   "para": 8,
+   "sent": 17,
+   "start": 29.355,
+   "end": 29.675
+  },
+  {
+   "word": "Pet.",
+   "para": 8,
+   "sent": 18,
+   "start": 29.996,
+   "end": 30.317
+  },
+  {
+   "word": "Pet.",
+   "para": 8,
+   "sent": 19,
+   "start": 30.637,
+   "end": 30.958
+  },
+  {
+   "word": "Now",
+   "para": 8,
+   "sent": 20,
+   "start": 31.359,
+   "end": 31.559
+  },
+  {
+   "word": "he's",
+   "para": 8,
+   "sent": 20,
+   "start": 31.579,
+   "end": 31.8
+  },
+  {
+   "word": "bigger",
+   "para": 8,
+   "sent": 20,
+   "start": 31.94,
+   "end": 32.241
+  },
+  {
+   "word": "than",
+   "para": 8,
+   "sent": 20,
+   "start": 32.261,
+   "end": 32.421
+  },
+  {
+   "word": "Earth!",
+   "para": 8,
+   "sent": 20,
+   "start": 32.441,
+   "end": 33.063
+  },
+  {
+   "word": "Then",
+   "para": 9,
+   "sent": 21,
+   "start": 33.769,
+   "end": 33.89
+  },
+  {
+   "word": "he",
+   "para": 9,
+   "sent": 21,
+   "start": 33.911,
+   "end": 34.012
+  },
+  {
+   "word": "runs",
+   "para": 9,
+   "sent": 21,
+   "start": 34.073,
+   "end": 34.296
+  },
+  {
+   "word": "away.",
+   "para": 9,
+   "sent": 21,
+   "start": 34.357,
+   "end": 34.621
+  },
+  {
+   "word": "And",
+   "para": 10,
+   "sent": 22,
+   "start": 35.247,
+   "end": 35.327
+  },
+  {
+   "word": "he",
+   "para": 10,
+   "sent": 22,
+   "start": 35.368,
+   "end": 35.428
+  },
+  {
+   "word": "comes",
+   "para": 10,
+   "sent": 22,
+   "start": 35.488,
+   "end": 35.709
+  },
+  {
+   "word": "back",
+   "para": 10,
+   "sent": 22,
+   "start": 35.81,
+   "end": 36.051
+  },
+  {
+   "word": "with",
+   "para": 10,
+   "sent": 22,
+   "start": 36.112,
+   "end": 36.212
+  },
+  {
+   "word": "something",
+   "para": 10,
+   "sent": 22,
+   "start": 36.272,
+   "end": 36.574
+  },
+  {
+   "word": "in",
+   "para": 10,
+   "sent": 22,
+   "start": 36.594,
+   "end": 36.634
+  },
+  {
+   "word": "his",
+   "para": 10,
+   "sent": 22,
+   "start": 36.674,
+   "end": 36.775
+  },
+  {
+   "word": "mouth.",
+   "para": 10,
+   "sent": 22,
+   "start": 36.835,
+   "end": 37.117
+  },
+  {
+   "word": "It's",
+   "para": 11,
+   "sent": 23,
+   "start": 37.781,
+   "end": 37.922
+  },
+  {
+   "word": "the",
+   "para": 11,
+   "sent": 23,
+   "start": 37.982,
+   "end": 38.083
+  },
+  {
+   "word": "Moon.",
+   "para": 11,
+   "sent": 23,
+   "start": 38.244,
+   "end": 38.687
+  },
+  {
+   "word": "He",
+   "para": 11,
+   "sent": 24,
+   "start": 39.171,
+   "end": 39.251
+  },
+  {
+   "word": "wants",
+   "para": 11,
+   "sent": 24,
+   "start": 39.312,
+   "end": 39.493
+  },
+  {
+   "word": "you",
+   "para": 11,
+   "sent": 24,
+   "start": 39.513,
+   "end": 39.614
+  },
+  {
+   "word": "to",
+   "para": 11,
+   "sent": 24,
+   "start": 39.634,
+   "end": 39.715
+  },
+  {
+   "word": "throw",
+   "para": 11,
+   "sent": 24,
+   "start": 39.815,
+   "end": 40.097
+  },
+  {
+   "word": "it.",
+   "para": 11,
+   "sent": 24,
+   "start": 40.117,
+   "end": 40.178
+  },
+  {
+   "word": "Who's",
+   "para": 12,
+   "sent": 25,
+   "start": 41.365,
+   "end": 41.646
+  },
+  {
+   "word": "a",
+   "para": 12,
+   "sent": 25,
+   "start": 41.686,
+   "end": 41.746
+  },
+  {
+   "word": "good",
+   "para": 12,
+   "sent": 25,
+   "start": 41.847,
+   "end": 42.108
+  },
+  {
+   "word": "boy?",
+   "para": 12,
+   "sent": 25,
+   "start": 42.208,
+   "end": 42.71
+  }
+ ],
+ "sentences": [
+  {
+   "text": "You pet your puppy.",
+   "para": 0,
+   "start": 0.382,
+   "end": 1.526
+  },
+  {
+   "text": "Good boy.",
+   "para": 0,
+   "start": 1.968,
+   "end": 2.912
+  },
+  {
+   "text": "And he gets ten times bigger.",
+   "para": 1,
+   "start": 3.515,
+   "end": 5.35
+  },
+  {
+   "text": "Now he's as big as an elephant.",
+   "para": 2,
+   "start": 6.477,
+   "end": 8.245
+  },
+  {
+   "text": "And he still wants to sit on your lap.",
+   "para": 2,
+   "start": 8.707,
+   "end": 10.576
+  },
+  {
+   "text": "You pet him again.",
+   "para": 3,
+   "start": 11.158,
+   "end": 11.981
+  },
+  {
+   "text": "Now he's taller than your house!",
+   "para": 3,
+   "start": 12.001,
+   "end": 14.288
+  },
+  {
+   "text": "Again.",
+   "para": 4,
+   "start": 14.93,
+   "end": 15.251
+  },
+  {
+   "text": "Now he's as tall as the Eiffel Tower!",
+   "para": 4,
+   "start": 15.933,
+   "end": 18.06
+  },
+  {
+   "text": "He wags his tail.",
+   "para": 5,
+   "start": 18.683,
+   "end": 19.59
+  },
+  {
+   "text": "There goes the city.",
+   "para": 5,
+   "start": 19.993,
+   "end": 21.021
+  },
+  {
+   "text": "You have to stop.",
+   "para": 6,
+   "start": 21.464,
+   "end": 22.508
+  },
+  {
+   "text": "But he gives you the eyes.",
+   "para": 6,
+   "start": 23.009,
+   "end": 24.154
+  },
+  {
+   "text": "Okay.",
+   "para": 7,
+   "start": 24.836,
+   "end": 25.178
+  },
+  {
+   "text": "One more.",
+   "para": 7,
+   "start": 25.761,
+   "end": 26.243
+  },
+  {
+   "text": "Now he's a mountain!",
+   "para": 7,
+   "start": 26.845,
+   "end": 28.111
+  },
+  {
+   "text": "Pet.",
+   "para": 8,
+   "start": 28.693,
+   "end": 29.014
+  },
+  {
+   "text": "Pet.",
+   "para": 8,
+   "start": 29.355,
+   "end": 29.675
+  },
+  {
+   "text": "Pet.",
+   "para": 8,
+   "start": 29.996,
+   "end": 30.317
+  },
+  {
+   "text": "Pet.",
+   "para": 8,
+   "start": 30.637,
+   "end": 30.958
+  },
+  {
+   "text": "Now he's bigger than Earth!",
+   "para": 8,
+   "start": 31.359,
+   "end": 33.063
+  },
+  {
+   "text": "Then he runs away.",
+   "para": 9,
+   "start": 33.769,
+   "end": 34.621
+  },
+  {
+   "text": "And he comes back with something in his mouth.",
+   "para": 10,
+   "start": 35.247,
+   "end": 37.117
+  },
+  {
+   "text": "It's the Moon.",
+   "para": 11,
+   "start": 37.781,
+   "end": 38.687
+  },
+  {
+   "text": "He wants you to throw it.",
+   "para": 11,
+   "start": 39.171,
+   "end": 40.178
+  },
+  {
+   "text": "Who's a good boy?",
+   "para": 12,
+   "start": 41.365,
+   "end": 42.71
+  }
+ ]
+}
