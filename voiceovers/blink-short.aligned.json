@@ -1,0 +1,820 @@
+{
+ "duration": 38.1126875,
+ "words": [
+  {
+   "word": "Don't",
+   "para": 0,
+   "sent": 0,
+   "start": 0.14,
+   "end": 0.38
+  },
+  {
+   "word": "blink.",
+   "para": 0,
+   "sent": 0,
+   "start": 0.52,
+   "end": 0.86
+  },
+  {
+   "word": "Something",
+   "para": 0,
+   "sent": 1,
+   "start": 1.581,
+   "end": 1.961
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 1,
+   "start": 2.021,
+   "end": 2.101
+  },
+  {
+   "word": "looking",
+   "para": 0,
+   "sent": 1,
+   "start": 2.161,
+   "end": 2.461
+  },
+  {
+   "word": "for",
+   "para": 0,
+   "sent": 1,
+   "start": 2.501,
+   "end": 2.621
+  },
+  {
+   "word": "you.",
+   "para": 0,
+   "sent": 1,
+   "start": 2.641,
+   "end": 2.821
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 2,
+   "start": 3.461,
+   "end": 3.601
+  },
+  {
+   "word": "ten",
+   "para": 0,
+   "sent": 2,
+   "start": 3.681,
+   "end": 3.901
+  },
+  {
+   "word": "thousand",
+   "para": 0,
+   "sent": 2,
+   "start": 3.981,
+   "end": 4.361
+  },
+  {
+   "word": "kilometers",
+   "para": 0,
+   "sent": 2,
+   "start": 4.401,
+   "end": 4.882
+  },
+  {
+   "word": "away.",
+   "para": 0,
+   "sent": 2,
+   "start": 4.942,
+   "end": 5.242
+  },
+  {
+   "word": "But",
+   "para": 0,
+   "sent": 3,
+   "start": 5.842,
+   "end": 5.942
+  },
+  {
+   "word": "every",
+   "para": 0,
+   "sent": 3,
+   "start": 6.022,
+   "end": 6.202
+  },
+  {
+   "word": "time",
+   "para": 0,
+   "sent": 3,
+   "start": 6.222,
+   "end": 6.382
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 3,
+   "start": 6.422,
+   "end": 6.542
+  },
+  {
+   "word": "blink,",
+   "para": 0,
+   "sent": 3,
+   "start": 6.562,
+   "end": 6.842
+  },
+  {
+   "word": "it",
+   "para": 0,
+   "sent": 3,
+   "start": 7.242,
+   "end": 7.302
+  },
+  {
+   "word": "gets",
+   "para": 0,
+   "sent": 3,
+   "start": 7.342,
+   "end": 7.523
+  },
+  {
+   "word": "ten",
+   "para": 0,
+   "sent": 3,
+   "start": 7.623,
+   "end": 7.823
+  },
+  {
+   "word": "times",
+   "para": 0,
+   "sent": 3,
+   "start": 7.883,
+   "end": 8.143
+  },
+  {
+   "word": "closer.",
+   "para": 0,
+   "sent": 3,
+   "start": 8.203,
+   "end": 8.583
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 4,
+   "start": 9.223,
+   "end": 9.503
+  },
+  {
+   "word": "One",
+   "para": 0,
+   "sent": 5,
+   "start": 10.103,
+   "end": 10.203
+  },
+  {
+   "word": "thousand",
+   "para": 0,
+   "sent": 5,
+   "start": 10.243,
+   "end": 10.604
+  },
+  {
+   "word": "kilometers.",
+   "para": 0,
+   "sent": 5,
+   "start": 10.644,
+   "end": 11.144
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 6,
+   "start": 11.724,
+   "end": 12.004
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 7,
+   "start": 12.504,
+   "end": 12.804
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 8,
+   "start": 13.224,
+   "end": 13.565
+  },
+  {
+   "word": "One",
+   "para": 0,
+   "sent": 9,
+   "start": 14.025,
+   "end": 14.165
+  },
+  {
+   "word": "kilometer!",
+   "para": 0,
+   "sent": 9,
+   "start": 14.225,
+   "end": 14.805
+  },
+  {
+   "word": "Every",
+   "para": 0,
+   "sent": 10,
+   "start": 15.325,
+   "end": 15.545
+  },
+  {
+   "word": "dog",
+   "para": 0,
+   "sent": 10,
+   "start": 15.565,
+   "end": 15.805
+  },
+  {
+   "word": "on",
+   "para": 0,
+   "sent": 10,
+   "start": 15.845,
+   "end": 15.905
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 10,
+   "start": 15.925,
+   "end": 16.065
+  },
+  {
+   "word": "street",
+   "para": 0,
+   "sent": 10,
+   "start": 16.125,
+   "end": 16.385
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 10,
+   "start": 16.425,
+   "end": 16.526
+  },
+  {
+   "word": "barking.",
+   "para": 0,
+   "sent": 10,
+   "start": 16.606,
+   "end": 17.046
+  },
+  {
+   "word": "So",
+   "para": 0,
+   "sent": 11,
+   "start": 17.426,
+   "end": 17.546
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 11,
+   "start": 17.566,
+   "end": 17.746
+  },
+  {
+   "word": "tape",
+   "para": 0,
+   "sent": 11,
+   "start": 17.766,
+   "end": 18.006
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 11,
+   "start": 18.046,
+   "end": 18.166
+  },
+  {
+   "word": "eyes",
+   "para": 0,
+   "sent": 11,
+   "start": 18.246,
+   "end": 18.386
+  },
+  {
+   "word": "open.",
+   "para": 0,
+   "sent": 11,
+   "start": 18.486,
+   "end": 18.726
+  },
+  {
+   "word": "Then",
+   "para": 0,
+   "sent": 12,
+   "start": 19.126,
+   "end": 19.286
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 12,
+   "start": 19.326,
+   "end": 19.486
+  },
+  {
+   "word": "sneeze.",
+   "para": 0,
+   "sent": 12,
+   "start": 19.527,
+   "end": 19.927
+  },
+  {
+   "word": "One",
+   "para": 0,
+   "sent": 13,
+   "start": 20.387,
+   "end": 20.487
+  },
+  {
+   "word": "hundred",
+   "para": 0,
+   "sent": 13,
+   "start": 20.607,
+   "end": 20.947
+  },
+  {
+   "word": "meters!",
+   "para": 0,
+   "sent": 13,
+   "start": 21.027,
+   "end": 21.407
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 14,
+   "start": 21.947,
+   "end": 22.227
+  },
+  {
+   "word": "Ten",
+   "para": 0,
+   "sent": 15,
+   "start": 22.748,
+   "end": 22.968
+  },
+  {
+   "word": "meters.",
+   "para": 0,
+   "sent": 15,
+   "start": 23.008,
+   "end": 23.368
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 16,
+   "start": 23.888,
+   "end": 24.028
+  },
+  {
+   "word": "on",
+   "para": 0,
+   "sent": 16,
+   "start": 24.108,
+   "end": 24.188
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 16,
+   "start": 24.228,
+   "end": 24.368
+  },
+  {
+   "word": "stairs.",
+   "para": 0,
+   "sent": 16,
+   "start": 24.428,
+   "end": 24.848
+  },
+  {
+   "word": "Blink.",
+   "para": 0,
+   "sent": 17,
+   "start": 25.408,
+   "end": 25.709
+  },
+  {
+   "word": "One",
+   "para": 0,
+   "sent": 18,
+   "start": 26.269,
+   "end": 26.389
+  },
+  {
+   "word": "meter.",
+   "para": 0,
+   "sent": 18,
+   "start": 26.429,
+   "end": 26.709
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 19,
+   "start": 27.189,
+   "end": 27.329
+  },
+  {
+   "word": "right",
+   "para": 0,
+   "sent": 19,
+   "start": 27.429,
+   "end": 27.629
+  },
+  {
+   "word": "behind",
+   "para": 0,
+   "sent": 19,
+   "start": 27.669,
+   "end": 28.049
+  },
+  {
+   "word": "you.",
+   "para": 0,
+   "sent": 19,
+   "start": 28.069,
+   "end": 28.249
+  },
+  {
+   "word": "A",
+   "para": 0,
+   "sent": 20,
+   "start": 28.71,
+   "end": 28.75
+  },
+  {
+   "word": "hand",
+   "para": 0,
+   "sent": 20,
+   "start": 28.81,
+   "end": 29.15
+  },
+  {
+   "word": "touches",
+   "para": 0,
+   "sent": 20,
+   "start": 29.23,
+   "end": 29.53
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 20,
+   "start": 29.55,
+   "end": 29.69
+  },
+  {
+   "word": "shoulder.",
+   "para": 0,
+   "sent": 20,
+   "start": 29.73,
+   "end": 30.05
+  },
+  {
+   "word": "\"Tag!",
+   "para": 0,
+   "sent": 21,
+   "start": 30.07,
+   "end": 30.83
+  },
+  {
+   "word": "You're",
+   "para": 0,
+   "sent": 22,
+   "start": 31.01,
+   "end": 31.23
+  },
+  {
+   "word": "it!\"",
+   "para": 0,
+   "sent": 22,
+   "start": 31.29,
+   "end": 31.41
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 23,
+   "start": 31.751,
+   "end": 31.851
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 23,
+   "start": 31.871,
+   "end": 32.011
+  },
+  {
+   "word": "best",
+   "para": 0,
+   "sent": 23,
+   "start": 32.051,
+   "end": 32.271
+  },
+  {
+   "word": "friend",
+   "para": 0,
+   "sent": 23,
+   "start": 32.331,
+   "end": 32.551
+  },
+  {
+   "word": "from",
+   "para": 0,
+   "sent": 23,
+   "start": 32.591,
+   "end": 32.731
+  },
+  {
+   "word": "second",
+   "para": 0,
+   "sent": 23,
+   "start": 32.791,
+   "end": 33.071
+  },
+  {
+   "word": "grade.",
+   "para": 0,
+   "sent": 23,
+   "start": 33.111,
+   "end": 33.431
+  },
+  {
+   "word": "They",
+   "para": 0,
+   "sent": 24,
+   "start": 33.711,
+   "end": 33.891
+  },
+  {
+   "word": "never",
+   "para": 0,
+   "sent": 24,
+   "start": 33.971,
+   "end": 34.191
+  },
+  {
+   "word": "stopped",
+   "para": 0,
+   "sent": 24,
+   "start": 34.251,
+   "end": 34.511
+  },
+  {
+   "word": "playing.",
+   "para": 0,
+   "sent": 24,
+   "start": 34.592,
+   "end": 34.932
+  },
+  {
+   "word": "Now",
+   "para": 0,
+   "sent": 25,
+   "start": 35.332,
+   "end": 35.472
+  },
+  {
+   "word": "it's",
+   "para": 0,
+   "sent": 25,
+   "start": 35.512,
+   "end": 35.612
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 25,
+   "start": 35.632,
+   "end": 35.792
+  },
+  {
+   "word": "turn.",
+   "para": 0,
+   "sent": 25,
+   "start": 35.812,
+   "end": 36.072
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 26,
+   "start": 36.492,
+   "end": 36.652
+  },
+  {
+   "word": "just",
+   "para": 0,
+   "sent": 26,
+   "start": 36.712,
+   "end": 36.912
+  },
+  {
+   "word": "need",
+   "para": 0,
+   "sent": 26,
+   "start": 36.952,
+   "end": 37.112
+  },
+  {
+   "word": "someone",
+   "para": 0,
+   "sent": 26,
+   "start": 37.152,
+   "end": 37.452
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "sent": 26,
+   "start": 37.492,
+   "end": 37.573
+  },
+  {
+   "word": "blink.",
+   "para": 0,
+   "sent": 26,
+   "start": 37.613,
+   "end": 37.913
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Don't blink.",
+   "para": 0,
+   "start": 0.14,
+   "end": 0.86
+  },
+  {
+   "text": "Something is looking for you.",
+   "para": 0,
+   "start": 1.581,
+   "end": 2.821
+  },
+  {
+   "text": "It's ten thousand kilometers away.",
+   "para": 0,
+   "start": 3.461,
+   "end": 5.242
+  },
+  {
+   "text": "But every time you blink, it gets ten times closer.",
+   "para": 0,
+   "start": 5.842,
+   "end": 8.583
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 9.223,
+   "end": 9.503
+  },
+  {
+   "text": "One thousand kilometers.",
+   "para": 0,
+   "start": 10.103,
+   "end": 11.144
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 11.724,
+   "end": 12.004
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 12.504,
+   "end": 12.804
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 13.224,
+   "end": 13.565
+  },
+  {
+   "text": "One kilometer!",
+   "para": 0,
+   "start": 14.025,
+   "end": 14.805
+  },
+  {
+   "text": "Every dog on your street is barking.",
+   "para": 0,
+   "start": 15.325,
+   "end": 17.046
+  },
+  {
+   "text": "So you tape your eyes open.",
+   "para": 0,
+   "start": 17.426,
+   "end": 18.726
+  },
+  {
+   "text": "Then you sneeze.",
+   "para": 0,
+   "start": 19.126,
+   "end": 19.927
+  },
+  {
+   "text": "One hundred meters!",
+   "para": 0,
+   "start": 20.387,
+   "end": 21.407
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 21.947,
+   "end": 22.227
+  },
+  {
+   "text": "Ten meters.",
+   "para": 0,
+   "start": 22.748,
+   "end": 23.368
+  },
+  {
+   "text": "It's on your stairs.",
+   "para": 0,
+   "start": 23.888,
+   "end": 24.848
+  },
+  {
+   "text": "Blink.",
+   "para": 0,
+   "start": 25.408,
+   "end": 25.709
+  },
+  {
+   "text": "One meter.",
+   "para": 0,
+   "start": 26.269,
+   "end": 26.709
+  },
+  {
+   "text": "It's right behind you.",
+   "para": 0,
+   "start": 27.189,
+   "end": 28.249
+  },
+  {
+   "text": "A hand touches your shoulder.",
+   "para": 0,
+   "start": 28.71,
+   "end": 30.05
+  },
+  {
+   "text": "\"Tag!",
+   "para": 0,
+   "start": 30.07,
+   "end": 30.83
+  },
+  {
+   "text": "You're it!\"",
+   "para": 0,
+   "start": 31.01,
+   "end": 31.41
+  },
+  {
+   "text": "It's your best friend from second grade.",
+   "para": 0,
+   "start": 31.751,
+   "end": 33.431
+  },
+  {
+   "text": "They never stopped playing.",
+   "para": 0,
+   "start": 33.711,
+   "end": 34.932
+  },
+  {
+   "text": "Now it's your turn.",
+   "para": 0,
+   "start": 35.332,
+   "end": 36.072
+  },
+  {
+   "text": "You just need someone to blink.",
+   "para": 0,
+   "start": 36.492,
+   "end": 37.913
+  }
+ ]
+}

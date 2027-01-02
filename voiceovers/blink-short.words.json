@@ -1,0 +1,568 @@
+{
+  "text": "Don't blink. Something is looking for you. It's 10,000 kilometers away. But every time you blink, it gets 10 times closer. Blink. 1,000 kilometers. Blink. Blink. Blink! One kilometer! Every dog on your street is barking. So you tape your eyes open. Then you sneeze. 100 meters! A hand touches your shoulder. Tag! You're it! It's your best friend from second grade. They never stopped playing. Now it's your turn. You just need someone to blink.",
+  "segments": [
+    {
+      "start": 0.131,
+      "end": 0.852,
+      "text": "Don't blink."
+    },
+    {
+      "start": 1.592,
+      "end": 2.833,
+      "text": "Something is looking for you."
+    },
+    {
+      "start": 3.454,
+      "end": 5.255,
+      "text": "It's 10,000 kilometers away."
+    },
+    {
+      "start": 5.836,
+      "end": 8.598,
+      "text": "But every time you blink, it gets 10 times closer."
+    },
+    {
+      "start": 9.238,
+      "end": 10.199,
+      "text": "Blink."
+    },
+    {
+      "start": 10.339,
+      "end": 11.16,
+      "text": "1,000 kilometers."
+    },
+    {
+      "start": 11.72,
+      "end": 12.0,
+      "text": "Blink."
+    },
+    {
+      "start": 12.501,
+      "end": 12.821,
+      "text": "Blink."
+    },
+    {
+      "start": 13.221,
+      "end": 13.562,
+      "text": "Blink!"
+    },
+    {
+      "start": 14.042,
+      "end": 14.823,
+      "text": "One kilometer!"
+    },
+    {
+      "start": 15.323,
+      "end": 17.064,
+      "text": "Every dog on your street is barking."
+    },
+    {
+      "start": 17.445,
+      "end": 18.746,
+      "text": "So you tape your eyes open."
+    },
+    {
+      "start": 19.146,
+      "end": 19.887,
+      "text": "Then you sneeze."
+    },
+    {
+      "start": 19.907,
+      "end": 20.547,
+      "text": "100 meters!"
+    },
+    {
+      "start": 28.68,
+      "end": 30.065,
+      "text": "A hand touches your shoulder."
+    },
+    {
+      "start": 30.467,
+      "end": 30.808,
+      "text": "Tag!"
+    },
+    {
+      "start": 31.009,
+      "end": 31.41,
+      "text": "You're it!"
+    },
+    {
+      "start": 31.752,
+      "end": 33.438,
+      "text": "It's your best friend from second grade."
+    },
+    {
+      "start": 33.719,
+      "end": 34.943,
+      "text": "They never stopped playing."
+    },
+    {
+      "start": 35.345,
+      "end": 36.087,
+      "text": "Now it's your turn."
+    },
+    {
+      "start": 36.509,
+      "end": 37.914,
+      "text": "You just need someone to blink."
+    }
+  ],
+  "words": [
+    {
+      "word": "Don't",
+      "start": 0.131,
+      "end": 0.371,
+      "score": 0.948
+    },
+    {
+      "word": "blink.",
+      "start": 0.511,
+      "end": 0.852,
+      "score": 0.737
+    },
+    {
+      "word": "Something",
+      "start": 1.592,
+      "end": 1.953,
+      "score": 0.914
+    },
+    {
+      "word": "is",
+      "start": 2.013,
+      "end": 2.113,
+      "score": 0.574
+    },
+    {
+      "word": "looking",
+      "start": 2.153,
+      "end": 2.453,
+      "score": 0.819
+    },
+    {
+      "word": "for",
+      "start": 2.513,
+      "end": 2.613,
+      "score": 0.972
+    },
+    {
+      "word": "you.",
+      "start": 2.653,
+      "end": 2.833,
+      "score": 0.926
+    },
+    {
+      "word": "It's",
+      "start": 3.454,
+      "end": 3.594,
+      "score": 0.689
+    },
+    {
+      "word": "10,000",
+      "start": 3.674,
+      "end": 4.354,
+      "score": 0.686
+    },
+    {
+      "word": "kilometers",
+      "start": 4.394,
+      "end": 4.875,
+      "score": 0.833
+    },
+    {
+      "word": "away.",
+      "start": 4.935,
+      "end": 5.255,
+      "score": 0.824
+    },
+    {
+      "word": "But",
+      "start": 5.836,
+      "end": 5.956,
+      "score": 0.87
+    },
+    {
+      "word": "every",
+      "start": 6.036,
+      "end": 6.196,
+      "score": 0.93
+    },
+    {
+      "word": "time",
+      "start": 6.236,
+      "end": 6.396,
+      "score": 0.782
+    },
+    {
+      "word": "you",
+      "start": 6.416,
+      "end": 6.556,
+      "score": 0.906
+    },
+    {
+      "word": "blink,",
+      "start": 6.576,
+      "end": 6.836,
+      "score": 0.788
+    },
+    {
+      "word": "it",
+      "start": 7.237,
+      "end": 7.317,
+      "score": 0.542
+    },
+    {
+      "word": "gets",
+      "start": 7.337,
+      "end": 7.517,
+      "score": 0.848
+    },
+    {
+      "word": "10",
+      "start": 7.537,
+      "end": 7.837,
+      "score": 0.566
+    },
+    {
+      "word": "times",
+      "start": 7.877,
+      "end": 8.137,
+      "score": 0.718
+    },
+    {
+      "word": "closer.",
+      "start": 8.217,
+      "end": 8.598,
+      "score": 0.862
+    },
+    {
+      "word": "Blink.",
+      "start": 9.238,
+      "end": 10.199,
+      "score": 0.907
+    },
+    {
+      "word": "1,000",
+      "start": 10.339,
+      "end": 10.599,
+      "score": 0.826
+    },
+    {
+      "word": "kilometers.",
+      "start": 10.639,
+      "end": 11.16,
+      "score": 0.89
+    },
+    {
+      "word": "Blink.",
+      "start": 11.72,
+      "end": 12.0,
+      "score": 0.794
+    },
+    {
+      "word": "Blink.",
+      "start": 12.501,
+      "end": 12.821,
+      "score": 0.863
+    },
+    {
+      "word": "Blink!",
+      "start": 13.221,
+      "end": 13.562,
+      "score": 0.864
+    },
+    {
+      "word": "One",
+      "start": 14.042,
+      "end": 14.182,
+      "score": 0.66
+    },
+    {
+      "word": "kilometer!",
+      "start": 14.222,
+      "end": 14.823,
+      "score": 0.901
+    },
+    {
+      "word": "Every",
+      "start": 15.323,
+      "end": 15.543,
+      "score": 0.842
+    },
+    {
+      "word": "dog",
+      "start": 15.583,
+      "end": 15.823,
+      "score": 0.894
+    },
+    {
+      "word": "on",
+      "start": 15.863,
+      "end": 15.923,
+      "score": 0.743
+    },
+    {
+      "word": "your",
+      "start": 15.944,
+      "end": 16.084,
+      "score": 0.75
+    },
+    {
+      "word": "street",
+      "start": 16.124,
+      "end": 16.384,
+      "score": 0.944
+    },
+    {
+      "word": "is",
+      "start": 16.424,
+      "end": 16.504,
+      "score": 0.793
+    },
+    {
+      "word": "barking.",
+      "start": 16.604,
+      "end": 17.064,
+      "score": 0.853
+    },
+    {
+      "word": "So",
+      "start": 17.445,
+      "end": 17.565,
+      "score": 0.84
+    },
+    {
+      "word": "you",
+      "start": 17.585,
+      "end": 17.745,
+      "score": 0.812
+    },
+    {
+      "word": "tape",
+      "start": 17.785,
+      "end": 18.025,
+      "score": 0.846
+    },
+    {
+      "word": "your",
+      "start": 18.045,
+      "end": 18.185,
+      "score": 0.825
+    },
+    {
+      "word": "eyes",
+      "start": 18.245,
+      "end": 18.405,
+      "score": 0.622
+    },
+    {
+      "word": "open.",
+      "start": 18.486,
+      "end": 18.746,
+      "score": 0.881
+    },
+    {
+      "word": "Then",
+      "start": 19.146,
+      "end": 19.306,
+      "score": 0.914
+    },
+    {
+      "word": "you",
+      "start": 19.326,
+      "end": 19.486,
+      "score": 0.937
+    },
+    {
+      "word": "sneeze.",
+      "start": 19.526,
+      "end": 19.887,
+      "score": 0.891
+    },
+    {
+      "word": "100",
+      "start": 19.907,
+      "end": 20.387,
+      "score": 0.985
+    },
+    {
+      "word": "meters!",
+      "start": 20.407,
+      "end": 20.547,
+      "score": 0.27
+    },
+    {
+      "word": "A",
+      "start": 28.68,
+      "end": 28.72,
+      "score": 0.79
+    },
+    {
+      "word": "hand",
+      "start": 28.801,
+      "end": 29.122,
+      "score": 0.858
+    },
+    {
+      "word": "touches",
+      "start": 29.222,
+      "end": 29.523,
+      "score": 0.822
+    },
+    {
+      "word": "your",
+      "start": 29.543,
+      "end": 29.684,
+      "score": 0.927
+    },
+    {
+      "word": "shoulder.",
+      "start": 29.724,
+      "end": 30.065,
+      "score": 0.802
+    },
+    {
+      "word": "Tag!",
+      "start": 30.467,
+      "end": 30.808,
+      "score": 0.926
+    },
+    {
+      "word": "You're",
+      "start": 31.009,
+      "end": 31.23,
+      "score": 0.811
+    },
+    {
+      "word": "it!",
+      "start": 31.29,
+      "end": 31.41,
+      "score": 0.768
+    },
+    {
+      "word": "It's",
+      "start": 31.752,
+      "end": 31.852,
+      "score": 0.891
+    },
+    {
+      "word": "your",
+      "start": 31.872,
+      "end": 32.013,
+      "score": 0.803
+    },
+    {
+      "word": "best",
+      "start": 32.053,
+      "end": 32.273,
+      "score": 0.905
+    },
+    {
+      "word": "friend",
+      "start": 32.354,
+      "end": 32.555,
+      "score": 0.75
+    },
+    {
+      "word": "from",
+      "start": 32.595,
+      "end": 32.715,
+      "score": 0.874
+    },
+    {
+      "word": "second",
+      "start": 32.795,
+      "end": 33.076,
+      "score": 0.782
+    },
+    {
+      "word": "grade.",
+      "start": 33.097,
+      "end": 33.438,
+      "score": 0.739
+    },
+    {
+      "word": "They",
+      "start": 33.719,
+      "end": 33.899,
+      "score": 0.925
+    },
+    {
+      "word": "never",
+      "start": 33.98,
+      "end": 34.201,
+      "score": 0.893
+    },
+    {
+      "word": "stopped",
+      "start": 34.261,
+      "end": 34.522,
+      "score": 0.925
+    },
+    {
+      "word": "playing.",
+      "start": 34.602,
+      "end": 34.943,
+      "score": 0.773
+    },
+    {
+      "word": "Now",
+      "start": 35.345,
+      "end": 35.465,
+      "score": 1.0
+    },
+    {
+      "word": "it's",
+      "start": 35.525,
+      "end": 35.626,
+      "score": 0.853
+    },
+    {
+      "word": "your",
+      "start": 35.646,
+      "end": 35.786,
+      "score": 0.734
+    },
+    {
+      "word": "turn.",
+      "start": 35.847,
+      "end": 36.087,
+      "score": 0.893
+    },
+    {
+      "word": "You",
+      "start": 36.509,
+      "end": 36.65,
+      "score": 0.943
+    },
+    {
+      "word": "just",
+      "start": 36.71,
+      "end": 36.931,
+      "score": 0.848
+    },
+    {
+      "word": "need",
+      "start": 36.971,
+      "end": 37.131,
+      "score": 0.909
+    },
+    {
+      "word": "someone",
+      "start": 37.171,
+      "end": 37.473,
+      "score": 0.925
+    },
+    {
+      "word": "to",
+      "start": 37.493,
+      "end": 37.593,
+      "score": 0.586
+    },
+    {
+      "word": "blink.",
+      "start": 37.633,
+      "end": 37.914,
+      "score": 0.963
+    }
+  ]
+}
