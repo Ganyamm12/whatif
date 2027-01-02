@@ -1,0 +1,534 @@
+{
+  "text": "Mom! Every window in your house explodes, but she can't hear you. She's vacuuming. Mom! Now every mom on your street yells back. What? Every mom, except yours. Mom! The clouds are gone. The moon cracks in half. Far away, an alien covers its ears. Mom! There is no Earth anymore. Just your mom, floating past. Still vacuuming. She lifts one headphone. What? Have you seen my phone? It's in your hand.",
+  "segments": [
+    {
+      "start": 0.189,
+      "end": 0.769,
+      "text": "Mom!"
+    },
+    {
+      "start": 1.429,
+      "end": 5.111,
+      "text": "Every window in your house explodes, but she can't hear you."
+    },
+    {
+      "start": 5.451,
+      "end": 6.251,
+      "text": "She's vacuuming."
+    },
+    {
+      "start": 6.751,
+      "end": 7.391,
+      "text": "Mom!"
+    },
+    {
+      "start": 7.992,
+      "end": 10.212,
+      "text": "Now every mom on your street yells back."
+    },
+    {
+      "start": 10.672,
+      "end": 11.033,
+      "text": "What?"
+    },
+    {
+      "start": 11.673,
+      "end": 13.333,
+      "text": "Every mom, except yours."
+    },
+    {
+      "start": 13.874,
+      "end": 14.494,
+      "text": "Mom!"
+    },
+    {
+      "start": 14.994,
+      "end": 15.994,
+      "text": "The clouds are gone."
+    },
+    {
+      "start": 16.294,
+      "end": 17.675,
+      "text": "The moon cracks in half."
+    },
+    {
+      "start": 18.235,
+      "end": 20.696,
+      "text": "Far away, an alien covers its ears."
+    },
+    {
+      "start": 21.236,
+      "end": 21.496,
+      "text": "Mom!"
+    },
+    {
+      "start": 24.199,
+      "end": 25.624,
+      "text": "There is no Earth anymore."
+    },
+    {
+      "start": 26.226,
+      "end": 27.991,
+      "text": "Just your mom, floating past."
+    },
+    {
+      "start": 28.513,
+      "end": 29.255,
+      "text": "Still vacuuming."
+    },
+    {
+      "start": 29.797,
+      "end": 30.88,
+      "text": "She lifts one headphone."
+    },
+    {
+      "start": 31.362,
+      "end": 31.623,
+      "text": "What?"
+    },
+    {
+      "start": 32.124,
+      "end": 33.108,
+      "text": "Have you seen my phone?"
+    },
+    {
+      "start": 33.529,
+      "end": 34.492,
+      "text": "It's in your hand."
+    }
+  ],
+  "words": [
+    {
+      "word": "Mom!",
+      "start": 0.189,
+      "end": 0.769,
+      "score": 0.936
+    },
+    {
+      "word": "Every",
+      "start": 1.429,
+      "end": 1.69,
+      "score": 0.806
+    },
+    {
+      "word": "window",
+      "start": 1.81,
+      "end": 2.13,
+      "score": 0.95
+    },
+    {
+      "word": "in",
+      "start": 2.19,
+      "end": 2.25,
+      "score": 0.803
+    },
+    {
+      "word": "your",
+      "start": 2.27,
+      "end": 2.41,
+      "score": 0.743
+    },
+    {
+      "word": "house",
+      "start": 2.45,
+      "end": 2.71,
+      "score": 0.785
+    },
+    {
+      "word": "explodes,",
+      "start": 2.77,
+      "end": 3.57,
+      "score": 0.795
+    },
+    {
+      "word": "but",
+      "start": 4.17,
+      "end": 4.29,
+      "score": 0.834
+    },
+    {
+      "word": "she",
+      "start": 4.31,
+      "end": 4.43,
+      "score": 0.684
+    },
+    {
+      "word": "can't",
+      "start": 4.47,
+      "end": 4.69,
+      "score": 0.711
+    },
+    {
+      "word": "hear",
+      "start": 4.731,
+      "end": 4.931,
+      "score": 0.903
+    },
+    {
+      "word": "you.",
+      "start": 4.971,
+      "end": 5.111,
+      "score": 0.878
+    },
+    {
+      "word": "She's",
+      "start": 5.451,
+      "end": 5.651,
+      "score": 0.721
+    },
+    {
+      "word": "vacuuming.",
+      "start": 5.711,
+      "end": 6.251,
+      "score": 0.871
+    },
+    {
+      "word": "Mom!",
+      "start": 6.751,
+      "end": 7.391,
+      "score": 0.861
+    },
+    {
+      "word": "Now",
+      "start": 7.992,
+      "end": 8.192,
+      "score": 0.876
+    },
+    {
+      "word": "every",
+      "start": 8.392,
+      "end": 8.612,
+      "score": 0.834
+    },
+    {
+      "word": "mom",
+      "start": 8.672,
+      "end": 8.892,
+      "score": 0.846
+    },
+    {
+      "word": "on",
+      "start": 8.932,
+      "end": 9.012,
+      "score": 0.739
+    },
+    {
+      "word": "your",
+      "start": 9.032,
+      "end": 9.172,
+      "score": 0.713
+    },
+    {
+      "word": "street",
+      "start": 9.252,
+      "end": 9.572,
+      "score": 0.825
+    },
+    {
+      "word": "yells",
+      "start": 9.612,
+      "end": 9.832,
+      "score": 0.934
+    },
+    {
+      "word": "back.",
+      "start": 9.912,
+      "end": 10.212,
+      "score": 0.933
+    },
+    {
+      "word": "What?",
+      "start": 10.672,
+      "end": 11.033,
+      "score": 0.886
+    },
+    {
+      "word": "Every",
+      "start": 11.673,
+      "end": 11.893,
+      "score": 0.898
+    },
+    {
+      "word": "mom,",
+      "start": 11.933,
+      "end": 12.213,
+      "score": 0.926
+    },
+    {
+      "word": "except",
+      "start": 12.593,
+      "end": 12.913,
+      "score": 0.831
+    },
+    {
+      "word": "yours.",
+      "start": 12.953,
+      "end": 13.333,
+      "score": 0.852
+    },
+    {
+      "word": "Mom!",
+      "start": 13.874,
+      "end": 14.494,
+      "score": 0.892
+    },
+    {
+      "word": "The",
+      "start": 14.994,
+      "end": 15.094,
+      "score": 0.892
+    },
+    {
+      "word": "clouds",
+      "start": 15.154,
+      "end": 15.474,
+      "score": 0.852
+    },
+    {
+      "word": "are",
+      "start": 15.514,
+      "end": 15.614,
+      "score": 0.738
+    },
+    {
+      "word": "gone.",
+      "start": 15.654,
+      "end": 15.994,
+      "score": 0.885
+    },
+    {
+      "word": "The",
+      "start": 16.294,
+      "end": 16.394,
+      "score": 0.835
+    },
+    {
+      "word": "moon",
+      "start": 16.474,
+      "end": 16.754,
+      "score": 0.864
+    },
+    {
+      "word": "cracks",
+      "start": 16.854,
+      "end": 17.155,
+      "score": 0.894
+    },
+    {
+      "word": "in",
+      "start": 17.215,
+      "end": 17.295,
+      "score": 0.78
+    },
+    {
+      "word": "half.",
+      "start": 17.355,
+      "end": 17.675,
+      "score": 0.944
+    },
+    {
+      "word": "Far",
+      "start": 18.235,
+      "end": 18.455,
+      "score": 0.823
+    },
+    {
+      "word": "away,",
+      "start": 18.535,
+      "end": 18.895,
+      "score": 0.789
+    },
+    {
+      "word": "an",
+      "start": 19.215,
+      "end": 19.335,
+      "score": 0.608
+    },
+    {
+      "word": "alien",
+      "start": 19.475,
+      "end": 19.835,
+      "score": 0.873
+    },
+    {
+      "word": "covers",
+      "start": 19.895,
+      "end": 20.196,
+      "score": 0.888
+    },
+    {
+      "word": "its",
+      "start": 20.256,
+      "end": 20.376,
+      "score": 0.616
+    },
+    {
+      "word": "ears.",
+      "start": 20.456,
+      "end": 20.696,
+      "score": 0.719
+    },
+    {
+      "word": "Mom!",
+      "start": 21.236,
+      "end": 21.496,
+      "score": 0.48
+    },
+    {
+      "word": "There",
+      "start": 24.199,
+      "end": 24.36,
+      "score": 0.853
+    },
+    {
+      "word": "is",
+      "start": 24.46,
+      "end": 24.58,
+      "score": 0.692
+    },
+    {
+      "word": "no",
+      "start": 24.661,
+      "end": 24.801,
+      "score": 0.863
+    },
+    {
+      "word": "Earth",
+      "start": 24.921,
+      "end": 25.142,
+      "score": 0.694
+    },
+    {
+      "word": "anymore.",
+      "start": 25.202,
+      "end": 25.624,
+      "score": 0.888
+    },
+    {
+      "word": "Just",
+      "start": 26.226,
+      "end": 26.426,
+      "score": 0.842
+    },
+    {
+      "word": "your",
+      "start": 26.466,
+      "end": 26.607,
+      "score": 0.824
+    },
+    {
+      "word": "mom,",
+      "start": 26.627,
+      "end": 26.928,
+      "score": 0.922
+    },
+    {
+      "word": "floating",
+      "start": 27.249,
+      "end": 27.57,
+      "score": 0.894
+    },
+    {
+      "word": "past.",
+      "start": 27.63,
+      "end": 27.991,
+      "score": 0.818
+    },
+    {
+      "word": "Still",
+      "start": 28.513,
+      "end": 28.714,
+      "score": 0.808
+    },
+    {
+      "word": "vacuuming.",
+      "start": 28.774,
+      "end": 29.255,
+      "score": 0.847
+    },
+    {
+      "word": "She",
+      "start": 29.797,
+      "end": 29.897,
+      "score": 0.931
+    },
+    {
+      "word": "lifts",
+      "start": 29.958,
+      "end": 30.178,
+      "score": 0.852
+    },
+    {
+      "word": "one",
+      "start": 30.299,
+      "end": 30.419,
+      "score": 0.613
+    },
+    {
+      "word": "headphone.",
+      "start": 30.459,
+      "end": 30.88,
+      "score": 0.899
+    },
+    {
+      "word": "What?",
+      "start": 31.362,
+      "end": 31.623,
+      "score": 0.905
+    },
+    {
+      "word": "Have",
+      "start": 32.124,
+      "end": 32.265,
+      "score": 0.916
+    },
+    {
+      "word": "you",
+      "start": 32.285,
+      "end": 32.385,
+      "score": 0.826
+    },
+    {
+      "word": "seen",
+      "start": 32.425,
+      "end": 32.586,
+      "score": 0.996
+    },
+    {
+      "word": "my",
+      "start": 32.626,
+      "end": 32.726,
+      "score": 1.0
+    },
+    {
+      "word": "phone?",
+      "start": 32.807,
+      "end": 33.108,
+      "score": 0.974
+    },
+    {
+      "word": "It's",
+      "start": 33.529,
+      "end": 33.649,
+      "score": 0.881
+    },
+    {
+      "word": "in",
+      "start": 33.75,
+      "end": 33.83,
+      "score": 0.837
+    },
+    {
+      "word": "your",
+      "start": 33.87,
+      "end": 34.051,
+      "score": 0.763
+    },
+    {
+      "word": "hand.",
+      "start": 34.111,
+      "end": 34.492,
+      "score": 0.821
+    }
+  ]
+}

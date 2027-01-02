@@ -1,0 +1,644 @@
+{
+ "duration": 34.769,
+ "words": [
+  {
+   "word": "\"MOM!\"",
+   "para": 0,
+   "sent": 0,
+   "start": 0.16,
+   "end": 0.78
+  },
+  {
+   "word": "Every",
+   "para": 0,
+   "sent": 1,
+   "start": 1.42,
+   "end": 1.7
+  },
+  {
+   "word": "window",
+   "para": 0,
+   "sent": 1,
+   "start": 1.82,
+   "end": 2.121
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 1,
+   "start": 2.181,
+   "end": 2.241
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 1,
+   "start": 2.261,
+   "end": 2.401
+  },
+  {
+   "word": "house",
+   "para": 0,
+   "sent": 1,
+   "start": 2.461,
+   "end": 2.701
+  },
+  {
+   "word": "explodes.",
+   "para": 0,
+   "sent": 1,
+   "start": 2.781,
+   "end": 3.581
+  },
+  {
+   "word": "But",
+   "para": 0,
+   "sent": 2,
+   "start": 4.181,
+   "end": 4.281
+  },
+  {
+   "word": "she",
+   "para": 0,
+   "sent": 2,
+   "start": 4.321,
+   "end": 4.441
+  },
+  {
+   "word": "can't",
+   "para": 0,
+   "sent": 2,
+   "start": 4.461,
+   "end": 4.681
+  },
+  {
+   "word": "hear",
+   "para": 0,
+   "sent": 2,
+   "start": 4.721,
+   "end": 4.941
+  },
+  {
+   "word": "you.",
+   "para": 0,
+   "sent": 2,
+   "start": 4.981,
+   "end": 5.101
+  },
+  {
+   "word": "She's",
+   "para": 0,
+   "sent": 3,
+   "start": 5.461,
+   "end": 5.641
+  },
+  {
+   "word": "vacuuming.",
+   "para": 0,
+   "sent": 3,
+   "start": 5.701,
+   "end": 6.242
+  },
+  {
+   "word": "\"MOM!\"",
+   "para": 0,
+   "sent": 4,
+   "start": 6.742,
+   "end": 7.382
+  },
+  {
+   "word": "Now",
+   "para": 0,
+   "sent": 5,
+   "start": 7.982,
+   "end": 8.182
+  },
+  {
+   "word": "every",
+   "para": 0,
+   "sent": 5,
+   "start": 8.402,
+   "end": 8.622
+  },
+  {
+   "word": "mom",
+   "para": 0,
+   "sent": 5,
+   "start": 8.682,
+   "end": 8.902
+  },
+  {
+   "word": "on",
+   "para": 0,
+   "sent": 5,
+   "start": 8.942,
+   "end": 9.002
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 5,
+   "start": 9.022,
+   "end": 9.162
+  },
+  {
+   "word": "street",
+   "para": 0,
+   "sent": 5,
+   "start": 9.262,
+   "end": 9.582
+  },
+  {
+   "word": "yells",
+   "para": 0,
+   "sent": 5,
+   "start": 9.602,
+   "end": 9.843
+  },
+  {
+   "word": "back.",
+   "para": 0,
+   "sent": 5,
+   "start": 9.923,
+   "end": 10.223
+  },
+  {
+   "word": "\"WHAT?\"",
+   "para": 0,
+   "sent": 6,
+   "start": 10.663,
+   "end": 11.043
+  },
+  {
+   "word": "Every",
+   "para": 0,
+   "sent": 7,
+   "start": 11.683,
+   "end": 11.903
+  },
+  {
+   "word": "mom,",
+   "para": 0,
+   "sent": 7,
+   "start": 11.943,
+   "end": 12.203
+  },
+  {
+   "word": "except",
+   "para": 0,
+   "sent": 7,
+   "start": 12.603,
+   "end": 12.903
+  },
+  {
+   "word": "yours.",
+   "para": 0,
+   "sent": 7,
+   "start": 12.963,
+   "end": 13.343
+  },
+  {
+   "word": "\"MOM!\"",
+   "para": 0,
+   "sent": 8,
+   "start": 13.864,
+   "end": 14.504
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 9,
+   "start": 15.004,
+   "end": 15.104
+  },
+  {
+   "word": "clouds",
+   "para": 0,
+   "sent": 9,
+   "start": 15.164,
+   "end": 15.464
+  },
+  {
+   "word": "are",
+   "para": 0,
+   "sent": 9,
+   "start": 15.504,
+   "end": 15.624
+  },
+  {
+   "word": "gone.",
+   "para": 0,
+   "sent": 9,
+   "start": 15.664,
+   "end": 15.984
+  },
+  {
+   "word": "The",
+   "para": 0,
+   "sent": 10,
+   "start": 16.284,
+   "end": 16.404
+  },
+  {
+   "word": "moon",
+   "para": 0,
+   "sent": 10,
+   "start": 16.464,
+   "end": 16.764
+  },
+  {
+   "word": "cracks",
+   "para": 0,
+   "sent": 10,
+   "start": 16.844,
+   "end": 17.144
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 10,
+   "start": 17.204,
+   "end": 17.284
+  },
+  {
+   "word": "half.",
+   "para": 0,
+   "sent": 10,
+   "start": 17.344,
+   "end": 17.685
+  },
+  {
+   "word": "Far",
+   "para": 0,
+   "sent": 11,
+   "start": 18.225,
+   "end": 18.465
+  },
+  {
+   "word": "away,",
+   "para": 0,
+   "sent": 11,
+   "start": 18.525,
+   "end": 18.905
+  },
+  {
+   "word": "an",
+   "para": 0,
+   "sent": 11,
+   "start": 19.225,
+   "end": 19.325
+  },
+  {
+   "word": "alien",
+   "para": 0,
+   "sent": 11,
+   "start": 19.465,
+   "end": 19.825
+  },
+  {
+   "word": "covers",
+   "para": 0,
+   "sent": 11,
+   "start": 19.905,
+   "end": 20.205
+  },
+  {
+   "word": "its",
+   "para": 0,
+   "sent": 11,
+   "start": 20.265,
+   "end": 20.365
+  },
+  {
+   "word": "ears.",
+   "para": 0,
+   "sent": 11,
+   "start": 20.465,
+   "end": 20.685
+  },
+  {
+   "word": "\"MOOOOM!\"",
+   "para": 0,
+   "sent": 12,
+   "start": 20.705,
+   "end": 22.386
+  },
+  {
+   "word": "Silence.",
+   "para": 0,
+   "sent": 13,
+   "start": 23.026,
+   "end": 23.526
+  },
+  {
+   "word": "There",
+   "para": 0,
+   "sent": 14,
+   "start": 24.166,
+   "end": 24.346
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 14,
+   "start": 24.466,
+   "end": 24.586
+  },
+  {
+   "word": "no",
+   "para": 0,
+   "sent": 14,
+   "start": 24.646,
+   "end": 24.806
+  },
+  {
+   "word": "Earth",
+   "para": 0,
+   "sent": 14,
+   "start": 24.926,
+   "end": 25.147
+  },
+  {
+   "word": "anymore.",
+   "para": 0,
+   "sent": 14,
+   "start": 25.207,
+   "end": 25.627
+  },
+  {
+   "word": "Just",
+   "para": 0,
+   "sent": 15,
+   "start": 26.227,
+   "end": 26.427
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 15,
+   "start": 26.467,
+   "end": 26.587
+  },
+  {
+   "word": "mom,",
+   "para": 0,
+   "sent": 15,
+   "start": 26.607,
+   "end": 26.907
+  },
+  {
+   "word": "floating",
+   "para": 0,
+   "sent": 15,
+   "start": 27.247,
+   "end": 27.567
+  },
+  {
+   "word": "past.",
+   "para": 0,
+   "sent": 15,
+   "start": 27.627,
+   "end": 27.987
+  },
+  {
+   "word": "Still",
+   "para": 0,
+   "sent": 16,
+   "start": 28.507,
+   "end": 28.707
+  },
+  {
+   "word": "vacuuming.",
+   "para": 0,
+   "sent": 16,
+   "start": 28.767,
+   "end": 29.248
+  },
+  {
+   "word": "She",
+   "para": 0,
+   "sent": 17,
+   "start": 29.788,
+   "end": 29.888
+  },
+  {
+   "word": "lifts",
+   "para": 0,
+   "sent": 17,
+   "start": 29.928,
+   "end": 30.148
+  },
+  {
+   "word": "one",
+   "para": 0,
+   "sent": 17,
+   "start": 30.288,
+   "end": 30.388
+  },
+  {
+   "word": "headphone.",
+   "para": 0,
+   "sent": 17,
+   "start": 30.428,
+   "end": 30.848
+  },
+  {
+   "word": "\"What?\"",
+   "para": 0,
+   "sent": 18,
+   "start": 30.868,
+   "end": 31.588
+  },
+  {
+   "word": "\"Have",
+   "para": 0,
+   "sent": 19,
+   "start": 31.608,
+   "end": 32.248
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 19,
+   "start": 32.268,
+   "end": 32.368
+  },
+  {
+   "word": "seen",
+   "para": 0,
+   "sent": 19,
+   "start": 32.408,
+   "end": 32.568
+  },
+  {
+   "word": "my",
+   "para": 0,
+   "sent": 19,
+   "start": 32.608,
+   "end": 32.728
+  },
+  {
+   "word": "phone?\"",
+   "para": 0,
+   "sent": 19,
+   "start": 32.788,
+   "end": 33.089
+  },
+  {
+   "word": "\"It's",
+   "para": 0,
+   "sent": 20,
+   "start": 33.109,
+   "end": 33.629
+  },
+  {
+   "word": "in",
+   "para": 0,
+   "sent": 20,
+   "start": 33.729,
+   "end": 33.809
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 20,
+   "start": 33.849,
+   "end": 34.029
+  },
+  {
+   "word": "hand.\"",
+   "para": 0,
+   "sent": 20,
+   "start": 34.089,
+   "end": 34.489
+  }
+ ],
+ "sentences": [
+  {
+   "text": "\"MOM!\"",
+   "para": 0,
+   "start": 0.16,
+   "end": 0.78
+  },
+  {
+   "text": "Every window in your house explodes.",
+   "para": 0,
+   "start": 1.42,
+   "end": 3.581
+  },
+  {
+   "text": "But she can't hear you.",
+   "para": 0,
+   "start": 4.181,
+   "end": 5.101
+  },
+  {
+   "text": "She's vacuuming.",
+   "para": 0,
+   "start": 5.461,
+   "end": 6.242
+  },
+  {
+   "text": "\"MOM!\"",
+   "para": 0,
+   "start": 6.742,
+   "end": 7.382
+  },
+  {
+   "text": "Now every mom on your street yells back.",
+   "para": 0,
+   "start": 7.982,
+   "end": 10.223
+  },
+  {
+   "text": "\"WHAT?\"",
+   "para": 0,
+   "start": 10.663,
+   "end": 11.043
+  },
+  {
+   "text": "Every mom, except yours.",
+   "para": 0,
+   "start": 11.683,
+   "end": 13.343
+  },
+  {
+   "text": "\"MOM!\"",
+   "para": 0,
+   "start": 13.864,
+   "end": 14.504
+  },
+  {
+   "text": "The clouds are gone.",
+   "para": 0,
+   "start": 15.004,
+   "end": 15.984
+  },
+  {
+   "text": "The moon cracks in half.",
+   "para": 0,
+   "start": 16.284,
+   "end": 17.685
+  },
+  {
+   "text": "Far away, an alien covers its ears.",
+   "para": 0,
+   "start": 18.225,
+   "end": 20.685
+  },
+  {
+   "text": "\"MOOOOM!\"",
+   "para": 0,
+   "start": 20.705,
+   "end": 22.386
+  },
+  {
+   "text": "Silence.",
+   "para": 0,
+   "start": 23.026,
+   "end": 23.526
+  },
+  {
+   "text": "There is no Earth anymore.",
+   "para": 0,
+   "start": 24.166,
+   "end": 25.627
+  },
+  {
+   "text": "Just your mom, floating past.",
+   "para": 0,
+   "start": 26.227,
+   "end": 27.987
+  },
+  {
+   "text": "Still vacuuming.",
+   "para": 0,
+   "start": 28.507,
+   "end": 29.248
+  },
+  {
+   "text": "She lifts one headphone.",
+   "para": 0,
+   "start": 29.788,
+   "end": 30.848
+  },
+  {
+   "text": "\"What?\"",
+   "para": 0,
+   "start": 30.868,
+   "end": 31.588
+  },
+  {
+   "text": "\"Have you seen my phone?\"",
+   "para": 0,
+   "start": 31.608,
+   "end": 33.089
+  },
+  {
+   "text": "\"It's in your hand.\"",
+   "para": 0,
+   "start": 33.109,
+   "end": 34.489
+  }
+ ]
+}
