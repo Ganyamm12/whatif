@@ -1,0 +1,771 @@
+{
+ "duration": 35.884,
+ "words": [
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 0,
+   "start": 0.06,
+   "end": 0.24
+  },
+  {
+   "word": "alarm",
+   "para": 0,
+   "sent": 0,
+   "start": 0.3,
+   "end": 0.64
+  },
+  {
+   "word": "rings.",
+   "para": 0,
+   "sent": 0,
+   "start": 0.7,
+   "end": 0.961
+  },
+  {
+   "word": "You're",
+   "para": 0,
+   "sent": 1,
+   "start": 1.321,
+   "end": 1.481
+  },
+  {
+   "word": "late",
+   "para": 0,
+   "sent": 1,
+   "start": 1.501,
+   "end": 1.661
+  },
+  {
+   "word": "for",
+   "para": 0,
+   "sent": 1,
+   "start": 1.681,
+   "end": 1.821
+  },
+  {
+   "word": "school!",
+   "para": 0,
+   "sent": 1,
+   "start": 1.881,
+   "end": 2.302
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 2,
+   "start": 2.602,
+   "end": 2.742
+  },
+  {
+   "word": "hit",
+   "para": 0,
+   "sent": 2,
+   "start": 2.782,
+   "end": 2.962
+  },
+  {
+   "word": "snooze.",
+   "para": 0,
+   "sent": 2,
+   "start": 3.022,
+   "end": 3.502
+  },
+  {
+   "word": "Ten",
+   "para": 0,
+   "sent": 3,
+   "start": 3.983,
+   "end": 4.183
+  },
+  {
+   "word": "minutes.",
+   "para": 0,
+   "sent": 3,
+   "start": 4.243,
+   "end": 4.563
+  },
+  {
+   "word": "But",
+   "para": 0,
+   "sent": 4,
+   "start": 4.923,
+   "end": 5.043
+  },
+  {
+   "word": "every",
+   "para": 0,
+   "sent": 4,
+   "start": 5.203,
+   "end": 5.444
+  },
+  {
+   "word": "snooze",
+   "para": 0,
+   "sent": 4,
+   "start": 5.524,
+   "end": 5.944
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 4,
+   "start": 6.144,
+   "end": 6.224
+  },
+  {
+   "word": "ten",
+   "para": 0,
+   "sent": 4,
+   "start": 6.364,
+   "end": 6.624
+  },
+  {
+   "word": "times",
+   "para": 0,
+   "sent": 4,
+   "start": 6.684,
+   "end": 7.005
+  },
+  {
+   "word": "longer.",
+   "para": 0,
+   "sent": 4,
+   "start": 7.085,
+   "end": 7.465
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 5,
+   "start": 7.745,
+   "end": 8.205
+  },
+  {
+   "word": "It's",
+   "para": 0,
+   "sent": 6,
+   "start": 8.506,
+   "end": 8.666
+  },
+  {
+   "word": "dark",
+   "para": 0,
+   "sent": 6,
+   "start": 8.726,
+   "end": 9.006
+  },
+  {
+   "word": "outside.",
+   "para": 0,
+   "sent": 6,
+   "start": 9.046,
+   "end": 9.546
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 7,
+   "start": 9.967,
+   "end": 10.427
+  },
+  {
+   "word": "A",
+   "para": 0,
+   "sent": 8,
+   "start": 10.787,
+   "end": 10.847
+  },
+  {
+   "word": "week.",
+   "para": 0,
+   "sent": 8,
+   "start": 10.967,
+   "end": 11.308
+  },
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 9,
+   "start": 11.608,
+   "end": 11.748
+  },
+  {
+   "word": "mom",
+   "para": 0,
+   "sent": 9,
+   "start": 11.788,
+   "end": 12.008
+  },
+  {
+   "word": "called",
+   "para": 0,
+   "sent": 9,
+   "start": 12.048,
+   "end": 12.228
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 9,
+   "start": 12.248,
+   "end": 12.308
+  },
+  {
+   "word": "police.",
+   "para": 0,
+   "sent": 9,
+   "start": 12.368,
+   "end": 12.789
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 10,
+   "start": 13.249,
+   "end": 13.669
+  },
+  {
+   "word": "Two",
+   "para": 0,
+   "sent": 11,
+   "start": 13.989,
+   "end": 14.27
+  },
+  {
+   "word": "years.",
+   "para": 0,
+   "sent": 11,
+   "start": 14.41,
+   "end": 14.93
+  },
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 12,
+   "start": 15.23,
+   "end": 15.39
+  },
+  {
+   "word": "dog",
+   "para": 0,
+   "sent": 12,
+   "start": 15.41,
+   "end": 15.67
+  },
+  {
+   "word": "has",
+   "para": 0,
+   "sent": 12,
+   "start": 15.69,
+   "end": 15.831
+  },
+  {
+   "word": "puppies.",
+   "para": 0,
+   "sent": 12,
+   "start": 15.931,
+   "end": 16.411
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 13,
+   "start": 16.811,
+   "end": 17.252
+  },
+  {
+   "word": "Nineteen",
+   "para": 0,
+   "sent": 14,
+   "start": 17.712,
+   "end": 18.432
+  },
+  {
+   "word": "years.",
+   "para": 0,
+   "sent": 14,
+   "start": 18.572,
+   "end": 19.053
+  },
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 15,
+   "start": 19.333,
+   "end": 19.473
+  },
+  {
+   "word": "little",
+   "para": 0,
+   "sent": 15,
+   "start": 19.493,
+   "end": 19.693
+  },
+  {
+   "word": "brother",
+   "para": 0,
+   "sent": 15,
+   "start": 19.733,
+   "end": 20.053
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 15,
+   "start": 20.113,
+   "end": 20.194
+  },
+  {
+   "word": "older",
+   "para": 0,
+   "sent": 15,
+   "start": 20.354,
+   "end": 20.594
+  },
+  {
+   "word": "than",
+   "para": 0,
+   "sent": 15,
+   "start": 20.634,
+   "end": 20.754
+  },
+  {
+   "word": "you.",
+   "para": 0,
+   "sent": 15,
+   "start": 20.814,
+   "end": 20.974
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 16,
+   "start": 21.274,
+   "end": 21.715
+  },
+  {
+   "word": "Your",
+   "para": 0,
+   "sent": 17,
+   "start": 22.015,
+   "end": 22.215
+  },
+  {
+   "word": "bedroom",
+   "para": 0,
+   "sent": 17,
+   "start": 22.315,
+   "end": 22.735
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 17,
+   "start": 22.795,
+   "end": 22.875
+  },
+  {
+   "word": "a",
+   "para": 0,
+   "sent": 17,
+   "start": 22.935,
+   "end": 22.955
+  },
+  {
+   "word": "museum.",
+   "para": 0,
+   "sent": 17,
+   "start": 23.015,
+   "end": 23.636
+  },
+  {
+   "word": "People",
+   "para": 0,
+   "sent": 18,
+   "start": 23.876,
+   "end": 24.116
+  },
+  {
+   "word": "buy",
+   "para": 0,
+   "sent": 18,
+   "start": 24.156,
+   "end": 24.296
+  },
+  {
+   "word": "tickets",
+   "para": 0,
+   "sent": 18,
+   "start": 24.376,
+   "end": 24.777
+  },
+  {
+   "word": "to",
+   "para": 0,
+   "sent": 18,
+   "start": 24.817,
+   "end": 24.917
+  },
+  {
+   "word": "watch",
+   "para": 0,
+   "sent": 18,
+   "start": 24.957,
+   "end": 25.177
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 18,
+   "start": 25.217,
+   "end": 25.337
+  },
+  {
+   "word": "sleep.",
+   "para": 0,
+   "sent": 18,
+   "start": 25.437,
+   "end": 25.817
+  },
+  {
+   "word": "Snooze.",
+   "para": 0,
+   "sent": 19,
+   "start": 26.157,
+   "end": 26.598
+  },
+  {
+   "word": "Two",
+   "para": 0,
+   "sent": 20,
+   "start": 26.898,
+   "end": 27.118
+  },
+  {
+   "word": "thousand",
+   "para": 0,
+   "sent": 20,
+   "start": 27.238,
+   "end": 27.719
+  },
+  {
+   "word": "years.",
+   "para": 0,
+   "sent": 20,
+   "start": 27.799,
+   "end": 28.239
+  },
+  {
+   "word": "Everyone",
+   "para": 0,
+   "sent": 21,
+   "start": 28.999,
+   "end": 29.34
+  },
+  {
+   "word": "is",
+   "para": 0,
+   "sent": 21,
+   "start": 29.4,
+   "end": 29.48
+  },
+  {
+   "word": "gone.",
+   "para": 0,
+   "sent": 21,
+   "start": 29.52,
+   "end": 29.8
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 22,
+   "start": 29.98,
+   "end": 30.14
+  },
+  {
+   "word": "finally",
+   "para": 0,
+   "sent": 22,
+   "start": 30.2,
+   "end": 30.6
+  },
+  {
+   "word": "get",
+   "para": 0,
+   "sent": 22,
+   "start": 30.64,
+   "end": 30.801
+  },
+  {
+   "word": "up.",
+   "para": 0,
+   "sent": 22,
+   "start": 30.901,
+   "end": 31.001
+  },
+  {
+   "word": "You",
+   "para": 0,
+   "sent": 23,
+   "start": 31.241,
+   "end": 31.361
+  },
+  {
+   "word": "pick",
+   "para": 0,
+   "sent": 23,
+   "start": 31.381,
+   "end": 31.521
+  },
+  {
+   "word": "up",
+   "para": 0,
+   "sent": 23,
+   "start": 31.561,
+   "end": 31.641
+  },
+  {
+   "word": "your",
+   "para": 0,
+   "sent": 23,
+   "start": 31.661,
+   "end": 31.801
+  },
+  {
+   "word": "phone.",
+   "para": 0,
+   "sent": 23,
+   "start": 31.821,
+   "end": 32.121
+  },
+  {
+   "word": "And",
+   "para": 0,
+   "sent": 24,
+   "start": 32.262,
+   "end": 32.362
+  },
+  {
+   "word": "you",
+   "para": 0,
+   "sent": 24,
+   "start": 32.402,
+   "end": 32.522
+  },
+  {
+   "word": "read",
+   "para": 0,
+   "sent": 24,
+   "start": 32.562,
+   "end": 32.722
+  },
+  {
+   "word": "the",
+   "para": 0,
+   "sent": 24,
+   "start": 32.762,
+   "end": 32.862
+  },
+  {
+   "word": "alarm",
+   "para": 0,
+   "sent": 24,
+   "start": 32.902,
+   "end": 33.202
+  },
+  {
+   "word": "again.",
+   "para": 0,
+   "sent": 24,
+   "start": 33.242,
+   "end": 33.602
+  },
+  {
+   "word": "\"Sunday.",
+   "para": 0,
+   "sent": 25,
+   "start": 33.622,
+   "end": 34.663
+  },
+  {
+   "word": "No",
+   "para": 0,
+   "sent": 26,
+   "start": 35.023,
+   "end": 35.224
+  },
+  {
+   "word": "school.\"",
+   "para": 0,
+   "sent": 26,
+   "start": 35.324,
+   "end": 35.624
+  }
+ ],
+ "sentences": [
+  {
+   "text": "Your alarm rings.",
+   "para": 0,
+   "start": 0.06,
+   "end": 0.961
+  },
+  {
+   "text": "You're late for school!",
+   "para": 0,
+   "start": 1.321,
+   "end": 2.302
+  },
+  {
+   "text": "You hit snooze.",
+   "para": 0,
+   "start": 2.602,
+   "end": 3.502
+  },
+  {
+   "text": "Ten minutes.",
+   "para": 0,
+   "start": 3.983,
+   "end": 4.563
+  },
+  {
+   "text": "But every snooze is ten times longer.",
+   "para": 0,
+   "start": 4.923,
+   "end": 7.465
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 7.745,
+   "end": 8.205
+  },
+  {
+   "text": "It's dark outside.",
+   "para": 0,
+   "start": 8.506,
+   "end": 9.546
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 9.967,
+   "end": 10.427
+  },
+  {
+   "text": "A week.",
+   "para": 0,
+   "start": 10.787,
+   "end": 11.308
+  },
+  {
+   "text": "Your mom called the police.",
+   "para": 0,
+   "start": 11.608,
+   "end": 12.789
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 13.249,
+   "end": 13.669
+  },
+  {
+   "text": "Two years.",
+   "para": 0,
+   "start": 13.989,
+   "end": 14.93
+  },
+  {
+   "text": "Your dog has puppies.",
+   "para": 0,
+   "start": 15.23,
+   "end": 16.411
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 16.811,
+   "end": 17.252
+  },
+  {
+   "text": "Nineteen years.",
+   "para": 0,
+   "start": 17.712,
+   "end": 19.053
+  },
+  {
+   "text": "Your little brother is older than you.",
+   "para": 0,
+   "start": 19.333,
+   "end": 20.974
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 21.274,
+   "end": 21.715
+  },
+  {
+   "text": "Your bedroom is a museum.",
+   "para": 0,
+   "start": 22.015,
+   "end": 23.636
+  },
+  {
+   "text": "People buy tickets to watch you sleep.",
+   "para": 0,
+   "start": 23.876,
+   "end": 25.817
+  },
+  {
+   "text": "Snooze.",
+   "para": 0,
+   "start": 26.157,
+   "end": 26.598
+  },
+  {
+   "text": "Two thousand years.",
+   "para": 0,
+   "start": 26.898,
+   "end": 28.239
+  },
+  {
+   "text": "Everyone is gone.",
+   "para": 0,
+   "start": 28.999,
+   "end": 29.8
+  },
+  {
+   "text": "You finally get up.",
+   "para": 0,
+   "start": 29.98,
+   "end": 31.001
+  },
+  {
+   "text": "You pick up your phone.",
+   "para": 0,
+   "start": 31.241,
+   "end": 32.121
+  },
+  {
+   "text": "And you read the alarm again.",
+   "para": 0,
+   "start": 32.262,
+   "end": 33.602
+  },
+  {
+   "text": "\"Sunday.",
+   "para": 0,
+   "start": 33.622,
+   "end": 34.663
+  },
+  {
+   "text": "No school.\"",
+   "para": 0,
+   "start": 35.023,
+   "end": 35.624
+  }
+ ]
+}

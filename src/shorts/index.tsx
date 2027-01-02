@@ -1,5 +1,6 @@
 // Entry point for the vertical Shorts (made at 1080×1920, rendered at 2× for 4K, 60 fps).
 import {Composition, registerRoot, Still} from 'remotion';
+import {SNOOZE_SECONDS, SnoozeCover, SnoozeShort} from './snooze';
 import {YELL_SECONDS, YellCover, YellShort} from './yell';
 import {MIDNIGHT_SECONDS, MidnightCover, MidnightShort} from './midnight';
 import {LATER_SECONDS, LaterCover, LaterShort} from './later';
@@ -26,5 +27,7 @@ registerRoot(() => (
     <Still id="ShortMidnightCover" component={MidnightCover} width={1080} height={1920} />
     <Composition id="ShortYell" component={YellShort} defaultProps={{voice: 'voiceover-mom-short.mp3'}} durationInFrames={Math.round(YELL_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortYellCover" component={YellCover} width={1080} height={1920} />
+    <Composition id="ShortSnooze" component={SnoozeShort} defaultProps={{voice: 'voiceover-snooze-short.mp3'}} durationInFrames={Math.round(SNOOZE_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortSnoozeCover" component={SnoozeCover} width={1080} height={1920} />
   </>
 ));

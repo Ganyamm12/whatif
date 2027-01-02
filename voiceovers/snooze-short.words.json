@@ -1,0 +1,635 @@
+{
+  "text": "Your alarm rings! You're late for school! You hit snooze. Ten minutes. But every snooze is ten times longer. Snooze. It's dark outside. Snooze. A week. Your mom called the police. Snooze. Two years. Your dog has puppies. Snooze. Nineteen years. Your little brother is older than you. Snooze. Your bedroom is a museum. People buy tickets to watch you sleep. Snooze. Everyone is gone. You finally get up. You pick up your phone. And you read the alarm again. Sunday. No school.",
+  "segments": [
+    {
+      "start": 0.132,
+      "end": 1.04,
+      "text": "Your alarm rings!"
+    },
+    {
+      "start": 1.383,
+      "end": 2.311,
+      "text": "You're late for school!"
+    },
+    {
+      "start": 3.013,
+      "end": 3.874,
+      "text": "You hit snooze."
+    },
+    {
+      "start": 4.574,
+      "end": 5.174,
+      "text": "Ten minutes."
+    },
+    {
+      "start": 5.855,
+      "end": 8.376,
+      "text": "But every snooze is ten times longer."
+    },
+    {
+      "start": 8.997,
+      "end": 9.437,
+      "text": "Snooze."
+    },
+    {
+      "start": 10.077,
+      "end": 11.098,
+      "text": "It's dark outside."
+    },
+    {
+      "start": 11.778,
+      "end": 12.259,
+      "text": "Snooze."
+    },
+    {
+      "start": 12.899,
+      "end": 13.419,
+      "text": "A week."
+    },
+    {
+      "start": 14.02,
+      "end": 15.18,
+      "text": "Your mom called the police."
+    },
+    {
+      "start": 15.841,
+      "end": 16.261,
+      "text": "Snooze."
+    },
+    {
+      "start": 16.821,
+      "end": 17.762,
+      "text": "Two years."
+    },
+    {
+      "start": 18.182,
+      "end": 19.343,
+      "text": "Your dog has puppies."
+    },
+    {
+      "start": 19.923,
+      "end": 20.363,
+      "text": "Snooze."
+    },
+    {
+      "start": 21.004,
+      "end": 22.345,
+      "text": "Nineteen years."
+    },
+    {
+      "start": 22.785,
+      "end": 24.446,
+      "text": "Your little brother is older than you."
+    },
+    {
+      "start": 25.026,
+      "end": 25.467,
+      "text": "Snooze."
+    },
+    {
+      "start": 26.007,
+      "end": 27.628,
+      "text": "Your bedroom is a museum."
+    },
+    {
+      "start": 28.008,
+      "end": 29.949,
+      "text": "People buy tickets to watch you sleep."
+    },
+    {
+      "start": 30.65,
+      "end": 31.11,
+      "text": "Snooze."
+    },
+    {
+      "start": 33.763,
+      "end": 34.587,
+      "text": "Everyone is gone."
+    },
+    {
+      "start": 35.19,
+      "end": 36.215,
+      "text": "You finally get up."
+    },
+    {
+      "start": 36.697,
+      "end": 37.581,
+      "text": "You pick up your phone."
+    },
+    {
+      "start": 38.084,
+      "end": 39.45,
+      "text": "And you read the alarm again."
+    },
+    {
+      "start": 40.194,
+      "end": 40.676,
+      "text": "Sunday."
+    },
+    {
+      "start": 41.058,
+      "end": 41.681,
+      "text": "No school."
+    }
+  ],
+  "words": [
+    {
+      "word": "Your",
+      "start": 0.132,
+      "end": 0.293,
+      "score": 0.794
+    },
+    {
+      "word": "alarm",
+      "start": 0.334,
+      "end": 0.737,
+      "score": 0.777
+    },
+    {
+      "word": "rings!",
+      "start": 0.777,
+      "end": 1.04,
+      "score": 0.865
+    },
+    {
+      "word": "You're",
+      "start": 1.383,
+      "end": 1.564,
+      "score": 0.897
+    },
+    {
+      "word": "late",
+      "start": 1.604,
+      "end": 1.746,
+      "score": 0.681
+    },
+    {
+      "word": "for",
+      "start": 1.766,
+      "end": 1.887,
+      "score": 0.885
+    },
+    {
+      "word": "school!",
+      "start": 1.968,
+      "end": 2.311,
+      "score": 0.819
+    },
+    {
+      "word": "You",
+      "start": 3.013,
+      "end": 3.153,
+      "score": 0.555
+    },
+    {
+      "word": "hit",
+      "start": 3.173,
+      "end": 3.353,
+      "score": 0.789
+    },
+    {
+      "word": "snooze.",
+      "start": 3.393,
+      "end": 3.874,
+      "score": 0.842
+    },
+    {
+      "word": "Ten",
+      "start": 4.574,
+      "end": 4.794,
+      "score": 0.72
+    },
+    {
+      "word": "minutes.",
+      "start": 4.834,
+      "end": 5.174,
+      "score": 0.824
+    },
+    {
+      "word": "But",
+      "start": 5.855,
+      "end": 5.975,
+      "score": 0.899
+    },
+    {
+      "word": "every",
+      "start": 6.135,
+      "end": 6.375,
+      "score": 0.841
+    },
+    {
+      "word": "snooze",
+      "start": 6.455,
+      "end": 6.875,
+      "score": 0.891
+    },
+    {
+      "word": "is",
+      "start": 7.075,
+      "end": 7.176,
+      "score": 0.572
+    },
+    {
+      "word": "ten",
+      "start": 7.296,
+      "end": 7.556,
+      "score": 0.889
+    },
+    {
+      "word": "times",
+      "start": 7.616,
+      "end": 7.916,
+      "score": 0.802
+    },
+    {
+      "word": "longer.",
+      "start": 8.016,
+      "end": 8.376,
+      "score": 0.818
+    },
+    {
+      "word": "Snooze.",
+      "start": 8.997,
+      "end": 9.437,
+      "score": 0.847
+    },
+    {
+      "word": "It's",
+      "start": 10.077,
+      "end": 10.217,
+      "score": 0.803
+    },
+    {
+      "word": "dark",
+      "start": 10.277,
+      "end": 10.558,
+      "score": 0.825
+    },
+    {
+      "word": "outside.",
+      "start": 10.618,
+      "end": 11.098,
+      "score": 0.892
+    },
+    {
+      "word": "Snooze.",
+      "start": 11.778,
+      "end": 12.259,
+      "score": 0.881
+    },
+    {
+      "word": "A",
+      "start": 12.899,
+      "end": 12.959,
+      "score": 0.674
+    },
+    {
+      "word": "week.",
+      "start": 13.079,
+      "end": 13.419,
+      "score": 0.915
+    },
+    {
+      "word": "Your",
+      "start": 14.02,
+      "end": 14.14,
+      "score": 0.762
+    },
+    {
+      "word": "mom",
+      "start": 14.18,
+      "end": 14.4,
+      "score": 0.866
+    },
+    {
+      "word": "called",
+      "start": 14.44,
+      "end": 14.62,
+      "score": 0.898
+    },
+    {
+      "word": "the",
+      "start": 14.64,
+      "end": 14.72,
+      "score": 0.75
+    },
+    {
+      "word": "police.",
+      "start": 14.76,
+      "end": 15.18,
+      "score": 0.934
+    },
+    {
+      "word": "Snooze.",
+      "start": 15.841,
+      "end": 16.261,
+      "score": 0.888
+    },
+    {
+      "word": "Two",
+      "start": 16.821,
+      "end": 17.102,
+      "score": 0.875
+    },
+    {
+      "word": "years.",
+      "start": 17.242,
+      "end": 17.762,
+      "score": 0.677
+    },
+    {
+      "word": "Your",
+      "start": 18.182,
+      "end": 18.322,
+      "score": 0.75
+    },
+    {
+      "word": "dog",
+      "start": 18.362,
+      "end": 18.602,
+      "score": 0.627
+    },
+    {
+      "word": "has",
+      "start": 18.642,
+      "end": 18.783,
+      "score": 0.847
+    },
+    {
+      "word": "puppies.",
+      "start": 18.883,
+      "end": 19.343,
+      "score": 0.935
+    },
+    {
+      "word": "Snooze.",
+      "start": 19.923,
+      "end": 20.363,
+      "score": 0.838
+    },
+    {
+      "word": "Nineteen",
+      "start": 21.004,
+      "end": 21.744,
+      "score": 0.796
+    },
+    {
+      "word": "years.",
+      "start": 21.864,
+      "end": 22.345,
+      "score": 0.707
+    },
+    {
+      "word": "Your",
+      "start": 22.785,
+      "end": 22.925,
+      "score": 0.719
+    },
+    {
+      "word": "little",
+      "start": 22.965,
+      "end": 23.145,
+      "score": 0.916
+    },
+    {
+      "word": "brother",
+      "start": 23.205,
+      "end": 23.525,
+      "score": 0.813
+    },
+    {
+      "word": "is",
+      "start": 23.585,
+      "end": 23.665,
+      "score": 0.686
+    },
+    {
+      "word": "older",
+      "start": 23.826,
+      "end": 24.066,
+      "score": 0.653
+    },
+    {
+      "word": "than",
+      "start": 24.106,
+      "end": 24.226,
+      "score": 0.89
+    },
+    {
+      "word": "you.",
+      "start": 24.266,
+      "end": 24.446,
+      "score": 0.895
+    },
+    {
+      "word": "Snooze.",
+      "start": 25.026,
+      "end": 25.467,
+      "score": 0.782
+    },
+    {
+      "word": "Your",
+      "start": 26.007,
+      "end": 26.187,
+      "score": 0.684
+    },
+    {
+      "word": "bedroom",
+      "start": 26.287,
+      "end": 26.707,
+      "score": 0.796
+    },
+    {
+      "word": "is",
+      "start": 26.767,
+      "end": 26.867,
+      "score": 0.702
+    },
+    {
+      "word": "a",
+      "start": 26.907,
+      "end": 26.927,
+      "score": 0.997
+    },
+    {
+      "word": "museum.",
+      "start": 26.987,
+      "end": 27.628,
+      "score": 0.877
+    },
+    {
+      "word": "People",
+      "start": 28.008,
+      "end": 28.248,
+      "score": 0.904
+    },
+    {
+      "word": "buy",
+      "start": 28.288,
+      "end": 28.448,
+      "score": 0.764
+    },
+    {
+      "word": "tickets",
+      "start": 28.508,
+      "end": 28.909,
+      "score": 0.787
+    },
+    {
+      "word": "to",
+      "start": 28.949,
+      "end": 29.049,
+      "score": 0.839
+    },
+    {
+      "word": "watch",
+      "start": 29.089,
+      "end": 29.309,
+      "score": 0.918
+    },
+    {
+      "word": "you",
+      "start": 29.329,
+      "end": 29.469,
+      "score": 0.769
+    },
+    {
+      "word": "sleep.",
+      "start": 29.569,
+      "end": 29.949,
+      "score": 0.84
+    },
+    {
+      "word": "Snooze.",
+      "start": 30.65,
+      "end": 31.11,
+      "score": 0.899
+    },
+    {
+      "word": "Everyone",
+      "start": 33.763,
+      "end": 34.125,
+      "score": 0.809
+    },
+    {
+      "word": "is",
+      "start": 34.185,
+      "end": 34.266,
+      "score": 0.374
+    },
+    {
+      "word": "gone.",
+      "start": 34.306,
+      "end": 34.587,
+      "score": 0.979
+    },
+    {
+      "word": "You",
+      "start": 35.19,
+      "end": 35.371,
+      "score": 0.907
+    },
+    {
+      "word": "finally",
+      "start": 35.431,
+      "end": 35.833,
+      "score": 0.804
+    },
+    {
+      "word": "get",
+      "start": 35.873,
+      "end": 36.034,
+      "score": 0.836
+    },
+    {
+      "word": "up.",
+      "start": 36.135,
+      "end": 36.215,
+      "score": 0.98
+    },
+    {
+      "word": "You",
+      "start": 36.697,
+      "end": 36.838,
+      "score": 0.838
+    },
+    {
+      "word": "pick",
+      "start": 36.858,
+      "end": 36.999,
+      "score": 0.864
+    },
+    {
+      "word": "up",
+      "start": 37.039,
+      "end": 37.119,
+      "score": 0.994
+    },
+    {
+      "word": "your",
+      "start": 37.139,
+      "end": 37.28,
+      "score": 0.808
+    },
+    {
+      "word": "phone.",
+      "start": 37.32,
+      "end": 37.581,
+      "score": 0.49
+    },
+    {
+      "word": "And",
+      "start": 38.084,
+      "end": 38.184,
+      "score": 0.839
+    },
+    {
+      "word": "you",
+      "start": 38.224,
+      "end": 38.365,
+      "score": 0.889
+    },
+    {
+      "word": "read",
+      "start": 38.405,
+      "end": 38.566,
+      "score": 0.792
+    },
+    {
+      "word": "the",
+      "start": 38.586,
+      "end": 38.687,
+      "score": 0.831
+    },
+    {
+      "word": "alarm",
+      "start": 38.727,
+      "end": 39.028,
+      "score": 0.932
+    },
+    {
+      "word": "again.",
+      "start": 39.068,
+      "end": 39.45,
+      "score": 0.865
+    },
+    {
+      "word": "Sunday.",
+      "start": 40.194,
+      "end": 40.676,
+      "score": 0.933
+    },
+    {
+      "word": "No",
+      "start": 41.058,
+      "end": 41.259,
+      "score": 0.898
+    },
+    {
+      "word": "school.",
+      "start": 41.359,
+      "end": 41.681,
+      "score": 0.775
+    }
+  ]
+}
