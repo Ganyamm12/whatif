@@ -5,6 +5,9 @@ import {GROWL_SECONDS, GrowlCover, GrowlShort} from './growl';
 import {MOSQUITO_SECONDS, MosquitoCover, MosquitoShort} from './mosquito';
 import {DOG_SECONDS, DogCover, DogShort} from './dog';
 import {YAWN_SECONDS, YawnCover, YawnShort} from './yawn';
+import {SPICY_SECONDS, SpicyCover, SpicyShort} from './spicy';
+import {ELEVATOR_SECONDS, ElevatorCover, ElevatorShort} from './elevator';
+import {HAIRCUT_SECONDS, HaircutCover, HaircutShort} from './haircut';
 import {SNOOZE_SECONDS, SnoozeCover, SnoozeShort} from './snooze';
 import {YELL_SECONDS, YellCover, YellShort} from './yell';
 import {MIDNIGHT_SECONDS, MidnightCover, MidnightShort} from './midnight';
@@ -44,5 +47,11 @@ registerRoot(() => (
     <Still id="ShortDogCover" component={DogCover} width={1080} height={1920} />
     <Composition id="ShortYawn" component={YawnShort} defaultProps={{voice: 'voiceover-yawn-short.mp3'}} durationInFrames={Math.round(YAWN_SECONDS * 60)} fps={60} width={1080} height={1920} />
     <Still id="ShortYawnCover" component={YawnCover} width={1080} height={1920} />
+    <Composition id="ShortSpicy" component={SpicyShort} defaultProps={{voice: 'voiceover-spicy-short.mp3'}} durationInFrames={Math.round(SPICY_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortSpicyCover" component={SpicyCover} width={1080} height={1920} />
+    <Composition id="ShortElevator" component={ElevatorShort} defaultProps={{voice: 'voiceover-elevator-short.mp3'}} durationInFrames={Math.round(ELEVATOR_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortElevatorCover" component={ElevatorCover} width={1080} height={1920} />
+    <Composition id="ShortHaircut" component={HaircutShort} defaultProps={{voice: 'voiceover-haircut-short.mp3'}} durationInFrames={Math.round(HAIRCUT_SECONDS * 60)} fps={60} width={1080} height={1920} />
+    <Still id="ShortHaircutCover" component={HaircutCover} width={1080} height={1920} />
   </>
 ));
