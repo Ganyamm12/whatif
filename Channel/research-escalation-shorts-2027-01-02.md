@@ -31,3 +31,7 @@ These lists favour winners, so this shows what can work, not the chance that it 
 - All three are crowded. Most copies stop at about 1 to 2K and only a few per search pass 10K.
 - So 1 to 1.5K looks common for small channels here, not a penalty on one channel. This is a pattern in search results, not something YouTube has confirmed.
 - Chosen: blink, with the friendly "Tag, you're it" ending and a loop. None of the titles or descriptions in that search mention this ending.
+
+## Next idea: stomach growl, 10x louder each time (web search only, 2 Jan 2027)
+- Based on the loud and embarrassing group above (yelling MOM 9.3M).
+- Web search found ordinary "stomach growls in a silent class" Shorts, but none where each growl gets 10x louder. Web search misses many Shorts, so this does not prove that nobody has made it. No view counts were checked.
