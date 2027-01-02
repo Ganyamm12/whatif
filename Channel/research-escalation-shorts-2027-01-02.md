@@ -20,3 +20,14 @@ Happens To You: its 50 most viewed Shorts all have 50K+ views; the oldest listed
 - The MOM idea can fail too: Mum's shout gets louder 3.6K; mom gets louder when ignored 1.7K. In both, the mom shouts. In the two that worked, the child shouts and mom does not hear.
 
 These lists favour winners, so this shows what can work, not the chance that it will.
+
+## Three ideas checked for the next Short (one search each, top 20 to 25 results, 2 Jan 2027)
+| Idea | Best result | Typical result |
+|---|---|---|
+| Every jump 10x higher | 424K (583 subs) | 1 to 2K |
+| Every sneeze 10x stronger | 59K (10.6K subs) | about 1.3K |
+| Every blink, it gets closer | 81K (4K subs); 14K (10 subs); 14K (293 subs) | 1 to 2K |
+
+- All three are crowded. Most copies stop at about 1 to 2K and only a few per search pass 10K.
+- So 1 to 1.5K looks common for small channels here, not a penalty on one channel. This is a pattern in search results, not something YouTube has confirmed.
+- Chosen: blink, with the friendly "Tag, you're it" ending and a loop. None of the titles or descriptions in that search mention this ending.
